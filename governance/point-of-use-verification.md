@@ -104,6 +104,12 @@ stronger checks at the point of claim, data matching through specific legal gate
 and HMRC income data), and fraud signals shared by banks and telecoms (see
 [policing](../justice/policing-and-crime.md)). None of them needs a universal identifier.
 
+## 5a. Essentials Guarantee data
+
+The Essentials Guarantee follows the same rules: no individual's records are sold or shared
+commercially, even pseudonymised. Only aggregated, anonymous demand statistics may be licensed to
+suppliers, to lower prices and plan supply (decision C40).
+
 ## 6. Offline and inclusion guarantees
 
 - Every service accepts in-person verification at a post office, council office or Jobcentre, and by

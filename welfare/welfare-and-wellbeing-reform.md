@@ -119,7 +119,10 @@ about £6.8bn a year at £200 of free money. **Recommended** (decided 11 Decembe
    what people choose and need helps doctors, planners and suppliers improve the ranges over time,
    under the privacy rules in [point-of-use verification](../governance/point-of-use-verification.md).
    The health benefit is real and large, but it is counted as better health and lower NHS demand, not as
-   cash the framework can spend.
+   cash the framework can spend. **Aggregated, truly anonymous demand statistics** (what each region
+   needs, by season and dietary range) can be licensed to suppliers or traded for lower prices, so the
+   data helps pay for the guarantee; individual records, including pseudonymised ones, never leave
+   government (decision C40).
 5. **Fit the model to the person.** Where bulk provision does not fit (medical or religious diets,
    disability needs, domestic abuse, rural areas without delivery), people get tailored provision or
    cash instead, decided quickly and without a fight.

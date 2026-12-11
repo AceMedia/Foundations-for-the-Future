@@ -120,6 +120,12 @@ be large. Under the [prevention exhibit](./prevention-exhibit.md) rules it is cl
 and avoided demand**, not cash, so it strengthens the case for the guarantee without being spent twice.
 Consented, anonymised usage data shows what people actually need and improves the ranges over time.
 
+**Data value (decided 11 December 2026).** Aggregated, truly anonymous demand statistics, protected so
+no individual can be singled out, can be licensed to suppliers or exchanged for lower prices. Individual
+records are never sold: under UK GDPR pseudonymised data is still personal data, diet data reveals health
+conditions (special category data), and consent from people relying on the state for food is unlikely to
+be freely given. Revenue from licensing is not yet estimated and is not counted.
+
 ### Safeguards
 
 | Risk | Safeguard |
