@@ -117,3 +117,28 @@ Pension Credit opt-in (£0.4–0.6bn) and running costs (£0.3–0.6bn), the ful
 They use estimated household shares, earnings bands, disability shares and basket costs; they are
 not a DWP microsimulation. Their value is that every assumption is visible and can be replaced with
 Stat-Xplore and Family Resources Survey data, and the totals rerun.
+
+## Guarantee first (decision C54)
+
+Shane chose to put the Essentials Guarantee ahead of the NHS front line and capital additions. The model's priority path gives the guarantee its planned rollout first, and funds the NHS additions from whatever is left (central case, audited efficiency counted).
+
+| Year | Guarantee coverage | NHS additions funded | NHS additions, £bn | Central balance |
+|---|---:|---:|---:|---:|
+| 2027/28 | 0% | 100% | 0.0 | +1.2 |
+| 2028/29 | 5% | 100% | 0.6 | +1.1 |
+| 2029/30 | 15% | 100% | 1.2 | +0.7 |
+| 2030/31 | 30% | 87% | 1.6 | +0.0 |
+| 2031/32 | 42% | 3% | 0.1 | +0.0 |
+| 2032/33 | 51% | 0% | 0.0 | +0.0 |
+| 2033/34 | 58% | 2% | 0.1 | +0.0 |
+| 2034/35 | 66% | 0% | 0.0 | +0.0 |
+| 2035/36 | 69% | 2% | 0.1 | +0.0 |
+| 2036/37 | 69% | 0% | 0.0 | −0.2 |
+
+**What this means, plainly:**
+- Coverage rises from 27–29% to about **69%** by the mid-2030s.
+- The cost is that the **NHS additions stop almost entirely from 2031/32**. Core NHS budgets are untouched, but the extra front-line staff and capital in C11 to C16 would not happen after the first three years.
+- **Even with no NHS additions, the guarantee does not reach every household.** The last 31% needs efficiency above 1% a year, more tax, or lower guarantee costs (for example from pilot evidence on bulk prices).
+- 2036/37 shows a small deficit (−£0.2bn) because coverage is never taken away once reached.
+
+This is a sharp trade-off for a chapter that also promises a stronger NHS, so the Green Paper should put it to consultation openly rather than bury it.

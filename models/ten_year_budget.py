@@ -15,6 +15,9 @@ EARN = 0.035                              # EST nominal earnings growth (care co
 ROLLOUT = {2027: 0.0, 2028: 0.05, 2029: 0.15, 2030: 0.30, 2031: 0.50,
            2032: 0.65, 2033: 0.80, 2034: 0.90, 2035: 1.0, 2036: 1.0}
 
+# Share of the planned NHS additions funded each year (decision C54: the guarantee comes first)
+NHS_SHARE = {}
+
 def ramp(year, start, full_year, low, high):
     """Linear ramp from 0 in `start` to full value in `full_year`."""
     if year < start:
@@ -55,6 +58,7 @@ def lines(year, core):
     h = housing.get(year, 1.89)
     L["Housing to end temporary accommodation (C05)"] = (-h, -h)
     nlo, nhi = ramp(year, 2028, 2035, 3.3, 6.5)
+    nlo, nhi = nlo * NHS_SHARE.get(year, 1.0), nhi * NHS_SHARE.get(year, 1.0)
     L["NHS front line and capital additions (C11 to C16), gated"] = (-nhi, -nlo)
     a = ramp(year, 2028, 2029, 0.2, 0.5); L["AI in education (C18)"] = (-a[1], -a[0])
     ch = ramp(year, 2028, 2030, 0.5, 1.5); L["Childcare choice (C19)"] = (-ch[1], -ch[0])
@@ -107,6 +111,44 @@ def print_gated(core):
         c = sum((a + b) / 2 for a, b in L.values()) + sum(EFF(y)) / 2
         print(f"| {y}/{str(y+1)[2:]} | {g[y]*100:.0f}% | {c:+.1f} |")
 
+def central(y, core):
+    return sum((a + b) / 2 for a, b in lines(y, core).values()) + sum(EFF(y)) / 2
+
+def priority_path(core):
+    """Decision C54: the guarantee keeps its planned rollout and the NHS additions (C11 to C16)
+    take what is left. If nothing is left, the guarantee itself slows (C53 still applies)."""
+    out = {}; prev = 0.0
+    for y in YEARS:
+        planned = ROLLOUT[y]; best_cov, best_nhs = prev, 0.0
+        for step in range(100, -1, -1):
+            sh = step / 100
+            if sh < prev or sh > planned:
+                continue
+            ROLLOUT[y] = sh; NHS_SHARE[y] = 0.0
+            if central(y, core) >= 0:
+                best_cov = sh
+                for n in range(100, -1, -1):
+                    NHS_SHARE[y] = n / 100
+                    if central(y, core) >= 0:
+                        best_nhs = n / 100; break
+                break
+        ROLLOUT[y] = best_cov; NHS_SHARE[y] = best_nhs
+        out[y] = (best_cov, best_nhs, central(y, core)); prev = best_cov
+    return out
+
+def print_priority(core):
+    saved = dict(ROLLOUT)
+    r = priority_path(core)
+    print("\nPriority path (C54: guarantee first, NHS additions take what is left; central case with audited efficiency):")
+    print("| Year | Guarantee coverage | NHS additions funded | NHS additions, £bn | Central balance |")
+    print("|---|---:|---:|---:|---:|")
+    for y in YEARS:
+        cov, n, c = r[y]
+        lo, hi = ramp(y, 2028, 2035, 3.3, 6.5)
+        print(f"| {y}/{str(y+1)[2:]} | {cov*100:.0f}% | {n*100:.0f}% | {n*(lo+hi)/2:.1f} | {c:+.1f} |")
+    ROLLOUT.update(saved); NHS_SHARE.clear()
+
 if __name__ == "__main__":
     main()
     print_gated(household_core())
+    print_priority(household_core())

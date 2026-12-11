@@ -95,6 +95,7 @@ Owner decisions on open editorial and policy choices, with the chapters they aff
 
 | C52 | The disability and carer protection (C46) applies **nationally from the start**, as a Universal Credit rule change, not with the regional rollout | welfare-savings, cost-register |
 | C53 | **Full rollout of the Essentials Guarantee is gated on results**: each further region joins only when the cost register shows room, using audited efficiency and pilot savings; no fixed end date. Modifies C49 | welfare, welfare-savings, cost-register, consolidated-position |
+| C54 | **The Essentials Guarantee comes before the NHS front line and capital additions (C11 to C16)**: each year the guarantee keeps its planned rollout first and the NHS additions are funded from what is left. Core NHS funding is unaffected; only the additions are at stake. C53 still applies if even that is not enough (Shane, 11 December 2026) | ten-year-budget, cost-register, nhs-and-capital-programmes, consolidated-position |
 
 ## Still open
 - **The remaining gap:** after C48 to C53, the firm programme around 2031 runs from about £14bn to £5bn short, or about £10bn short to £1bn spare if the efficiency target is delivered. At full rollout of the Essentials Guarantee the gap would be larger (about £10–19bn), which is why further rollout is gated on results (C53). 
