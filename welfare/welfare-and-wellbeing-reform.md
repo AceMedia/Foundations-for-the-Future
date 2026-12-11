@@ -112,13 +112,21 @@ about £6.8bn a year at £200 of free money. **Recommended** (decided 11 Decembe
    today plus the bulk-buying saving and the essentials are secure. Disability extra-cost
    payments (PIP) stay as cash on top, so disabled people control their own adjustments. See
    [welfare savings](../budget/welfare-savings.md).
-4. **Fit the model to the person.** Where bulk provision does not fit (medical or religious diets,
+4. **Food that fits people's health.** The bulk ranges include clinically tailored options, for
+   diabetes, coeliac disease, kidney disease, allergies, pregnancy and other conditions, alongside
+   cultural and religious diets. A GP, nurse or dietitian can set someone's range as part of their
+   care, so eating well becomes easy rather than expensive. With consent, anonymised information on
+   what people choose and need helps doctors, planners and suppliers improve the ranges over time,
+   under the privacy rules in [point-of-use verification](../governance/point-of-use-verification.md).
+   The health benefit is real and large, but it is counted as better health and lower NHS demand, not as
+   cash the framework can spend.
+5. **Fit the model to the person.** Where bulk provision does not fit (medical or religious diets,
    disability needs, domestic abuse, rural areas without delivery), people get tailored provision or
    cash instead, decided quickly and without a fight.
-5. **Personal development, not sanctions.** Replace punitive assessments and sanctions with training,
+6. **Personal development, not sanctions.** Replace punitive assessments and sanctions with training,
    apprenticeships, volunteering, and coaching, and for those who cannot work, support focused on
    quality of life, linking to [disability policy](./disability-policy.md).
-6. **Easy, non-punitive recovery and medical relief.** Build confidential routes into addiction
+7. **Easy, non-punitive recovery and medical relief.** Build confidential routes into addiction
    treatment, treat relapse as a health setback, and ensure clinically prescribed cannabis and
    related products face low or zero vice duty so patients are not priced like leisure consumers, in
    step with [vice taxation](../health/vice-taxation-and-betterment.md).

@@ -76,7 +76,10 @@ distribution capacity and care to preserve dignity and choice. **Recommended.**
    hospitals, prisons and the armed forces so they can supply households on working-age benefits with
    a choice of staples and household basics, delivered or collected, as part of the Essentials
    Guarantee in [welfare](./welfare-and-wellbeing-reform.md). Scale lowers unit costs for every public
-   buyer, and long contracts give British farmers a stable market.
+   buyer, and long contracts give British farmers a stable market. Separate bulk ranges serve
+   different health and dietary needs (diabetic, coeliac, renal, allergy-safe, cultural and religious
+   diets), set with GPs and dietitians, and anonymised, consented data on what people choose guides
+   what is bought.
 2. **Build on existing infrastructure.** Expand government procurement networks, use school kitchens
    and community centres as local distribution points, draw on NHS dietician expertise, and use
    existing delivery networks, rather than building from scratch.

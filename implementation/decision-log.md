@@ -73,6 +73,8 @@ Owner decisions on open editorial and policy choices, with the chapters they aff
 | C37 | **Hybrid delivery** for the Essentials Guarantee: government buys in bulk; people collect from ordinary shops with a credit on a normal-looking card, with home delivery for remote, disabled and housebound households; no separate benefits shop | welfare, welfare-savings, bulk-food-procurement |
 | C33a | Essentials Guarantee free money set as £200 first adult, £100 second adult, £50 per child, **never less than what the household has left today plus the bulk saving**, so no household is worse off (from modelling by household type after the second review) | welfare, welfare-savings |
 
+| C38 | Essentials Guarantee includes **clinically tailored bulk food ranges** (diabetic, coeliac, renal, allergy, cultural and religious), set with GPs and dietitians, with consented anonymised usage data used to improve them; health benefit recorded as wider value and avoided NHS demand, not cash | welfare, bulk-food-procurement, welfare-savings |
+
 ## Still open
 - **The gap after the second review:** the firm programme is short by about £7–19bn a year around 2031 (cost register). Needs Shane's choice of how to close it.
 - Pace of aid restoration against other spending (modelled at 0.1 points a year from 2028; about £14.6bn/yr extra by 2031).

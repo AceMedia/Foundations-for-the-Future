@@ -111,6 +111,15 @@ on a normal-looking card**, choosing from a wide range, with **home delivery** f
 housebound households. There is no separate "benefits shop". Energy and phone run through social
 tariffs on people's existing accounts; rent and council tax are paid direct.
 
+### Health value (not counted as cash)
+
+Tailored ranges for diabetes, coeliac disease, kidney disease, allergies and other conditions, set
+with GPs and dietitians, make the right diet the easy one. Diet-related illness costs the NHS heavily
+(see [health savings](./health-savings.md)), so the benefit to people's health and to NHS demand could
+be large. Under the [prevention exhibit](./prevention-exhibit.md) rules it is classed as **wider value
+and avoided demand**, not cash, so it strengthens the case for the guarantee without being spent twice.
+Consented, anonymised usage data shows what people actually need and improves the ranges over time.
+
 ### Safeguards
 
 | Risk | Safeguard |
