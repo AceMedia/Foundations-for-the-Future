@@ -57,6 +57,22 @@ Pick 10-15 mixed pilot areas covering:
 
 ## Year 1 Pilots
 
+### BBC funding transition
+
+The BBC Charter expires on 31 December 2027, so the Charter, Framework Agreement and Communications
+Act changes come first. Then pilot ordinary advertising on eligible iPlayer entertainment and archive
+only (see [BBC funding](../budget/bbc-funding.md)).
+
+Measure:
+
+- net yield after sales, compliance and technology costs;
+- revenue change at ITV, Channel 4, Channel 5 and local media attributable to BBC ads;
+- complaints, audience trust and ad load;
+- any upheld finding of advertiser influence on editorial.
+
+Stop or adjust: pause expansion if a market-harm trigger or an editorial breach is found; cut the
+licence only by the audited net income.
+
 ### End-of-life and dementia care
 
 Pilot:

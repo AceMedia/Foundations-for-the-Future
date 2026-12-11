@@ -134,8 +134,9 @@ bring water into public-interest ownership to end the sewage scandal.
 *[Environment and farming](environment/environment-and-farming.md)*
 
 ### 🎭 Culture, media and sport: a modern settlement
-Move public broadcasting toward subscription with a protected public-service core, sustain
-arts and grassroots sport, and regulate gambling for harm.
+Make the BBC free to everyone, funded by advertising on eligible entertainment and other
+commercial income, with an ad-free protected public-service core and the licence phased out only as
+audited income arrives; sustain arts and grassroots sport, and regulate gambling for harm.
 → *[Culture, media and sport](culture/culture-media-sport.md)*
 
 ### 🔬 Science and technology: invent here, build here
