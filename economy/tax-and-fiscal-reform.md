@@ -111,6 +111,29 @@ itself is funded from existing tax and spending and rolled out as room allows. I
 the very wealthiest, never on ordinary homes, farms or small businesses, and the design safeguards in
 [wealth tax](../budget/wealth-tax.md) apply. Inheritance tax is left broadly as it is.
 
+**Tax havens: close the hiding places, but be honest about where the gap is.** HMRC estimates that
+£59.2bn (6.4%) of tax due in 2024/25 went unpaid.[^taxgap26] Most of that is not offshore: small
+businesses account for 62% of the gap, and carelessness and error far outweigh deliberate evasion (12%).
+HMRC still publishes no estimate of the offshore gap, which is itself a problem.[^tw-offshore] So this
+framework does three things, in order of evidence:
+1. **Fund HMRC to collect what is already owed.** Compliance work returns about £25 for every £1 spent
+   across HMRC, and far more on the largest businesses.[^nao-hmrc] Build on the 5,500 compliance staff
+   already funded at Spending Review 2025 with a dedicated unit for wealthy individuals and offshore
+   structures, and publish an annual offshore tax gap estimate.
+2. **End secrecy in Britain's own havens.** The Overseas Territories missed the June 2025 deadline for
+   public registers of who really owns companies; several have chosen restricted "legitimate interest"
+   access instead, and only Gibraltar and Montserrat have fully public registers.[^ti-ots] Set a final,
+   legislated deadline for fully public registers in every Overseas Territory and Crown Dependency, using
+   Parliament's power under the Sanctions and Anti-Money Laundering Act 2018 if they do not act.
+3. **Make the biggest firms show their working.** Require multinationals above the OECD's €750m
+   threshold to publish where they make profits and pay tax, country by country, and back the global
+   minimum corporate tax.
+
+None of this is counted as firm money: the government's own measures already aim to raise £10bn a year
+by 2029/30 from the tax gap,[^taxgap26] and any yield above that is scored at zero until the OBR certifies
+it (line R07 in the [cost register](../budget/cost-register.md)). It also protects the wealth tax, by
+making it harder to move wealth out of sight.
+
 This is about fairness and a system that supports work. The property tax is designed to raise the
 same as council tax and stamp duty together: about **0.71% of a home's current value** in England,
 less than now for most lower-value homes and more for high-value ones, with deferral for anyone
@@ -168,6 +191,8 @@ losers that must be shown openly.
 3. How should the capital gains base be reformed (real gains, the uplift at death, reliefs), and what
    rates then raise the most reliable revenue?
 4. How do we reform business rates without simply shifting the burden somewhere unfair?
+5. What deadline, and what sanction, should apply to Overseas Territories and Crown Dependencies that
+   do not publish fully public registers of company ownership?
 
 ---
 
@@ -181,3 +206,7 @@ international context*. The tax burden is forecast to rise from 35.3% of GDP in 
 2027/28, the highest since records began in 1948. https://obr.uk/box/the-uks-tax-burden-in-historical-and-international-context/
 [^dev-budget26]: HM Treasury (28 October 2026), *Budget 2026*. https://www.gov.uk/government/publications/budget-2026-document/budget-2026-html
 [^dev-obr26]: OBR (October 2026), *Economic and fiscal outlook*. https://www.gov.uk/government/publications/october-2026-economic-and-fiscal-outlook/economic-and-fiscal-outlook-october-2026
+[^taxgap26]: HMRC (23 June 2026), *Tax gap 2024-25 estimated at 6.4%* and *Measuring tax gaps 2026 edition*. £59.2bn unpaid; small businesses 62% of the gap; evasion 12% by behaviour; £10bn a year by 2029/30 from announced measures. https://www.gov.uk/government/news/tax-gap-2024-25-estimated-at-64
+[^tw-offshore]: TaxWatch UK (2025), *State of Tax Administration 2025* and *The gap in the tax gap* (campaign group; HMRC has not published an offshore tax gap estimate). https://www.taxwatchuk.org/the-gap-in-the-tax-gap/
+[^nao-hmrc]: National Audit Office (2026), *Taxing large businesses* and *HM Revenue & Customs departmental overview 2025-26*: about £25 per £1 across compliance, an estimated £95 per £1 of staff pay in the large business directorate. https://www.nao.org.uk/wp-content/uploads/2026/02/taxing-large-businesses-summary.pdf
+[^ti-ots]: Transparency International UK (December 2025), *Opening up offshore secrecy*; UK Parliament written statement (3 July 2025), *Beneficial ownership registers: Overseas Territories*. https://www.transparency.org.uk/publications/opening-offshore-secrecy

@@ -233,3 +233,8 @@ register's care block and the C35 phasing. Firm position 2031/32: £14.1bn to £
 to £0.5bn spare with 1% efficiency. The tougher care figures lowered coverage at 1.6% to about 96%, so
 Shane set the target at 1.7% (C57): every eligible household by 2035/36 in the central case, and £7.3bn
 short to £4.7bn spare in 2031/32. Pessimistic case still £6–8bn short in 2036/37.
+
+**Tax havens (C58, 11 December 2026).** New section in the tax chapter, prompted by Ben's question: HMRC's
+2026 tax gap (£59.2bn, 6.4%), why most of it is not offshore, an offshore unit and published offshore gap,
+a legislated deadline for public ownership registers in the Overseas Territories and Crown Dependencies,
+and public country-by-country reporting. Scored at zero (R07) until certified.

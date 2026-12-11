@@ -43,6 +43,7 @@ checked independently.
 | R04 | CGT base reform: real gains only, end uplift at death, cut reliefs | R | Not yet costed | New | 0 | 0 | – | L | [tax-revenue](./tax-revenue.md) |
 | R05 | Proportional property tax replacing council tax and residential SDLT | R | Neutral by design (0.71%) | New | 0 | 0 | – | M | [tax-revenue](./tax-revenue.md) |
 | R06 | 1% care contribution (employees, employers above a small-employer allowance, self-employed), ring-fenced to care | R | Cash, new tax (HMRC direct effect 2028/29, UK-wide, before wage and profit knock-ons) | New | 18.8 | 19.3 | CARE | M | [adult-social-care-costs](./adult-social-care-costs.md) |
+| R07 | Tax havens and tax gap package: offshore unit, published offshore gap, public ownership registers in the Overseas Territories and Crown Dependencies, country-by-country reporting (C58); scored at zero until OBR-certified, as the government's own measures already target £10bn | R | Cash, uncertain | New | 0 | 0 | – | L | [tax-and-fiscal-reform](../economy/tax-and-fiscal-reform.md) |
 | R02 | BBC net new commercial income | R | Cash (BBC, not Exchequer) | New | 0.35 | 2.0 | BBC | L | [bbc-funding](./bbc-funding.md) |
 | C01 | Dementia and end-of-life care guarantee | C | Recurring | New | 5.2 | 7.4 | CARE, VICE | M | [social-care-and-end-of-life-savings](./social-care-and-end-of-life-savings.md) |
 | C02 | Adult social care settlement (demand, fair fees, Band 3 pay), net of govt £0.5bn, 2028/29 | C | Recurring | New | 8.2 | 8.2 | CARE | M | [adult-social-care-costs](./adult-social-care-costs.md) |
