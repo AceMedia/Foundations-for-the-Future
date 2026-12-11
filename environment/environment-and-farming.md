@@ -112,7 +112,7 @@ maps which land is best for food, nature, energy and housing, and pays according
 land kept in food production, supported for soil health and resilience; less productive and upland
 land paid mainly for nature, water and carbon; solar and housing steered onto lower-grade land.
 
-**A food security floor.** The UK produces roughly 60% of the food it eats.[^foodsec] The framework sets
+**A food security floor.** The UK produces roughly 60% of the food it eats.[^foodsec-report] The framework sets
 a published floor for domestic production of the foods we can grow well (no lower than today), monitored
 in the UK Food Security Report, and uses public food procurement (see
 [bulk food procurement](../welfare/bulk-food-procurement.md)) to give British farmers a stable market.
@@ -173,4 +173,4 @@ by about 19% on average since 1970. https://stateofnature.org.uk/
 [^dev-recyc]: *Separation of Waste (England) (Amendment) Regulations 2026*, SI 2026/1269. https://www.legislation.gov.uk/uksi/2026/1269/made
 [^dev-eu]: Cabinet Office (20 November 2026), *UK–EU summit 2026: joint statement*. https://www.gov.uk/government/publications/ukeu-summit-2026-key-documents/uk-eu-summit-2026-joint-statement-html
 [^farm-budget]: Defra (2026), *Farming annual report 2025 to 2026*; Defra Farming blog (June 2026), *The SFI26 budget*. https://www.gov.uk/government/publications/farming-annual-report-2025-to-2026/farming-annual-report-2025-to-2026-html-version
-[^foodsec]: Defra, *United Kingdom Food Security Report*. https://www.gov.uk/government/statistics/united-kingdom-food-security-report-2024
+[^foodsec-report]: Defra, *United Kingdom Food Security Report*. https://www.gov.uk/government/statistics/united-kingdom-food-security-report-2024

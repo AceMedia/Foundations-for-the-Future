@@ -108,10 +108,10 @@ rate has been flat at 11.1 for three years.[^ons-suicide]
 December 2025 and amends the 1983 Act: tighter detention criteria, statutory care and treatment plans,
 a nominated person chosen by the patient, police cells removed as places of safety, and autistic people
 and people with learning disabilities taken out of long-term detention for treatment under section 3.
-Commencement is phased over years and depends on community services existing to replace detention.[^mha]
+Commencement is phased over years and depends on community services existing to replace detention.[^mha-2025]
 This framework's position: **commence the safeguards on a published timetable, fund the community
 alternatives first, and report progress each year.** Black people are detained at around 3.5 times the
-rate of white people.[^mha] The Act's advance choice documents and independent advocacy should be
+rate of white people.[^mha-2025] The Act's advance choice documents and independent advocacy should be
 rolled out first where that disparity is greatest, with detention rates by ethnicity published by
 every trust.
 
@@ -189,5 +189,5 @@ placed on community treatment orders about eight times as often. https://www.eth
 [^dev-hb]: DHSC (2026), *Health Bill: summary fact sheet*. Lords committee stage, 10 December 2026. https://www.gov.uk/government/publications/health-bill-summary-fact-sheet/health-bill-summary-fact-sheet
 [^cmh]: Centre for Mental Health (March 2024), *The economic and social costs of mental ill health*. https://www.centreformentalhealth.org.uk/publications/the-economic-and-social-costs-of-mental-ill-health/
 [^ons-suicide]: ONS (2026), *Suicides in the UK: 1981 to 2025 registrations*. https://www.ons.gov.uk/peoplepopulationandcommunity/birthsdeathsandmarriages/deaths/bulletins/suicidesintheunitedkingdom/1981to2025
-[^mha]: DHSC (December 2025), *Mental Health Bill receives Royal Assent*. https://www.gov.uk/government/news/mental-health-bill-receives-royal-assent-revolutionising-care
+[^mha-2025]: DHSC (December 2025), *Mental Health Bill receives Royal Assent*. https://www.gov.uk/government/news/mental-health-bill-receives-royal-assent-revolutionising-care
 [^smi]: OHID, *Premature mortality in adults with severe mental illness (SMI)*. https://www.gov.uk/government/publications/premature-mortality-in-adults-with-severe-mental-illness
