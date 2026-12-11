@@ -142,3 +142,20 @@ Shane chose to put the Essentials Guarantee ahead of the NHS front line and capi
 - 2036/37 shows a small deficit (−£0.2bn) because coverage is never taken away once reached.
 
 This is a sharp trade-off for a chapter that also promises a stronger NHS, so the Green Paper should put it to consultation openly rather than bury it.
+
+## Efficiency above 1% (decision C55)
+
+To cover the last households, Shane chose higher efficiency rather than more tax. The table reruns the guarantee-first path with the audited efficiency path scaled up (each cell: guarantee coverage % / NHS additions funded %).
+
+| Efficiency a year | 2030/31 | 2031/32 | 2033/34 | 2035/36 | 2036/37 | Efficiency in 2036/37, £bn |
+|---|---:|---:|---:|---:|---:|---:|
+| 1.00% | 30 / 87 | 42 / 3 | 58 / 2 | 69 / 2 | 69 / 0 | 9.0 |
+| 1.25% | 30 / 100 | 50 / 18 | 74 / 1 | 88 / 0 | 88 / 0 | 11.2 |
+| **1.50% (target)** | 30 / 100 | 50 / 69 | 80 / 31 | **100 / 17** | 100 / 9 | 13.5 |
+| 1.75% | 30 / 100 | 50 / 100 | 80 / 80 | 100 / 63 | 100 / 55 | 15.8 |
+| **2.00% (stretch)** | 30 / 100 | 50 / 100 | 80 / 100 | **100 / 100** | 100 / 100 | 18.0 |
+
+**Reading it:**
+- **1.5% a year** gets the guarantee to every household on its planned timetable (100% by 2035/36). The NHS additions survive only in part (about a sixth by 2035/36).
+- **2% a year** funds both the full guarantee and the full NHS additions.
+- **Critical-friend warning:** measured public service productivity has grown by well under 1% a year on average over the long run, so 1.5–2% of departmental spending is ambitious. That is why it stays gated: savings count only once audited (C51), and the guarantee expands only as they are proven (C53). If efficiency falls short, coverage falls back towards the 69% path, not into deficit.

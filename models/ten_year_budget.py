@@ -148,7 +148,22 @@ def print_priority(core):
         print(f"| {y}/{str(y+1)[2:]} | {cov*100:.0f}% | {n*100:.0f}% | {n*(lo+hi)/2:.1f} | {c:+.1f} |")
     ROLLOUT.update(saved); NHS_SHARE.clear()
 
+def print_efficiency_sensitivity(core):
+    """Decision C55: efficiency above 1% a year. Scales the audited efficiency path and reruns
+    the guarantee-first priority path. Shows coverage / NHS additions funded, in %."""
+    base = globals()["EFF"]
+    print("\nEfficiency sensitivity on the priority path (coverage % / NHS additions funded %):")
+    print("| Efficiency a year | 2030/31 | 2031/32 | 2033/34 | 2035/36 | 2036/37 | Efficiency in 2036/37, £bn |")
+    print("|---|---:|---:|---:|---:|---:|---:|")
+    for k in (1.0, 1.25, 1.5, 1.75, 2.0):
+        globals()["EFF"] = lambda y, k=k: (base(y)[0] * k, base(y)[1] * k)
+        saved = dict(ROLLOUT); r = priority_path(core); ROLLOUT.update(saved); NHS_SHARE.clear()
+        cells = " | ".join(f"{r[y][0]*100:.0f} / {r[y][1]*100:.0f}" for y in (2030, 2031, 2033, 2035, 2036))
+        print(f"| {k:.2f}% | {cells} | {sum(EFF(2036))/2:.1f} |")
+    globals()["EFF"] = base
+
 if __name__ == "__main__":
     main()
     print_gated(household_core())
     print_priority(household_core())
+    print_efficiency_sensitivity(household_core())
