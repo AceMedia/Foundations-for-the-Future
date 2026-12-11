@@ -225,3 +225,11 @@ harmonise the £10.1–11.4bn welfare chapter figure with the household model's 
 
 **C56 (11 December 2026).** Shane set the efficiency target at 1.6% a year so the guarantee reaches every
 eligible household by 2035/36 in the central case; 1.5% would reach about 96%. The 2% stretch stays.
+
+**Cost register reconciliation and C57 (11 December 2026).** The register's 2031/32 snapshot now equals
+the ten-year model's 2031/32 column: the guarantee and protected amounts come from the household model
+in 2031/32 cash, C11 to C16 are split into protected and deferrable lines, and the model uses the
+register's care block and the C35 phasing. Firm position 2031/32: £14.1bn to £5.5bn short; £10.1bn short
+to £0.5bn spare with 1% efficiency. The tougher care figures lowered coverage at 1.6% to about 96%, so
+Shane set the target at 1.7% (C57): every eligible household by 2035/36 in the central case, and £7.3bn
+short to £4.7bn spare in 2031/32. Pessimistic case still £6–8bn short in 2036/37.

@@ -38,7 +38,7 @@ checked independently.
 | S12 | Bulk food procurement | S | Cash, if delivered | New | 0.5 | 0.7 | FOOD, PROCURE | L | [consolidated-position](./consolidated-position.md) |
 | S13 | Public procurement consolidation | S | Cash, if delivered | New | 0.1 | 0.3 | PROCURE | L | [governance-and-admin-savings](./governance-and-admin-savings.md) |
 | R01 | ~~Vice duty earmark~~ dropped (C50): vice duties stay in general funds | R | n/a | Govt receipts | 0 | 0 | VICE | M | [health-and-care-betterment-revenue](./health-and-care-betterment-revenue.md) |
-| S14 | Efficiency target, 1% a year path shown (target raised to 1.6%, 2% stretch, C55, C56) across departments (C51), counted only once audited | S | Cash, if delivered | New | 4.0 | 6.0 | PROCURE, WELFARE-ADMIN | L | [governance-and-admin-savings](./governance-and-admin-savings.md) |
+| S14 | Efficiency target, 1% a year path shown (target raised to 1.7%, 2% stretch, C55 to C57) across departments (C51), counted only once audited | S | Cash, if delivered | New | 4.0 | 6.0 | PROCURE, WELFARE-ADMIN | L | [governance-and-admin-savings](./governance-and-admin-savings.md) |
 | R03 | Annual wealth tax, 1% above £10m, **funding the Essentials Guarantee** (decided 11 Dec 2026) | R | Cash, uncertain (avoidance, valuation, flight) | New | 6.2 | 8.8 | WELFARE | L | [wealth-tax](./wealth-tax.md) |
 | R04 | CGT base reform: real gains only, end uplift at death, cut reliefs | R | Not yet costed | New | 0 | 0 | – | L | [tax-revenue](./tax-revenue.md) |
 | R05 | Proportional property tax replacing council tax and residential SDLT | R | Neutral by design (0.71%) | New | 0 | 0 | – | M | [tax-revenue](./tax-revenue.md) |
@@ -114,10 +114,12 @@ and support that produce it.
 Games Duty changes, property and savings tax rates) are the government's, not this framework's, and are
 not counted here as Foundations savings or revenue.
 
-## Net position, rebuilt again (11 December 2026, after the second review; indicative, around 2031)
+## Net position, reconciled with the ten-year model (11 December 2026; 2031/32, nominal)
 
-All annual £bn. Only money that is genuinely available to spend is counted: ring-fenced care money stays
-with care, the wealth tax is counted at its prudent low end, and lines that overlap are counted once.
+All annual £bn, in 2031/32 cash terms, and identical to the 2031/32 column of the
+[ten-year model](./ten-year-budget.md) (`models/ten_year_budget.py`). Only money that is genuinely
+available to spend is counted: ring-fenced care money stays with care, the wealth tax is counted at its
+prudent low end, and lines that overlap are counted once.
 
 | Firm lines | Low | High |
 |---|---:|---:|
@@ -125,22 +127,33 @@ with care, the wealth tax is counted at its prudent low end, and lines that over
 | Immigration (S10), net of dynamic tax; aid overlap not yet separately modelled | +0.5 | +1.5 |
 | Procurement (S12, S13): counted inside the Essentials Guarantee's bulk prices, not again here | 0 | 0 |
 | **Care block, England**: 1% care contribution, England share, against care costs (any surplus stays with care) | **−1.8** | **0** |
-| Housing: net cost of homes to end temporary accommodation (C05, 2031) | −1.9 | −1.9 |
-| Essentials Guarantee (C10, C10a), **phased: about half of households by 2031** (C49) | −5.35 | −4.85 |
-| Disability and carer amounts protected from the taper (C46), national from the start (C52) | −0.6 | −0.3 |
+| Housing: net cost of homes to end temporary accommodation (C05) | −1.89 | −1.89 |
+| Essentials Guarantee (C10, C10a) at **50% of eligible households** (C49), from the household model (£9.5–10.7bn full cost in 2026/27 prices, uprated 2.5% a year) | −6.08 | −5.40 |
+| Disability and carer amounts protected (C46) for households not yet on the guarantee (C52) | −0.34 | −0.17 |
 | Wealth tax (R03), prudent low end only | +6.2 | +6.2 |
 | Tax-neutral offset for the wealth tax only (C48): income tax and NI cut to match | −6.2 | −6.2 |
-| NHS front line and capital additions (C11 to C16), phased | −4.3 | −2.2 |
+| Crisis cover, courts, Disability Employment Guarantee (C14 to C16), protected (C35) | −1.6 | −0.9 |
+| Dental, hospital backlog, roads (C11 to C13), phased (C35), funded after the guarantee (C54) | −2.72 | −1.33 |
 | Education for the age of AI (C18) | −0.5 | −0.2 |
 | Childcare choice (C19) | −1.5 | −0.5 |
-| **Net additional cash available (firm lines)** | **−13.65** | **−5.1** |
-| Efficiency target (C51), 1% a year across departments, *only if delivered and audited* | +4.0 | +6.0 |
-| **Net position if the efficiency target is delivered** | **−9.65** | **+0.9** |
+| **Net additional cash available (firm lines)** | **−14.1** | **−5.5** |
+| Efficiency on the 1% path (C51), *only if delivered and audited* | +4.0 | +6.0 |
+| **Net position with 1% efficiency** | **−10.1** | **+0.5** |
+| Efficiency at the 1.7% target (C57), *only if delivered and audited* | +6.8 | +10.2 |
+| **Net position with 1.7% efficiency** | **−7.3** | **+4.7** |
 
-**Full rollout sensitivity.** The 2031 lines include about half of the Essentials Guarantee. At full
-coverage the guarantee adds a further £4.85–5.35bn, so the firm position would be about **£19.0bn to
-£10.0bn short**, or **£15.0bn to £4.0bn short** with the efficiency target. That is why further regions join
-only when the register shows room (decision C53).
+**What changed in the reconciliation.** The guarantee and the protected disability and carer amounts now
+come from the household model and are uprated to 2031/32 cash (the old snapshot used earlier, lower
+figures); the NHS and capital additions are split into protected (C14 to C16) and deferrable (C11 to
+C13) lines; and the ten-year model now uses this register's care block and the C35 phasing exactly.
+
+**Under C54 in practice.** The table shows C11 to C13 at their planned phasing. Because the guarantee is
+funded first, in the central case most of C11 to C13 is in fact deferred from about 2029/30 unless
+efficiency runs well above the target (see the [ten-year budget](./ten-year-budget.md)).
+
+**Full rollout sensitivity.** At full coverage the guarantee adds a further £5.4–6.1bn in 2031/32, so the
+firm position would be about **£20bn to £11bn short**, or **£13bn to £1bn short** at 1.7% efficiency.
+That is why further regions join only when the register shows room (decision C53).
 
 **Efficiency overlap.** S14 shares overlap keys with S06 and S09 (admin and procurement). It counts only
 savings shown to be additional to existing government plans and to S06 and S09, against a defined
@@ -168,23 +181,17 @@ dropped (C50), England's care money is £17.2–17.6bn against £15.6–19.0bn o
 | CGT base reform (R04) | not yet costed (revenue) |
 | Student loan reform (C17), gated by decision C42 | −1.0 to −2.0 |
 
-**Reading it.** After decisions C48 to C51, the firm programme around 2031 runs from **about £14bn short
-to about £5bn short**, or from **about £10bn short to about £1bn spare** if the efficiency target is
-delivered. The care contribution adds to the tax burden (about 39.1% of GDP (against the OBR forecast of 38.6% for 2031/32)); the wealth tax is offset by
-equal cuts to income tax and NI; the Essentials Guarantee reaches about half of households by 2031; and
-the vice earmark is dropped. Phased NHS steps, conditional aid, a BBC grant, more housing and student
-loan reform still wait for a positive balance. Still to cost: assisted dying oversight, legal aid, the
-northern relocation, recurring SEND reform, care providers' reimbursement and London housing risk.
+**Reading it.** In 2031/32 the firm programme runs from **about £14bn short to about £5.5bn short**;
+from **about £10bn short to £0.5bn spare** with 1% efficiency; and from **about £7bn short to £5bn
+spare** at the 1.7% target. The care contribution adds to the tax burden (about 39.1% of GDP against the
+OBR forecast of 38.6% for 2031/32); the wealth tax is offset by equal cuts to income tax and NI; the
+Essentials Guarantee reaches about half of eligible households by 2031; and the vice earmark is dropped.
+Conditional aid, a BBC grant, more housing and student loan reform still wait for a positive balance.
+Still to cost: assisted dying oversight, legal aid, the northern relocation, recurring SEND reform, care
+providers' reimbursement and London housing risk.
 
-**Ten-year view.** The year-by-year profile to 2036/37, including the household model and a gated
-rollout path, is in the [ten-year budget](./ten-year-budget.md). On a fixed timetable to full coverage the
-programme is £3–15bn a year short by 2036/37 even with 1% efficiency; within budget, the
-guarantee reaches only about 27–29% of households. With the guarantee funded first (C54) it reaches
-about 59%, and dental, hospital backlog and roads (C11 to C13) almost stop from 2030/31; C14 to C16 stay
-protected (C35). At 1.6% audited efficiency (C56) the central case reaches every eligible
-household by 2035/36 (1.5% reaches about 96%); 2% funds C11 to C13 in full too. The pessimistic case stays
-£5–7bn short. This register's 2031 snapshot still uses the 1% path and full phased additions; a full
-reconciliation with the ten-year model is still to do.
+**Ten-year view.** The year-by-year profile to 2036/37 is in the [ten-year budget](./ten-year-budget.md),
+which now uses exactly the lines above. See it for coverage under each efficiency rate.
 
 ## Still to do
 

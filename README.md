@@ -176,8 +176,8 @@ vice duties are reformed by harm, with no ring-fence. The Essentials Guarantee i
 region. Around 2031 the cost register shows the programme from about £14bn to £5bn a year short, or
 close to balance if the efficiency target is delivered. Over ten years the
 [ten-year budget](budget/ten-year-budget.md) projects, in the central case, the guarantee reaching every
-eligible household by 2035/36 at the 1.6% audited efficiency target (C55, C56), funded ahead of the
-dental, hospital-backlog and roads additions (C54); a 2% stretch funds both in full. The pessimistic case stays £5–7bn short, so a contingency reserve and shortfall rule are proposed.
+eligible household by 2035/36 at the 1.7% audited efficiency target (C55 to C57), funded ahead of the
+dental, hospital-backlog and roads additions (C54); a 2% stretch funds both in full. The pessimistic case stays £6–8bn short, so a contingency reserve and shortfall rule are proposed.
 
 **The fiscal rule.** Every new tax has to show why spending better, cutting waste or a lighter
 alternative cannot do the same job, except that a narrowly targeted tax may fund an essential social
@@ -210,7 +210,7 @@ and the wealth tax, which is matched by lower taxes on work.
 
 So the honest headline is **£3–6bn of savings** (about £1.9–3.9bn of it cash), a care contribution that
 pays for care, and a programme that is not self-funding today: the cost register shows it about £5–14bn
-a year short around 2031, or near balance if the efficiency target (1.6% a year, C56) is delivered. The aim, not a
+a year short around 2031, or near balance if the efficiency target (1.7% a year, C57) is delivered. The aim, not a
 demonstrated result, is that it increasingly pays for itself as prevention works and the economy grows.
 Refining all of this is part of the consultation.
 → *[Full budget analysis](budget/summary-of-savings.md)* ·

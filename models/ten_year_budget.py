@@ -25,6 +25,16 @@ def ramp(year, start, full_year, low, high):
     f = min(1.0, (year - start + 1) / (full_year - start + 1))
     return low * f, high * f
 
+def c11_13(year):
+    """Phasing from budget/nhs-and-capital-programmes.md (C35): dental ramps from 2028 to full by 2035;
+    hospital backlog spread over 15 years from 2028; roads at half pace to 2031/32, then full."""
+    if year < 2028:
+        return 0.0, 0.0
+    d = ramp(year, 2028, 2035, 1.0, 2.1)
+    h = (0.8 * 10 / 15, 1.6 * 10 / 15)
+    r = (0.3, 0.6) if year <= 2031 else (0.6, 1.2)
+    return d[0] + h[0] + r[0], d[1] + h[1] + r[1]
+
 def household_core():
     p = pathlib.Path(__file__).with_name("essentials_household_model.py")
     spec = importlib.util.spec_from_file_location("hm", p); m = importlib.util.module_from_spec(spec)
@@ -41,9 +51,11 @@ def lines(year, core):
     # Care: England share of 1% contribution vs settlement + cap/dementia guarantee; surplus ring-fenced
     if year >= 2028:
         e = (1 + EARN) ** (year - 2028)
-        rev_lo, rev_hi = 15.8 * e, 16.2 * e
+        # Calibrated to the cost register's 2031/32 care block: England contribution £17.2–17.6bn,
+        # care costs £15.6–19.0bn (settlement plus cap and dementia guarantee)
+        rev_lo, rev_hi = 15.51 * e, 15.87 * e
         c = (1.045) ** (year - 2028)                       # EST care cost growth incl. demand
-        cost_lo, cost_hi = 15.6 * c, 13.4 * c
+        cost_lo, cost_hi = 16.65 * c, 13.67 * c
         L["Care block, England (surplus ring-fenced)"] = (min(0.0, rev_lo - cost_lo), min(0.0, rev_hi - cost_hi))
     else:
         L["Care block, England (surplus ring-fenced)"] = (0.0, 0.0)
@@ -61,7 +73,7 @@ def lines(year, core):
     plo, phi = ramp(year, 2028, 2029, 0.9, 1.6)
     L["Crisis cover, courts, Disability Employment Guarantee (C14 to C16), protected"] = (-phi, -plo)
     # C11 to C13 (dental, hospital backlog, roads) are funded after the guarantee (C54)
-    nlo, nhi = ramp(year, 2028, 2035, 2.4, 4.9)
+    nlo, nhi = c11_13(year)
     nlo, nhi = nlo * NHS_SHARE.get(year, 1.0), nhi * NHS_SHARE.get(year, 1.0)
     L["Dental, hospital backlog, roads (C11 to C13), after the guarantee"] = (-nhi, -nlo)
     a = ramp(year, 2028, 2029, 0.2, 0.5); L["AI in education (C18)"] = (-a[1], -a[0])
@@ -148,7 +160,7 @@ def print_priority(core):
     print("|---|---:|---:|---:|---:|")
     for y in YEARS:
         cov, n, c = r[y]
-        lo, hi = ramp(y, 2028, 2035, 2.4, 4.9)
+        lo, hi = c11_13(y)
         print(f"| {y}/{str(y+1)[2:]} | {cov*100:.0f}% | {n*100:.0f}% | {n*(lo+hi)/2:.1f} | {c:+.1f} |")
     ROLLOUT.update(saved); NHS_SHARE.clear()
 
@@ -159,7 +171,7 @@ def print_efficiency_sensitivity(core):
     print("\nEfficiency sensitivity on the priority path (coverage % / C11 to C13 funded %):")
     print("| Efficiency a year | 2030/31 | 2031/32 | 2033/34 | 2035/36 | 2036/37 | Efficiency in 2036/37, £bn | Pessimistic balance 2036/37 |")
     print("|---|---:|---:|---:|---:|---:|---:|---:|")
-    for k in (1.0, 1.25, 1.5, 1.6, 1.75, 2.0):
+    for k in (1.0, 1.25, 1.5, 1.6, 1.7, 2.0):
         saved = dict(ROLLOUT)
         try:
             globals()["EFF"] = lambda y, k=k: (base(y)[0] * k, base(y)[1] * k)

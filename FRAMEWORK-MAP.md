@@ -158,7 +158,7 @@ The highest-leverage items:
 1. **Close the remaining gap.** The [cost register](./budget/cost-register.md) and [consolidated position](./budget/consolidated-position.md) now cost every major line; the firm programme is short by about £5–14bn a year around 2031, or about £10bn short to £1bn spare with the efficiency target. Closing it is the top priority under the fiscal rule.
 2. **Model the Essentials Guarantee with real DWP data.** Household types, earnings taper, rent shortfalls, disability additions and Northern Ireland (see [welfare savings](./budget/welfare-savings.md)).
 3. **Cost the remaining gaps:** assisted dying oversight, legal aid restoration, the northern relocation, recurring SEND reform, care providers' reimbursement and London housing risk. The vice earmark and its 40/25/20/15 split have been dropped (C50).
-4. **Deliver and audit the efficiency target**, 1.6% a year with a 2% stretch (C51, C55, C56), funding the guarantee ahead of the dental, hospital-backlog and roads additions (C54; C14 to C16 stay protected), and phase the Essentials Guarantee region by region (C49).
+4. **Deliver and audit the efficiency target**, 1.7% a year with a 2% stretch (C51, C55 to C57), funding the guarantee ahead of the dental, hospital-backlog and roads additions (C54; C14 to C16 stay protected), and phase the Essentials Guarantee region by region (C49).
 5. **Decisions for consultation** that unblock several chapters: assisted dying, wealth and inheritance tax, the social-care funding model, the aid level, and the voting system.
 
 The strongest budget files (justice, social care, betterment revenue) are the template the thinner ones should reach.
