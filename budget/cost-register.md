@@ -50,7 +50,13 @@ checked independently.
 | C05 | Housing build-out: net cost of homes (debt service less net rent); capital £4.8–12.1bn/yr financed; target: end TA by 2031; further homes conditional on cost-effectiveness | C | Recurring, rising | New, on top of Govt £1.5bn | 0.27 (2028) | 1.9 (2031); up to 4.3 (2037) if 30k/yr continued | HOUSING | L | [housing-savings](./housing-savings.md) |
 | C06 | BBC protected-core grant | C | Recurring, replaces licence | New | 1.9 | 3.5 | BBC | L | [bbc-funding](./bbc-funding.md) |
 | C08 | Restore aid towards 0.7% of GNI, **conditional on fiscal room and results**; ceiling if stepped 0.1 points a year from 2028 | C | Recurring, conditional | New | 0 | 14.6 (2031 ceiling) | ASYLUM-ODA | M | [aid-restoration](./aid-restoration.md) |
-| C07 | Water, energy, transport, NHS front line, childcare | C | Capital and recurring | Mixed | TBD | TBD | – | L | chapter files |
+| C11 | Salaried public dental service (adult access 40% towards 60%) | C | Recurring | New | 1.0 | 2.1 | NHS | L | [nhs-and-capital-programmes](./nhs-and-capital-programmes.md) |
+| C12 | Hospital repair backlog cleared over ten years, above baseline capital | C | Capital | New | 0.8 | 1.6 | NHS | L | [nhs-and-capital-programmes](./nhs-and-capital-programmes.md) |
+| C13 | Local roads backlog cleared faster | C | Capital/maintenance | New | 0.6 | 1.2 | – | L | [nhs-and-capital-programmes](./nhs-and-capital-programmes.md) |
+| C14 | Mental health crisis cover (Right Care, Right Person condition) | C | Recurring | New | 0.3 | 0.5 | NHS | L | [nhs-and-capital-programmes](./nhs-and-capital-programmes.md) |
+| C15 | Court capacity (sitting days, judges) | C | Recurring | New | 0.3 | 0.5 | – | L | [nhs-and-capital-programmes](./nhs-and-capital-programmes.md) |
+| C16 | Disability Employment Guarantee | C | Recurring | New | 0.3 | 0.6 | WELFARE | L | [nhs-and-capital-programmes](./nhs-and-capital-programmes.md) |
+| C07 | Government baseline programmes (DHSC budget, Warm Homes Plan, NPR, Sizewell C, grid): not counted as Foundations costs | C | Baseline | Govt | 0 | 0 | – | M | [nhs-and-capital-programmes](./nhs-and-capital-programmes.md) |
 
 ## What the register changes
 
@@ -114,24 +120,25 @@ Conditional commitments switch on only if that number is positive.
 | Housing: net cost of homes to end temporary accommodation (C05, 2031) | −1.9 | −1.9 |
 | Essentials Guarantee (C10) at £200 a month free money | −6.8 | −6.8 |
 | Wealth tax (R03), funding the Essentials Guarantee | +6.2 | +8.8 |
-| **Net additional cash available (firm lines)** | **−5.0** | **+5.9** |
+| NHS front line and capital additions (C11 to C16) | −6.5 | −3.3 |
+| **Net additional cash available (firm lines)** | **−11.5** | **+2.6** |
 
 | Conditional lines (only if the firm position allows) | Cost |
 |---|---:|
 | Aid steps towards 0.7% (C08) | up to −14.6 by 2031 |
 | BBC protected-core grant once the licence ends (C06) | −1.8 to −3.4 |
 | Housing beyond temporary accommodation, if cost-effective (C05) | up to −2.4 more by 2037 |
-| Disability Employment Guarantee | to be costed |
 | CGT base reform (R04) | not yet costed |
 
-**Reading it.** With the wealth tax funding the Essentials Guarantee (decided 11 December 2026), the
-firm programme runs from a shortfall of about £5bn to a surplus of about £6bn a year. The wealth tax
-roughly covers the guarantee's £6.8bn; the remaining risk is mainly the vice earmark moving £2.4–3.6bn
-from elsewhere and whether the wealth tax lands at the low end. If it does, efficiency, phasing or a
-lower free-money level close the rest. Care is funded by its own contribution.
+**Reading it.** With the wealth tax funding the Essentials Guarantee and the NHS and capital additions
+now included, the firm programme runs from a shortfall of about £11.5bn to a surplus of about £2.6bn a
+year around 2031. The biggest uncertain lines are the dental service and hospital backlog (estimates),
+the vice earmark moving £2.4–3.6bn from elsewhere, and where the wealth tax lands. Under the fiscal
+rule the gap is closed by efficiency, phasing the larger additions (dental access, hospital backlog,
+roads) and the Essentials Guarantee roll-out, before any further tax. Care is funded by its own contribution.
 Under the fiscal rule (decision C24), aid steps, a BBC grant and further housing happen only from a
-positive balance, and the wealth tax is used only if the firm lines cannot be met any other way. NHS
-front-line, water, energy and transport costs are still largely outside this table and need adding.
+positive balance, and the wealth tax is used only if the firm lines cannot be met any other way. Government baseline programmes (DHSC budget, Warm Homes Plan, NPR, Sizewell C, grid) are not counted;
+only Foundations additions are (see [NHS and capital programmes](./nhs-and-capital-programmes.md)).
 
 ## Still to do
 

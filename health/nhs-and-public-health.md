@@ -119,6 +119,9 @@ contribution belongs in social care, where the gap is.
 
 ## Primary care, dentistry and the path to 18 weeks
 
+*Costs of the additions in this section (dental service, hospital repair backlog, crisis cover) are in
+[NHS and capital programmes](../budget/nhs-and-capital-programmes.md).*
+
 **The waiting list needs a trajectory, not a slogan.** At the end of September 2026, 7.4 million
 treatment pathways were waiting, and 65.8% had waited under 18 weeks, against the 92% constitutional
 standard.[^rtt] About 1.7 million new pathways start every month. To reach 92% the NHS must treat
