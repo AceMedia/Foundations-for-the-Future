@@ -41,9 +41,10 @@ checked independently.
 | R03 | Annual wealth tax, 1% above £10m | R | Cash, uncertain (avoidance, valuation, flight) | New | 6.2 | 8.8 | – | L | [wealth-tax](./wealth-tax.md) |
 | R04 | CGT aligned with income tax rates, with indexation | R | Cash, highly uncertain (behaviour) | New | 0 | 4 | – | L | [tax-revenue](./tax-revenue.md) |
 | R05 | Proportional property tax replacing council tax and residential SDLT | R | Neutral by design (0.71%) | New | 0 | 0 | – | M | [tax-revenue](./tax-revenue.md) |
+| R06 | 1% care contribution (employees, employers, self-employed), ring-fenced to care | R | Cash, new tax | New | 11.0 | 12.0 | CARE | M | [adult-social-care-costs](./adult-social-care-costs.md) |
 | R02 | BBC net new commercial income | R | Cash (BBC, not Exchequer) | New | 0.35 | 2.0 | BBC | L | [bbc-funding](./bbc-funding.md) |
 | C01 | Dementia and end-of-life care guarantee | C | Recurring | New | 5.2 | 7.4 | CARE, VICE | M | [social-care-and-end-of-life-savings](./social-care-and-end-of-life-savings.md) |
-| C02 | Adult social care settlement | C | Recurring | New | TBD | ~8 gap | CARE | L | [adult-social-care](../health/adult-social-care.md) |
+| C02 | Adult social care settlement (demand, fair fees, Band 3 pay), net of govt £0.5bn, 2028/29 | C | Recurring | New | 8.2 | 8.2 | CARE | M | [adult-social-care-costs](./adult-social-care-costs.md) |
 | C03 | Defence toward 2.5% of GDP | C | Recurring | Partly Govt | TBD | ~13 | – | M | [defence](../defence/defence-and-aid-resilience.md) |
 | C04 | Direct-provision welfare, per million households taking it | C | Recurring, net of cash replaced | New | 0.15 | 1.4 | WELFARE-ADMIN, FOOD | L | [welfare-savings](./welfare-savings.md) |
 | C05 | Housing build-out: net cost of homes (debt service less net rent); capital £4.8–12.1bn/yr financed; target: end TA by 2031 then 30k/yr | C | Recurring, rising | New, on top of Govt £1.5bn | 0.25 (2028) | 3.9 (2037) | HOUSING | L | [housing-savings](./housing-savings.md) |
@@ -109,6 +110,8 @@ not counted here as Foundations savings or revenue.
 | New tax revenue (R03 wealth tax, R04 CGT), committed to C01, C05 and C08 first | 6.2 | 12.8 |
 | Vice earmark (R01), a transfer needing an offset | 2.4 | 3.6 |
 | Care guarantee (C01) | −5.2 | −7.4 |
+| Care settlement (C02), 2028/29 | −8.2 | −8.2 |
+| Care contribution (R06), ring-fenced to C01 and C02 | 11.0 | 12.0 |
 
 The care guarantee alone uses most of the cashable savings. Everything else in the cost side (C02 to
 C07) is still unfunded beyond phasing, financing, growth and the tax reforms. That is the same honest

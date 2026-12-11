@@ -86,11 +86,15 @@ catastrophic costs. *Cons:* needs a serious funding decision and reform. **Recom
 ## The proposals (under the lead option)
 
 1. **Settle the funding through a hybrid model.** Put adult social care on a sustainable footing with
-   a **modest dedicated care contribution that everyone pays into, topped up from general taxation,
-   and a lifetime cap** so no one loses everything. This shares the cost across society and across
+   a **dedicated 1% care contribution paid by workers, employers and the self-employed** (an estimated
+   £11–12bn a year), **topped up from general taxation, and a lifetime cap** so no one loses everything. This shares the cost across society and across
    generations rather than leaving individuals exposed, draws on the German and Japanese care-insurance
    models (see [international comparisons](../budget/international-comparisons.md)), and builds on the
-   [end-of-life and dementia](./end-of-life-and-dementia-care.md) proposals and the care cap.
+   [end-of-life and dementia](./end-of-life-and-dementia-care.md) proposals and the care cap. The
+   settlement costs about **£8.2bn a year by 2028/29** (demand, fair fees, care pay at NHS Band 3);
+   with the cap and dementia guarantee, care needs £13.4–15.6bn of new money. The cap is set here and
+   costed once in [social care and end-of-life](../budget/social-care-and-end-of-life-savings.md); the
+   full model is in [adult social care costs](../budget/adult-social-care-costs.md).
 2. **Value the workforce and steady the market.** Pay care workers properly, with training and a
    career path (the [care-workforce ladder](../education/education-and-skills.md)), so providers can
    recruit and retain staff. A properly paid domestic workforce also reduces the sector's heavy

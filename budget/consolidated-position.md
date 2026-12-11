@@ -71,7 +71,7 @@ These are deliberate commitments. Figures are indicative and several overlap.
 | Commitment | Type | Indicative cost | Notes |
 |---|---|---|---|
 | Dementia and end-of-life care guarantee | Recurring | **~£5–7bn/yr** net | Part-funded by the vice earmark; the residual falls on taxation (see [social care costings](./social-care-and-end-of-life-savings.md)) |
-| Adult social care settlement (hybrid) | Recurring | Funding gap **~£8bn/yr**, part met by a dedicated contribution | The contribution funds much of it; net Exchequer cost to be modelled |
+| Adult social care settlement (hybrid) | Recurring | **£8.2bn/yr** by 2028/29 (demand, fair fees, Band 3 pay) | With the cap and dementia guarantee, £13.4–15.6bn in all, funded by a 1% care contribution (£11–12bn), the vice earmark and £0.5–4.0bn general taxation (see [adult social care costs](./adult-social-care-costs.md)) |
 | Defence toward 2.5% of GDP | Recurring | **~£13bn/yr** more by 2027 | Capability-based; partly funded by immigration savings reinvested upstream |
 | NHS front line and waits | Recurring + capital | Multi-£bn | GPs, dentistry, the £15.9bn estate backlog, cutting the waiting list |
 | Direct-provision welfare and childcare | Recurring | Multi-£bn | The provision itself (homes, food, energy, childcare places) is a real cost, partly offsetting cash payments |

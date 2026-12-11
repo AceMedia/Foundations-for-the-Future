@@ -49,6 +49,8 @@ Owner decisions on open editorial and policy choices, with the chapters they aff
 | C20 | Confirmed as drafted: jury trial kept above two years (Leveson's narrower change only); targeted-not-mass police technology; salaried public dental service; Right Care Right Person conditional on health cover; SEND tiers before any EHCP change, with a one-off deficit write-off tied to formula reform; odometer-based road charge; land-use framework and food floor; statutory frontier-AI testing; waiting-list path to 92% by March 2029; illustrative graduate tax; NAO costing before the northern base | courts, policing, nhs, mental-health, childcare, transport, environment, technology, education, constitution |
 | C21 | Pensions: consolidation plus public first-loss co-investment, **and a mandated minimum of 5% UK productive assets in large schemes' default funds by 2030** | financial-services |
 
+| C22 | Care contribution: 1% each on employees, employers and the self-employed (NI base), ring-fenced to adult social care; pensioners exempt on pension income; cap owned by the adult social care chapter, costed once in the social care and end-of-life file | adult-social-care, adult-social-care-costs, cost-register |
+
 ## Still open
 - Pace of aid restoration against other spending (modelled at 0.1 points a year from 2028; about £14.6bn/yr extra by 2031).
 - BBC trigger levels, local radio revenue share and live sport rules.
