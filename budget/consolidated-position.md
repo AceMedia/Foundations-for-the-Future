@@ -74,7 +74,7 @@ These are deliberate commitments. Figures are indicative and several overlap.
 | Adult social care settlement (hybrid) | Recurring | **£8.2bn/yr** by 2028/29, about £10–11bn by 2031 (demand, fair fees, Band 3 pay) | With the cap and dementia guarantee, £13.4–15.6bn in all, funded by a 1% care contribution (about £18.8–19.3bn UK-wide, England's share about £15.8–16.2bn, protecting the smallest employers) and the vice earmark, which roughly covers England's care in 2031 (see [adult social care costs](./adult-social-care-costs.md)) |
 | Defence | Recurring | Government baseline: about £54bn rising to almost £80bn a year by 2029 (Defence Investment Plan); the NATO 3.5% pledge by 2035 needs about £25bn a year more | This is government policy, not a Foundations addition; the framework's capability plan works within it (see [defence](../defence/defence-and-aid-resilience.md)) |
 | NHS front line and waits | Recurring + capital | Government baseline £212.3bn day-to-day and £13.9bn capital (2026/27); Foundations adds £2.1–4.2bn at full cost (dental service, hospital backlog, crisis cover), phased with a balance gate | Waiting-list path to 92% held within the baseline; see [NHS and capital programmes](./nhs-and-capital-programmes.md) |
-| Essentials Guarantee | Recurring | About £8.6–9.1bn/yr (by household type, with pensioner opt-in and running costs); the wealth tax (£6.2bn prudent) funds most of it | See [welfare savings](./welfare-savings.md) |
+| Essentials Guarantee | Recurring | About £9.7–10.7bn/yr (DWP 2026/27 rates and caseload, including rent shortfalls, pensioner opt-in and running costs); the wealth tax (£6.2bn prudent) funds most of it | See [welfare savings](./welfare-savings.md) |
 | Energy: grid, new nuclear, retrofit | Capital, financed | Government baseline: Sizewell C about £38bn on bills; Warm Homes Plan about £13.2–15bn to 2030 | Bill-financed, not counted as a tax cost; see [NHS and capital programmes](./nhs-and-capital-programmes.md) |
 | Water in public-interest ownership | Contingent | Funding during special administration, capped case by case | Not counted until a company enters administration; see [water](../environment/water-and-utilities.md) |
 | Housing build-out | Capital, financed | £4.8–12.1bn/yr capital; net running cost £0.27bn (2028) rising to £4.3bn (2037), net of savings £2.5bn, if 30,000 homes a year continued after ending temporary accommodation by 2031; further building is now conditional on cost-effectiveness | Homes for temporary-accommodation households come close to paying for themselves (about £1.4k net a year each outside London); homes for private renters cost about £12–13.5k each a year (see [housing savings](./housing-savings.md)) |
@@ -84,12 +84,12 @@ These are deliberate commitments. Figures are indicative and several overlap.
 
 The full line-by-line table is in the [cost register](./cost-register.md); this is the summary.
 
-- **Firm programme, around 2031: a shortfall of about £5bn to £14bn a year**, with the care contribution
+- **Firm programme, around 2031: a shortfall of about £6bn to £15bn a year**, with the care contribution
   at 1% (care roughly covered, from a small gap to a small surplus) and student loan reform waiting for
   balance. Only money genuinely
   available to spend is counted: ring-fenced care money stays with care, the wealth tax is counted at
   its prudent low end (£6.2bn), and overlapping savings are counted once.
-- **The drivers:** the Essentials Guarantee (about £8.6–9.1bn a year, modelled by household type with
+- **The drivers:** the Essentials Guarantee (about £9.7–10.7bn a year, modelled on DWP data with
   no household worse off),  newly costed commitments (student loan reform £1–2bn, childcare choice £0.5–1.5bn, AI in
   education £0.2–0.5bn), and the NHS and capital additions (£2.2–4.3bn, phased).
 - **Conditional commitments** (aid towards 0.7%, a BBC grant after the licence ends, housing beyond

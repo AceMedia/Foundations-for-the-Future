@@ -146,3 +146,14 @@ Shane decided: targeted taxes for essentials allowed under the fiscal rule (C41)
 waits for balance (C42); the £200 is "flexible money" (C43); anonymous food data is published openly,
 not licensed, on a lawful basis without relying on consent (C44). The firm programme is short by about
 £5–14bn a year around 2031.
+
+## Addendum: Essentials Guarantee rebuilt on DWP data (11 December 2026)
+
+The guarantee model now uses DWP's August 2026 Universal Credit statistics (7.2 million households, 6.7
+million with a payment, 44.1% with children, 37.6% of people in work, average payment £830 for a single
+person and £1,090 overall) and the 2026/27 benefit rates (single £424.90 and £338.58 under 25, couple
+£666.97, child element about £304). A single person under 25 has nothing left after essentials today.
+Core cost about £8.5bn for about 6.9 million households including Northern Ireland; with rent shortfalls,
+Pension Credit opt-in and running costs, £9.7–10.7bn. Disability and carer amounts pass through untouched.
+Work stays paying through the normal UC taper. The firm programme is now short by about £6–15bn a year
+around 2031. Household-type shares remain estimates pending Stat-Xplore family-type tables.

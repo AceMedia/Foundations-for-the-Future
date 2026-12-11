@@ -171,7 +171,7 @@ tax on fortunes over £10m** (about £6–9bn a year, funding the Essentials Gua
 replaces council tax and stamp duty rather than adding to them, capital gains reform closes
 loopholes rather than raising rates, a road charge replaces fuel duty as it falls, and harm-based vice
 duties are reformed rather than simply raised. Even so, the full programme is not yet affordable: the cost
-register shows a gap of about £5–14bn a year around 2031 that the consultation has to close.
+register shows a gap of about £6–15bn a year around 2031 that the consultation has to close.
 
 **The fiscal rule.** Every new tax has to show why spending better, cutting waste or a lighter
 alternative cannot do the same job, except that a narrowly targeted tax may fund an essential social

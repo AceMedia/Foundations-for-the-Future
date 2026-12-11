@@ -90,7 +90,7 @@ for them in bulk; people keep a larger amount of flexible money than they have l
 *Pros:* security (the home, heat, food and connection are never at risk), lower cost per household
 through bulk buying, an end to arrears and food-bank crises, and more money left over for enjoying
 life. *Cons:* less control over how essentials are bought, a major delivery programme, and a cost of
-about £8.6–9.1bn a year (by household type, including pensioner opt-in and running costs), mostly paid
+about £9.7–10.7bn a year (on DWP 2026/27 rates and caseload, including rent shortfalls, pensioner opt-in and running costs), mostly paid
 for by the wealth tax. **Recommended** (decided 11 December 2026).
 
 ---
@@ -145,7 +145,7 @@ Securing essentials directly cuts the money wasted on landlord subsidies, preven
 emergency food aid, and shifts welfare from crisis management to building public assets and human
 capacity. People are left with more flexible money, not less: a single adult goes from about £86 a month left after
 the essentials to £200, a couple from about £124 to £300, and families gain too. The cost is honest:
-about **£7.9bn a year**, plus pensioner opt-in and running costs (together about £8.6–9.1bn), because
+about **£8.5bn a year** on DWP data, plus rent shortfalls, pensioner opt-in and running costs (together about £9.7–10.7bn), because
 bulk buying saves less than the extra flexible money adds. Against that sit fewer
 evictions and rent arrears, less food-bank and crisis spending, and warmer, healthier homes, counted
 as avoided costs, not cash. The working is in [welfare savings](../budget/welfare-savings.md).

@@ -46,8 +46,8 @@ checked independently.
 | C01 | Dementia and end-of-life care guarantee | C | Recurring | New | 5.2 | 7.4 | CARE, VICE | M | [social-care-and-end-of-life-savings](./social-care-and-end-of-life-savings.md) |
 | C02 | Adult social care settlement (demand, fair fees, Band 3 pay), net of govt £0.5bn, 2028/29 | C | Recurring | New | 8.2 | 8.2 | CARE | M | [adult-social-care-costs](./adult-social-care-costs.md) |
 | C03 | Defence: government baseline (about £80bn by 2029); 3.5% by 2035 needs about £25bn more | C | Recurring | Govt baseline, not counted as new | 0 | 0 | – | M | [defence](../defence/defence-and-aid-resilience.md) |
-| C10 | Essentials Guarantee, by household type, with no household worse off and an adequacy allowance | C | Recurring, net of UC replaced | New | 7.9 | 7.9 | WELFARE, FOOD | L | [welfare-savings](./welfare-savings.md) |
-| C10a | Essentials Guarantee: Pension Credit opt-in and running costs | C | Recurring | New | 0.7 | 1.2 | WELFARE | L | [welfare-savings](./welfare-savings.md) |
+| C10 | Essentials Guarantee core, DWP 2026/27 rates and August 2026 caseload (6.9m households incl. NI est.), no household worse off, adequacy allowance | C | Recurring, net of UC replaced | New | 8.5 | 8.5 | WELFARE, FOOD | M | [welfare-savings](./welfare-savings.md) |
+| C10a | Essentials Guarantee: rent shortfalls, Pension Credit opt-in and running costs | C | Recurring | New | 1.2 | 2.2 | WELFARE | L | [welfare-savings](./welfare-savings.md) |
 | C17 | Student loan reform (inflation-only interest, earlier write-off) | C | Recurring (higher unrepaid share) | New | 1.0 | 2.0 | – | L | [education](../education/education-and-skills.md) |
 | C18 | Education for the age of AI (teacher training, tools, learning accounts) | C | Recurring | New | 0.2 | 0.5 | – | L | [education](../education/education-and-skills.md) |
 | C19 | Childcare choice, including parental care and public places where the market fails | C | Recurring | New | 0.5 | 1.5 | – | L | [childcare](../education/childcare-and-families.md) |
@@ -123,12 +123,12 @@ with care, the wealth tax is counted at its prudent low end, and lines that over
 | **Care block, England** (see note; any surplus stays with care) | **−1.2** | **0** |
 | Vice earmark (R01): the whole £2.4–3.6bn leaves existing general funds, including care's share | −3.6 | −2.4 |
 | Housing: net cost of homes to end temporary accommodation (C05, 2031) | −1.9 | −1.9 |
-| Essentials Guarantee (C10, C10a) | −9.1 | −8.6 |
+| Essentials Guarantee (C10, C10a) | −10.7 | −9.7 |
 | Wealth tax (R03), prudent low end only (upside of up to £2.6bn not spent until receipts are known) | +6.2 | +6.2 |
 | NHS front line and capital additions (C11 to C16), phased | −4.3 | −2.2 |
 | Education for the age of AI (C18) | −0.5 | −0.2 |
 | Childcare choice (C19) | −1.5 | −0.5 |
-| **Net additional cash available (firm lines)** | **−13.6** | **−4.75** |
+| **Net additional cash available (firm lines)** | **−15.2** | **−5.85** |
 
 **Care block note.** By 2031 the care settlement rises to about £10–11bn and the cap and dementia
 guarantee to about £5.6–8.0bn. The 1% contribution raises about £18.8–19.3bn UK-wide in 2028/29 after the
@@ -151,10 +151,11 @@ be costed, and HMRC warns employer contributions also reduce other tax receipts.
 | CGT base reform (R04) | not yet costed (revenue) |
 | Student loan reform (C17), gated by decision C42 | −1.0 to −2.0 |
 
-**Reading it.** After the third review, the firm programme is **short by about £5bn to £14bn a year
-around 2031**. The whole vice earmark is now counted as leaving existing funds, care runs from a small
+**Reading it.** After the third review, the firm programme is **short by about £6bn to £15bn a year
+around 2031** (with the guarantee modelled on DWP data). The whole vice earmark is now counted as leaving existing funds, care runs from a small
 gap to a small surplus, and student loan reform waits for balance (decision C42). The main drivers are
-the Essentials Guarantee (£8.6–9.1bn, of which the wealth tax's prudent £6.2bn covers most), the vice
+the Essentials Guarantee (£9.7–10.7bn on DWP data, of which the wealth tax's prudent £6.2bn covers about
+two-thirds), the vice
 earmark, newly costed commitments and the NHS and capital additions. Even with the gated NHS steps
 paused, the programme does not balance. Until it does, no conditional line can go ahead. Still to add:
 assisted dying oversight, legal aid restoration, the northern relocation, recurring SEND reform, care

@@ -154,7 +154,7 @@ The framework is now a complete first-draft Green Paper: every policy area has a
 
 The highest-leverage items:
 
-1. **Close the remaining gap.** The [cost register](./budget/cost-register.md) and [consolidated position](./budget/consolidated-position.md) now cost every major line; the firm programme is short by about £5–14bn a year around 2031. Closing it is the top priority under the fiscal rule.
+1. **Close the remaining gap.** The [cost register](./budget/cost-register.md) and [consolidated position](./budget/consolidated-position.md) now cost every major line; the firm programme is short by about £6–15bn a year around 2031. Closing it is the top priority under the fiscal rule.
 2. **Model the Essentials Guarantee with real DWP data.** Household types, earnings taper, rent shortfalls, disability additions and Northern Ireland (see [welfare savings](./budget/welfare-savings.md)).
 3. **Cost the remaining gaps:** assisted dying oversight, legal aid restoration, the northern relocation, recurring SEND reform, care providers' reimbursement and London housing risk. The betterment fund split (40/25/20/15) is settled.
 4. **Depth in the thinner chapters** (policing, courts, mental health, foreign policy) and the missing flagship sub-topics (assisted dying, primary care and dentistry, a wealth-tax position, the Mental Health Act).

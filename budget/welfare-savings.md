@@ -75,34 +75,52 @@ figure marked *est.* is an estimate to replace with DWP household data.*
 - A further 10% of the essentials' value is allowed for **adequacy**: households that under-heat or
   under-eat today get enough.
 
-### By household type, per month
+### By household type, per month (DWP 2026/27 rates and August 2026 caseload)
 
-| Household (share of UC caseload, *est.*) | UC allowance and child elements | Essentials at shop prices | Left today | Flexible money under the guarantee | Better off by | Extra cost to the state |
+| Household (share of UC households with a payment) | UC allowance and child elements | Essentials at shop prices | Left today | Flexible money under the guarantee | Better off by | Extra cost to the state |
 |---|---:|---:|---:|---:|---:|---:|
-| Single adult (55%) | £425 | £339 | **£86** | **£200** | £114 | £117 |
-| Couple, no children (5%) | £667 *est.* | £543 | £124 | £300 | £176 | £181 |
-| Lone parent, two children (25%) | £1,025 *est.* | £660 | £365 | £419 | £54 | £61 |
-| Couple, two children (15%) | £1,267 *est.* | £806 | £461 | £525 | £64 | £74 |
+| Single, 25 or over (44%, *est.*) | £425 | £339 | **£86** | **£200** | £114 | £117 |
+| Single, under 25 (6%, *est.*) | £339 | £339 | **£0** | **£200** | £200 | £203 |
+| Couple, no children (6%, *est.*) | £667 | £543 | £124 | £300 | £176 | £181 |
+| Lone parent, two children (32%, *est.*) | £1,033 | £660 | £373 | £427 | £55 | £61 |
+| Couple, two children (12%, *est.*) | £1,275 | £806 | £469 | £533 | £64 | £74 |
 
-Inputs: single allowance £424.90 (DWP 2026/27);[^uc] food £33.63 a person a week (Defra), children at
-70% *est.*;[^food] energy £1,300 (single), £1,700 (couple) *est.*, £2,166 (family, Ofgem typical);[^cap]
-water £40–50, basics £20–40, phone and broadband £25–40 *est.*; child element about £300 a month *est.*;
-couple allowance £667 *est.* Bulk prices: food 15% below retail plus 10% logistics, energy 10% below,
-basics 15% below, phone and broadband 20% below on social tariffs (*test inputs*).
+**Official inputs.**[^ucstats][^rates] 7.2 million households were on Universal Credit in August 2026, 6.7
+million of them with a payment; 44.1% of those had children; 37.6% of people on UC were in work. Average
+payments were £830 for a single person with no children, £1,470 for a couple with children and £1,090
+overall. 2026/27 rates: single £424.90 (25 or over) and £338.58 (under 25), couple £666.97, child element
+about £304, carer amount £209.34, limited capability for work and work-related activity £217.26 (new
+claims) and disabled child additions £164.79 or £514.71 a month.
+
+**Estimates still to replace.** The split of the 55.9% without children and the 44.1% with children
+between household types comes from Stat-Xplore family-type tables (shown in the bulletin's charts but not
+quoted in its text), so the shares above are *est.*; food £33.63 a person a week (Defra), children at 70%
+*est.*;[^food] energy £1,300 (single) and £1,700 (couple) *est.*, £2,166 (family, Ofgem typical);[^cap]
+water, basics, phone and broadband *est.*; bulk discounts are *test inputs*.
+
+**Disability and carer amounts pass straight through.** The limited capability, carer and disabled child
+amounts are paid on top as flexible money, untouched, because they meet extra costs; so they do not
+change the guarantee's cost. PIP stays as cash too.
 
 ### National cost
 
-Weighted across about **6.6 million** Universal Credit households, the guarantee costs about **£7.9bn a
-year** more than today (up from the £6.8bn first estimated, which scaled a single adult to everyone and
-left out the adequacy allowance).
+| Part | £bn a year |
+|---|---:|
+| Core guarantee: about 6.9 million households (6.7 million in Great Britain plus about 0.2 million in Northern Ireland, *est.*), weighted by household type | **8.5** |
+| Rent above the housing element, covered for a suitable home (about half of private renters on UC face a shortfall, *est.* £100 a month on average) | 0.5–1.0 |
+| Pension Credit households who opt in (about 30% of roughly 1.4 million, *est.*) | 0.4–0.6 |
+| Running the delivery system | 0.3–0.6 |
+| **Total** | **9.7–10.7** |
 
-What this still leaves out, to be modelled:
-- **Working households** (around a third of the caseload) get less UC; their essentials are covered and
-  withdrawn gradually as earnings rise, so work always pays. The net cost depends on that taper.
-- **Housing shortfalls** where rent is above the housing element.
-- **Pension Credit households** that opt in: at about 30% take-up of roughly 1.4 million households and
-  a similar gain, roughly **£0.4–0.6bn** a year *est.*
-- **Set-up and running costs** of the delivery system: *est.* £0.3–0.6bn a year once running.
+This replaces the earlier £7.9bn (four household types, estimated rates) and £6.8bn (one single adult
+scaled up).
+
+**Work.** With 37.6% of people on UC in work, the guarantee has to keep work paying. Earnings reduce the
+award at the normal UC taper (55p per £1 above any work allowance), and that reduction comes off flexible
+money first, then as a contribution towards the essentials, so no one loses everything on starting
+work and nobody is better off out of work than in it. The net cost of in-work households depends on
+earnings and is roughly the same per household as the table above, because the taper applies to the
+whole package.
 
 ### Delivery: the hybrid model (decided 11 December 2026)
 
@@ -143,10 +161,12 @@ shared commercially. Nobody's support depends on taking part in any optional dat
 
 ### Scoring in the cost register
 
-Line **C10**: about **£7.9bn a year**, plus about £0.4–0.6bn for pensioners who opt in and £0.3–0.6bn
-running costs. Confidence **low** until piloted.
+Line **C10**: about **£8.5bn a year** core, and **C10a** £1.2–2.2bn for rent shortfalls, pensioner
+opt-in and running costs: **£9.7–10.7bn** in all. Confidence **medium** on rates and caseload, **low** on costs until piloted.
 
 [^cap]: Ofgem (November 2026), *Energy price cap to rise by 26% from January 2027*. https://www.ofgem.gov.uk/press-release/energy-price-cap-rise-26-january-2027
 [^food]: Defra (2026), *Family Food FYE 2025*. https://www.gov.uk/government/statistics/family-food-fye-2025/family-food-fye-2025
 [^fs]: ONS (2026), *Family spending in the UK: April 2024 to March 2025*. https://www.ons.gov.uk/peoplepopulationandcommunity/personalandhouseholdfinances/expenditure/bulletins/familyspendingintheuk/april2024tomarch2025
 [^uc]: DWP, *Benefit and pension rates 2026 to 2027*; single 25+ standard allowance £424.90 a month as reported by Turn2us. https://www.turn2us.org.uk/about-us/news-and-media/latest-news/benefit-rate-increases-this-april-2026
+[^ucstats]: DWP (2026), *Universal Credit statistics, 29 April 2013 to 13 August 2026*. https://www.gov.uk/government/statistics/universal-credit-statistics-29-april-2013-to-13-august-2026/universal-credit-quarterly-statistics-29-april-2013-to-13-august-2026
+[^rates]: DWP (2026), *Benefit and pension rates 2026 to 2027*. https://www.gov.uk/government/publications/benefit-and-pension-rates-2026-to-2027/proposed-benefit-and-pension-rates-2026-to-2027
