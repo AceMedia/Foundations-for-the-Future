@@ -10,9 +10,9 @@
 > - **With the lifetime cap and dementia guarantee** (£5.2–7.4bn, costed in
 >   [social care and end-of-life](./social-care-and-end-of-life-savings.md)), care needs **£13.4–15.6bn
 >   a year** of new money.
-> - **Funding (decided 11 December 2026):** a **1% care contribution paid by workers and employers**
->   (and the self-employed), raising an estimated **£11–12bn**, plus £0.6–0.9bn from the vice earmark,
->   with **£0.5–4.0bn** from general taxation.
+> - **Funding (decided 11 December 2026):** a **0.75% care contribution each on employees, employers
+>   and the self-employed**, raising about **£14.6bn** on HMRC's figures, plus £0.6–0.9bn from the vice
+>   earmark. That covers the need, with general taxation adding at most £0.4bn at the top of the range.
 > - **Ownership:** the cap is policy in the adult social care chapter and costed once, in the
 >   social care and end-of-life file. This annex does not count it again.
 
@@ -63,14 +63,17 @@ It covers:
 
 ## 4. The care contribution (decided 11 December 2026)
 
-**Design:** a dedicated **1% care contribution** on earnings, paid by employees (1%), employers (1%) and
-the self-employed (1%) on the same base as National Insurance, ring-fenced by law to adult social care
+**Design:** a dedicated **0.75% care contribution** on earnings, paid by employees (0.75%), employers
+(0.75%) and the self-employed (0.75%) on the same base as National Insurance, ring-fenced by law to adult social care
 and published each year. Pensioners do not pay it on pension income.
 
-**Yield (estimate):** the 2021 Health and Social Care Levy, 1.25 percentage points on the same three
-groups plus a dividend tax rise, was expected to raise about £13bn a year.[^hscl] Scaling the National
-Insurance element to 1 point and uprating for earnings growth since 2022 gives **about £11–12bn a year
-in 2028/29**. HMRC's ready reckoner should replace this estimate.
+**Yield (HMRC):** HMRC's ready reckoner values 1 percentage point in 2026/27 at £5.3bn on the employee
+main rate, £2.0bn on the employee additional rate, £11.25bn on the employer rate and £0.88bn on the
+self-employed Class 4 rates: **£19.4bn for 1 point on all three**.[^trr] At 0.75 points that is **about
+£14.6bn a year**. (An earlier estimate in this file, scaled from the 2021 Health and Social Care Levy,[^hscl]
+put 1 point at £11–12bn; HMRC's figure replaces it, and the rate was set at 0.75% on 11 December 2026
+as a result.) These are direct effects; lower wage growth and lower corporation tax receipts from the
+employer share would reduce the net yield somewhat.
 
 **Who bears it:** working-age people and employers. Employer contributions are likely to pass partly
 into lower wage growth over time, so in practice most of the cost falls on workers. The trade-off of
@@ -81,12 +84,14 @@ route; they still contribute through the means test above the cap and through ge
 
 | Source | 2028/29, £bn/yr |
 |---|---:|
-| 1% care contribution (R06) | 11.0–12.0 |
+| 0.75% care contribution (R06) | 14.6 |
 | Vice earmark, care share under 40/25/20/15 (R01) | 0.6–0.9 |
-| General taxation (residual) | 0.5–4.0 |
+| General taxation (residual; negative means a surplus) | −2.1 to +0.4 |
 | **Total** | **13.4–15.6** |
 
-General taxation covers the residual, and the new revenue from the wealth tax and capital gains reform
+At the low end of the cost range the contribution and earmark exceed the need by up to £2.1bn; that
+surplus stays ring-fenced to care (improving access towards the Health Foundation's higher scenario)
+or the rate is trimmed. General taxation covers any residual, and the new revenue from the wealth tax and capital gains reform
 is committed to the framework's commitments first (see [tax revenue](./tax-revenue.md)).
 
 ## 6. Offsets, counted cautiously
@@ -99,3 +104,4 @@ cash, and are not counted against the cost (see the [prevention exhibit](./preve
 [^fpa]: DHSC (2025), *Fair pay agreement process in adult social care: impact assessment*. https://assets.publishing.service.gov.uk/media/68f621191c9076042263f0a2/fair-pay-agreement-process-in-adult-social-care-impact-assessment.pdf
 [^hf]: The Health Foundation, *Adult social care funding pressures 2023 to 2035*, https://www.health.org.uk/reports-and-analysis/analysis/adult-social-care-funding-pressures-2023-35 ; and *Social care fair pay agreements: a closer look at the policy and its costs* (£2.3bn and £8.7bn in 2028/29), https://www.health.org.uk/features-and-opinion/blogs/social-care-fair-pay-agreements-a-closer-look-at-the-policy-and-its
 [^hscl]: HM Government (2022), *Reversal of the Health and Social Care Levy: factsheet*. https://www.gov.uk/government/publications/the-growth-plan-factsheet-on-cancellation-of-national-insurance-rise-and-health-and-social-care-levy/reversal-of-the-health-and-social-care-levy-factsheet
+[^trr]: HMRC (June 2025), *Direct effects of illustrative tax changes* (tax ready reckoner), 2026/27 column. https://www.gov.uk/government/statistics/direct-effects-of-illustrative-tax-changes

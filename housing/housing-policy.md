@@ -11,10 +11,10 @@
 >   support; (3) **a supply-led public housebuilding and retrofit programme** *(lead option)*;
 >   (4) planning liberalisation alone.
 > - **Indicative impact:** redirecting the *growth* in housing support into capital, plus
->   ending hotel/B&B placements, roughly pays for the homes that end temporary accommodation
->   (about £1.0–1.65bn a year saved against a similar financing cost) while building a permanent
->   public asset. Housing private renters costs more than it saves in benefits (about £10–13k per
->   home a year net) and is justified by security, standards and the asset, not by savings. See [budget/housing-savings.md](../budget/housing-savings.md).
+>   ending hotel/B&B placements, comes close to paying for the homes that end temporary accommodation
+>   (about £1.0–1.65bn a year saved against a slightly higher financing cost) while building a permanent
+>   public asset. Housing private renters costs more than it saves in benefits (about £12–13.5k per
+>   home a year net, more in London) and is justified by security, standards and the asset, not by savings. See [budget/housing-savings.md](../budget/housing-savings.md).
 > - **Build target:** enough additional social homes to end temporary accommodation by about 2031
 >   (around 140,000), then 30,000 a year, on top of the government's own programme.
 > - **Timeline:** 10-year programme; pilots and capital reallocation in years 1–3.

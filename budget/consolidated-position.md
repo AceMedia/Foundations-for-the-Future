@@ -71,13 +71,13 @@ These are deliberate commitments. Figures are indicative and several overlap.
 | Commitment | Type | Indicative cost | Notes |
 |---|---|---|---|
 | Dementia and end-of-life care guarantee | Recurring | **~£5–7bn/yr** net | Part-funded by the vice earmark; the residual falls on taxation (see [social care costings](./social-care-and-end-of-life-savings.md)) |
-| Adult social care settlement (hybrid) | Recurring | **£8.2bn/yr** by 2028/29 (demand, fair fees, Band 3 pay) | With the cap and dementia guarantee, £13.4–15.6bn in all, funded by a 1% care contribution (£11–12bn), the vice earmark and £0.5–4.0bn general taxation (see [adult social care costs](./adult-social-care-costs.md)) |
+| Adult social care settlement (hybrid) | Recurring | **£8.2bn/yr** by 2028/29 (demand, fair fees, Band 3 pay) | With the cap and dementia guarantee, £13.4–15.6bn in all, funded by a 0.75% care contribution (about £14.6bn on HMRC figures) and the vice earmark, with general taxation adding at most £0.4bn (see [adult social care costs](./adult-social-care-costs.md)) |
 | Defence toward 2.5% of GDP | Recurring | **~£13bn/yr** more by 2027 | Capability-based; partly funded by immigration savings reinvested upstream |
 | NHS front line and waits | Recurring + capital | Multi-£bn | GPs, dentistry, the £15.9bn estate backlog, cutting the waiting list |
 | Direct-provision welfare and childcare | Recurring | Multi-£bn | The provision itself (homes, food, energy, childcare places) is a real cost, partly offsetting cash payments |
 | Energy: grid, new nuclear, retrofit | Capital, financed | Large, mostly off-balance-sheet | Financed through the regulated asset base and bills, not all general taxation |
 | Water in public-interest ownership | One-off transition | Large, at fair value | Offset over time by a lower cost of capital and reinvested dividends |
-| Housing build-out | Capital, financed | £4.8–12.1bn/yr capital; net running cost £0.25bn (2028) rising to £3.9bn (2037), net of savings £2.1bn, at the chosen target (end temporary accommodation by 2031, then 30,000 homes a year) | Homes for temporary-accommodation households roughly pay for themselves; homes for private renters are a net cost of about £10–13k each a year (see [housing savings](./housing-savings.md)) |
+| Housing build-out | Capital, financed | £4.8–12.1bn/yr capital; net running cost £0.27bn (2028) rising to £4.3bn (2037), net of savings £2.5bn, at the chosen target (end temporary accommodation by 2031, then 30,000 homes a year) | Homes for temporary-accommodation households come close to paying for themselves (about £1.4k net a year each outside London); homes for private renters cost about £12–13.5k each a year (see [housing savings](./housing-savings.md)) |
 | Transport, mental health, courts, policing | Recurring + capital | Multi-£bn | Each modelled in its chapter and budget file |
 
 ## 5. The honest net position

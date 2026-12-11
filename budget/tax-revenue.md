@@ -7,13 +7,14 @@ December 2026. Indicative; test inputs are marked.*
 > - **Proportional property tax:** a rate of about **0.71% of current value** would replace both
 >   council tax and residential stamp duty in England with the same revenue (about £57bn). Lower-value
 >   homes, mostly outside London and the South East, pay less; high-value homes pay more.
-> - **Capital gains aligned with income tax:** published estimates run from a **£7.8bn loss to a
->   £14bn gain** a year, depending almost entirely on how people respond. With inflation relief and
->   anti-avoidance rules, this framework scores **£0–4bn/yr** and banks nothing until outturn.
+> - **Capital gains aligned with income tax:** HMRC's own costings show higher CGT rates lose money,
+>   because people hold assets rather than sell. The framework keeps alignment **as a fairness choice**
+>   (decided 11 December 2026) and scores it honestly as **a loss of up to £7.8bn a year, to £0** with
+>   base reforms.
 > - **Annual wealth tax:** **£6.2–8.8bn/yr** (see [wealth tax](./wealth-tax.md)).
-> - **Revenue neutrality:** the property tax is neutral by design. The new money (wealth tax plus any
->   CGT gain) is **£6–13bn/yr**, but it is also needed for the care, aid and housing commitments. It
->   cannot pay for those and a cut in taxes on work at the same time. That is an open choice.
+> - **Revenue:** the property tax is neutral by design. Wealth tax plus CGT alignment comes to between
+>   **−£1.6bn and +£8.8bn a year**. Care is funded separately by the care contribution. New revenue goes
+>   to the framework's commitments first (decided 11 December 2026).
 
 ---
 
@@ -47,7 +48,34 @@ December 2026. Indicative; test inputs are marked.*
 | £1,000,000 | £7,100 | Band H average about £4,784 |
 | £2,000,000 | £14,200 | Band H average about £4,784 |
 
-Band A and H averages are the Band D average × 6/9 and 18/9. Typical lower-value homes in the North,
+Band A and H averages are the Band D average × 6/9 and 18/9.
+
+### By place: who pays more and who pays less
+
+| Area (average price, September 2026)[^hpi] | Average price | Property tax at 0.71% |
+|---|---:|---:|
+| Kingston upon Hull | £135,016 | £960 |
+| Burnley | £137,239 | £970 |
+| Sunderland | £150,440 | £1,070 |
+| Birmingham | £235,089 | £1,670 |
+| Leeds | £249,295 | £1,770 |
+| Manchester | £254,604 | £1,810 |
+| England average | £292,998 | £2,080 |
+| City of Bristol | £350,229 | £2,490 |
+| Surrey | £524,471 | £3,720 |
+| Camden | £789,180 | £5,600 |
+| Kensington and Chelsea | £1,170,938 | £8,310 |
+
+For comparison, Burnley's 2026/27 Band D council tax is about £2,549,[^burnley] and most homes there are
+in Bands A and B, which pay roughly two-thirds to three-quarters of Band D: about £1,700–1,980. The average
+Burnley home would pay about £970 instead. At the other end, the average Kensington and Chelsea home
+would pay about £8,310, several times its current council tax. The full local comparison needs each
+council's band mix and Band D rate; the direction is clear: **most households in the North, Midlands and
+coastal towns pay less, and high-value areas of London and the South East pay more.** House prices are
+falling in central London (down 15–19% in a year in Kensington and Chelsea and Westminster), so
+revaluation every few years matters.
+
+ Typical lower-value homes in the North,
 Midlands and coast pay less than now; high-value homes, concentrated in London and the South East,
 pay more. Buyers no longer pay stamp duty, which removes a tax on moving.
 
@@ -76,6 +104,7 @@ pay more. Buyers no longer pay stamp duty, which removes a tax on moving.
 
 | Estimate | Annual effect | Basis |
 |---|---:|---|
+| **HMRC ready reckoner, higher rate +10 points (24% to 34%)** | **−£0.5bn (2025/26), −£2.1bn (2026/27), −£3.6bn (2027/28)** | Official direct effect including behaviour[^trr] |
 | Office of Tax Simplification, static | +£14bn | No behaviour change[^tpa] |
 | IPPR | about +£12bn (£50bn over four years) | HMRC-style behavioural haircut of one fifth[^ippr] |
 | IG, using HMRC ready reckoner | **−£7.8bn** | Strong timing and avoidance response[^ig] |
@@ -94,8 +123,13 @@ encourage holding on, moving abroad before selling, or waiting for a lower-rate 
 
 ### Scoring
 
-Line **R04** in the [cost register](./cost-register.md): **£0–4bn/yr**, confidence low. Nothing is banked
-until two years of outturn exist. If receipts fall, rates should be revisited, not defended.
+HMRC's figures are the most authoritative, and they show the yield falling as the higher rate rises:
+a 10-point rise loses about £3.6bn a year by 2027/28, and full alignment (a rise of about 21 points)
+would very likely lose more. Shane decided on 11 December 2026 to **align anyway, as a matter of
+fairness** between income from work and income from wealth. Line **R04** in the
+[cost register](./cost-register.md) is therefore scored at **−£7.8bn to £0 a year**: the low end follows
+the IG extrapolation of HMRC's figures, the high end assumes the base reforms (no uplift at death, exit
+charge) stop most of the behavioural loss. The trade-off should be stated plainly in consultation.
 
 ## 3. Is the package revenue-neutral?
 
@@ -103,8 +137,8 @@ until two years of outturn exist. If receipts fall, rates should be revisited, n
 |---|---:|
 | Property tax replacing council tax and stamp duty | 0 (neutral by design) |
 | Wealth tax (R03) | +6.2 to +8.8 |
-| CGT alignment (R04) | 0 to +4 |
-| **New revenue** | **+6.2 to +12.8** |
+| CGT alignment (R04) | −7.8 to 0 |
+| **New revenue** | **−1.6 to +8.8** |
 
 The chapter's promise to "tax work less" and its statement that the aim is fairness "not raising the
 overall take" would need this money to go into cuts on income tax and National Insurance. But the same
@@ -121,3 +155,6 @@ allows. See the [decision log](../implementation/decision-log.md).
 [^ippr]: IPPR, *Chancellor's first step to raising tax on income from wealth leaves potential £50 billion untapped*. https://www.ippr.org/blog/chancellor-s-first-step-to-raising-tax-on-income-from-wealth-leaves-potential-50-billion-untapped-ippr-finds
 [^ig]: IG (press release), *Equalising capital gains tax with income tax rates would cost Treasury almost £8bn*. https://www.ig.com/uk/media-centre/press-release-overview/equalising-capital-gains-tax-with-income-tax-rates-would-cost-treasury-almost-8bn-IG-analysis-finds
 [^obr-cgt]: OBR, *Behavioural responses to capital tax measures*. https://obr.uk/box/behavioural-responses-to-capital-tax-measures/
+[^trr]: HMRC (June 2025), *Direct effects of illustrative tax changes* (tax ready reckoner), 2026/27 column. https://www.gov.uk/government/statistics/direct-effects-of-illustrative-tax-changes
+[^hpi]: HM Land Registry / ONS (2026), *UK House Price Index England: September 2026*. https://www.gov.uk/government/statistics/uk-house-price-index-for-september-2026/uk-house-price-index-england-september-2026
+[^burnley]: As reported by MPA Magazine from MHCLG data, *Council tax by town: full 2026 rankings vs house value*. https://www.mpamag.com/uk/news/general/council-tax-by-town-full-2026-rankings-vs-house-value/583878

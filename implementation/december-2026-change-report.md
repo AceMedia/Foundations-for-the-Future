@@ -30,8 +30,8 @@ Regulation Bill is a private members' bill.
 
 ## Remaining uncertainty
 
-- BBC trust statement, accounts and Ofcom figures are as given in the handover; the GOV.UK pages exist
-  and match on the £180 fee and Charter expiry, but the PDF figures were not re-extracted.
+- BBC accounts figures were re-checked against the published PDF on 11 December 2026 and match. The
+  trust statement's evasion rate (11.93%) and Ofcom's market figures are still as given in the handover.
 - Provision-level commencement for Tobacco and Vapes Act ss175–176, Children's Wellbeing and Schools
   Act s30, Mental Health Act changes, and devolved assisted dying positions.
 - OBR October 2026 vice receipts (about £25bn) to verify against the detailed tables.
@@ -71,3 +71,21 @@ EHCP rights while building new tiers; frontier-AI testing on a statutory footing
 mechanism owned in financial services; an NAO costing before the northern base is built. These sit
 within existing lead options. **All confirmed by Shane on 11 December 2026**, with one change: pension
 funds get a mandated 5% UK allocation in default funds by 2030 (see decision log C20, C21).
+
+## Addendum: refinements (11 December 2026)
+
+- **Care contribution:** HMRC's ready reckoner shows 1 point on employees, employers and the
+  self-employed raises about £19.4bn (2026/27), not the £11–12bn first estimated. Shane set the rate at
+  **0.75% each (about £14.6bn)**, which covers the £13.4–15.6bn need.
+- **Capital gains tax:** HMRC's ready reckoner shows a 10-point rise in the higher rate loses about
+  £3.6bn a year by 2027/28. Shane decided to **align with income tax anyway, for fairness**; it is now
+  scored at −£7.8bn to £0, and new revenue from the tax package at −£1.6bn to +£8.8bn.
+- **Housing:** running costs now use the regulator's median (£5,690 a home, not £4,500); homes for
+  households in temporary accommodation come close to break-even (net cost about £1,400 a home a year);
+  London homes cost about £22,000 a year net at an estimated £425k build cost; the programme's net cost
+  reaches about £2.5bn a year by 2037.
+- **Property tax:** a by-place table from the September 2026 House Price Index (Hull about £960 a year,
+  Kensington and Chelsea about £8,310).
+- **Graduate tax:** compared with loans (£21.4bn lent, 33% not expected to be repaid): about £14bn a year
+  higher borrowing at first, recovered over decades; rate still to calibrate.
+- **BBC:** accounts figures verified against the PDF.

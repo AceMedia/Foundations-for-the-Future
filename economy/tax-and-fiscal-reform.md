@@ -109,8 +109,10 @@ and the framework scores only the low end until real receipts are known. Inherit
 This is about fairness and a system that supports work. The property tax is designed to raise the
 same as council tax and stamp duty together: about **0.71% of a home's current value** in England,
 less than now for most lower-value homes and more for high-value ones, with deferral for anyone
-asset-rich and cash-poor. The wealth tax and capital gains reform do raise new money, about
-£6–13bn a year, and that money goes **first to the commitments in this framework** (aid, care and
+asset-rich and cash-poor. The wealth tax raises new money, about £6–9bn a year. Aligning capital
+gains with income tax is a fairness measure: HMRC's figures suggest it could lose up to £7.8bn a year as
+people hold assets rather than sell, unless the base reforms (no uplift at death, an exit charge) work.
+Any new money goes **first to the commitments in this framework** (aid, care and
 housing), with cuts to taxes on work following from growth. The working and the winners and losers
 are in [tax revenue](../budget/tax-revenue.md).
 

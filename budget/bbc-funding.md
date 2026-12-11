@@ -50,7 +50,11 @@ the year is a flow. This annex uses the stock throughout as its denominator and 
 | Commercial segment income (includes internal trading) | £2.155bn | £2.155bn |
 | Financial returns to public service, including dividends and content investment | £377m | £391m |
 
-Source: BBC Group Annual Report and Accounts 2025/26.[^accounts]
+Source: BBC Group Annual Report and Accounts 2025/26.[^accounts] *Checked against the published accounts
+PDF on 11 December 2026: licence income £3,879m, total income £5,962m, operating costs £6,046m, other
+income £2,083m, operating deficit £84m (2024/25: £132m), paid licences 22,228k and total licences
+23,253k, contract revenue £1,910m and the statement that fewer than 80% of households contribute all
+match. The accounts round collection costs to £190m; the trust statement gives £190.5m.*
 
 **The BBC already earns £1.910bn/yr from third-party contracts** (accounts note B3.2): programme and
 format sales £344m, production £457m, royalties £261m, advertising £288m (all through commercial

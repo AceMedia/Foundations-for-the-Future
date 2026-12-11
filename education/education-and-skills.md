@@ -141,7 +141,27 @@ of years, with no debt balance and no interest. Illustrative design for consulta
 above about £28,000 for 30 years** after graduation, universities funded directly by grant. The fiscal
 effect depends on the rate, threshold and duration: today much of the loan book is never repaid and
 is already a cost to the state; a graduate tax makes that cost visible each year rather than hiding it
-in loan write-offs. A full costing against the current loan system is still to do (issue #44).
+in loan write-offs. **How it compares with loans.** In 2025/26 the state lent about **£21.4bn** to students in England and
+expects **33%** of new Plan 5 full-time lending never to be repaid; only 55% of borrowers starting in
+2025/26 are expected to repay in full, and the median takes 30 years.[^loans] Since 2019 the part not
+expected to be repaid already counts as public spending when the loan is made (about £7bn a year).
+
+Switching to a graduate tax changes the timing, not the underlying cost:
+
+| | Loans now | Graduate tax |
+|---|---|---|
+| Up-front public spending | about £7bn/yr (the unrepaid share) | about £21bn/yr (all tuition and maintenance funded by grant) |
+| Effect on borrowing in early years | baseline | **about £14bn/yr higher** until graduate tax receipts build up |
+| Receipts | loan repayments, rising over decades | graduate tax, rising over decades |
+| Break-even steady state | n/a | graduate tax must raise about **£14bn/yr** once all cohorts are paying to match today's expected repayments |
+| Debt on graduates | balance with interest | none |
+
+So a graduate tax is affordable only if the framework accepts about £14bn a year of higher borrowing
+for a decade or more, recovered later, or phases it in by cohort. The illustrative 3% above about
+£28,000 for 30 years must be calibrated with DfE's graduate earnings model to reach the £14bn
+steady-state target; starting with new students only means
+roughly a third of the extra borrowing in the first year (about £4–5bn), reaching the full £14bn once
+every year group is on the new system. That calibration is the remaining work on issue #44.
 
 
 ---
@@ -202,3 +222,4 @@ Care*. https://www.gov.uk/government/publications/care-workforce-pathway-for-adu
 Apple's 2026 child-safety features. (indicative)
 [^dev-vlevel]: DfE (2026), *Post-16 pathways implementation plan*. https://www.gov.uk/government/publications/post-16-pathways-implementation-plan/post-16-pathways-implementation-plan
 [^dev-milburn]: DWP (17 November 2026), *Government commits to new settlement for young people*. https://www.gov.uk/government/news/government-commits-to-new-settlement-for-young-people-and-to-invest-in-success-rather-than-pay-for-failure
+[^loans]: DfE (2026), *Student loan forecasts for England 2025-26*. https://explore-education-statistics.service.gov.uk/find-statistics/student-loan-forecasts-for-england/2025-26

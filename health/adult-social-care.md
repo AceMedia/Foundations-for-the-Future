@@ -86,8 +86,8 @@ catastrophic costs. *Cons:* needs a serious funding decision and reform. **Recom
 ## The proposals (under the lead option)
 
 1. **Settle the funding through a hybrid model.** Put adult social care on a sustainable footing with
-   a **dedicated 1% care contribution paid by workers, employers and the self-employed** (an estimated
-   £11–12bn a year), **topped up from general taxation, and a lifetime cap** so no one loses everything. This shares the cost across society and across
+   a **dedicated 0.75% care contribution each on workers, employers and the self-employed** (about
+   £14.6bn a year on HMRC figures), **topped up from general taxation, and a lifetime cap** so no one loses everything. This shares the cost across society and across
    generations rather than leaving individuals exposed, draws on the German and Japanese care-insurance
    models (see [international comparisons](../budget/international-comparisons.md)), and builds on the
    [end-of-life and dementia](./end-of-life-and-dementia-care.md) proposals and the care cap. The
