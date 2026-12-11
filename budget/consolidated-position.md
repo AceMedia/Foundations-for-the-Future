@@ -73,7 +73,7 @@ These are deliberate commitments. Figures are indicative and several overlap.
 | Dementia and end-of-life care guarantee | Recurring | **~£5–7bn/yr** net | Part-funded by the vice earmark; the residual falls on taxation (see [social care costings](./social-care-and-end-of-life-savings.md)) |
 | Adult social care settlement (hybrid) | Recurring | **£8.2bn/yr** by 2028/29 (demand, fair fees, Band 3 pay) | With the cap and dementia guarantee, £13.4–15.6bn in all, funded by a 0.75% care contribution (about £13.8–14.8bn on HMRC figures, protecting the smallest employers) and the vice earmark, with general taxation covering any residual (see [adult social care costs](./adult-social-care-costs.md)) |
 | Defence | Recurring | Government baseline: about £54bn rising to almost £80bn a year by 2029 (Defence Investment Plan); the NATO 3.5% pledge by 2035 needs about £25bn a year more | This is government policy, not a Foundations addition; the framework's capability plan works within it (see [defence](../defence/defence-and-aid-resilience.md)) |
-| NHS front line and waits | Recurring + capital | Government baseline £212.3bn day-to-day and £13.9bn capital (2026/27); Foundations adds £2.1–4.2bn (dental service, hospital backlog, crisis cover) | Waiting-list path to 92% held within the baseline; see [NHS and capital programmes](./nhs-and-capital-programmes.md) |
+| NHS front line and waits | Recurring + capital | Government baseline £212.3bn day-to-day and £13.9bn capital (2026/27); Foundations adds £2.1–4.2bn at full cost (dental service, hospital backlog, crisis cover), phased with a balance gate | Waiting-list path to 92% held within the baseline; see [NHS and capital programmes](./nhs-and-capital-programmes.md) |
 | Essentials Guarantee and childcare | Recurring | About £6.8bn/yr at £200 a month free money, funded by the wealth tax | See [welfare savings](./welfare-savings.md) |
 | Energy: grid, new nuclear, retrofit | Capital, financed | Government baseline: Sizewell C about £38bn on bills; Warm Homes Plan about £13.2–15bn to 2030 | Bill-financed, not counted as a tax cost; see [NHS and capital programmes](./nhs-and-capital-programmes.md) |
 | Water in public-interest ownership | Contingent | Funding during special administration, capped case by case | Not counted until a company enters administration; see [water](../environment/water-and-utilities.md) |
@@ -84,8 +84,9 @@ These are deliberate commitments. Figures are indicative and several overlap.
 
 The full line-by-line table is in the [cost register](./cost-register.md); this is the summary.
 
-- **Firm programme, around 2031:** between a shortfall of about **£11.5bn** and a surplus of about
-  **£2.6bn** a year, now including the NHS front-line and capital additions (£3.3–6.5bn; see
+- **Firm programme, around 2031:** between a shortfall of about **£9.3bn** and a surplus of about
+  **£3.7bn** a year, including the NHS front-line and capital additions, phased to about £2.2–4.3bn
+  around 2031 and gated on the budget balance (full cost £3.3–6.5bn; see
   [NHS and capital programmes](./nhs-and-capital-programmes.md)). Government baseline spending, such as
   the DHSC budget, Warm Homes Plan, Northern Powerhouse Rail and Sizewell C, is not counted.
 - **Care is self-funding** through the 0.75% care contribution (about £13.8–14.8bn), within about

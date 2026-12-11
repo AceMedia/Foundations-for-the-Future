@@ -48,6 +48,19 @@ a separate cost for it, but holds the government to the trajectory.
 The northern base (relocation into existing buildings) and the point-of-use verification rules are
 small by comparison and are not separately scored.
 
+## 2a. Phasing (decided 11 December 2026)
+
+The three largest additions are phased, and **each step goes ahead only when the cost register shows
+the firm programme in balance** (the fiscal rule). Full cost is reached later rather than all at once.
+
+| Addition | Full cost (£bn/yr) | Phasing | Cost around 2031 (£bn/yr) |
+|---|---:|---|---:|
+| Salaried dental service (C11) | 1.0–2.1 | Start 2028 in the worst-served areas; full coverage by about 2035 | 0.5–1.05 |
+| Hospital repair backlog (C12) | 0.8–1.6 over 10 years | Spread over 15 years, high-risk repairs first | 0.53–1.07 |
+| Local roads backlog (C13) | 0.6–1.2 | Half pace until 2031, then full | 0.3–0.6 |
+| Crisis cover, courts, Disability Employment Guarantee (C14 to C16) | 0.9–1.6 | Not phased: these protect vulnerable people and cut backlogs now | 0.9–1.6 |
+| **Total around 2031** | **3.3–6.5** | | **2.2–4.3** |
+
 ## 3. Capital financed outside general taxation
 
 | Programme | How it is paid for | Effect on this ledger |
@@ -60,9 +73,11 @@ small by comparison and are not separately scored.
 
 ## 4. What it does to the overall position
 
-Adding £3.3–6.5bn a year of firm NHS and capital additions to the firm programme (a shortfall of about
-£5bn to a surplus of about £6bn, with the wealth tax) gives a range from **a shortfall of about £11.5bn
-to a surplus of about £2.6bn a year** around 2031. See the [cost register](./cost-register.md).
+With phasing, the additions cost about £2.2–4.3bn around 2031 rather than £3.3–6.5bn. Added to the firm
+programme (a shortfall of about £5bn to a surplus of about £6bn, with the wealth tax), that gives
+**a shortfall of about £9.3bn to a surplus of about £3.7bn a year** around 2031. The balance gate means
+the phased steps simply wait if the low end materialises, so the programme does not borrow to fund
+them. See the [cost register](./cost-register.md).
 
 ## 5. What is still estimated
 

@@ -67,6 +67,8 @@ Owner decisions on open editorial and policy choices, with the chapters they aff
 
 | C34 | **Use the wealth tax** (1% above £10m, about £6.2–8.8bn) to fund the Essentials Guarantee and close the gap, rather than phasing the guarantee in. Modifies C26 (no longer a reserve) | tax-and-fiscal-reform, wealth-tax, tax-revenue, cost-register, consolidated-position |
 
+| C35 | **Phase the NHS and capital additions**: dental service from 2028 to full coverage by about 2035; hospital repair backlog over 15 years, high-risk first; roads at half pace until 2031; each step only when the cost register shows the firm programme in balance. Crisis cover, courts and the Disability Employment Guarantee are not phased | nhs-and-capital-programmes, cost-register, consolidated-position |
+
 ## Still open
 - Pace of aid restoration against other spending (modelled at 0.1 points a year from 2028; about £14.6bn/yr extra by 2031).
 - BBC trigger levels, local radio revenue share and live sport rules.

@@ -120,8 +120,8 @@ Conditional commitments switch on only if that number is positive.
 | Housing: net cost of homes to end temporary accommodation (C05, 2031) | −1.9 | −1.9 |
 | Essentials Guarantee (C10) at £200 a month free money | −6.8 | −6.8 |
 | Wealth tax (R03), funding the Essentials Guarantee | +6.2 | +8.8 |
-| NHS front line and capital additions (C11 to C16) | −6.5 | −3.3 |
-| **Net additional cash available (firm lines)** | **−11.5** | **+2.6** |
+| NHS front line and capital additions (C11 to C16), phased, around 2031 | −4.3 | −2.2 |
+| **Net additional cash available (firm lines)** | **−9.3** | **+3.7** |
 
 | Conditional lines (only if the firm position allows) | Cost |
 |---|---:|
@@ -131,11 +131,11 @@ Conditional commitments switch on only if that number is positive.
 | CGT base reform (R04) | not yet costed |
 
 **Reading it.** With the wealth tax funding the Essentials Guarantee and the NHS and capital additions
-now included, the firm programme runs from a shortfall of about £11.5bn to a surplus of about £2.6bn a
-year around 2031. The biggest uncertain lines are the dental service and hospital backlog (estimates),
-the vice earmark moving £2.4–3.6bn from elsewhere, and where the wealth tax lands. Under the fiscal
-rule the gap is closed by efficiency, phasing the larger additions (dental access, hospital backlog,
-roads) and the Essentials Guarantee roll-out, before any further tax. Care is funded by its own contribution.
+phased (decided 11 December 2026), the firm programme runs from a shortfall of about £9.3bn to a
+surplus of about £3.7bn a year around 2031. The phased additions (dental service, hospital backlog,
+roads) only step up when the register shows balance, so at the low end they wait rather than add to
+borrowing. The remaining uncertainty is mainly the vice earmark (£2.4–3.6bn moved from elsewhere),
+where the wealth tax lands, and the estimated NHS figures. Care is funded by its own contribution.
 Under the fiscal rule (decision C24), aid steps, a BBC grant and further housing happen only from a
 positive balance, and the wealth tax is used only if the firm lines cannot be met any other way. Government baseline programmes (DHSC budget, Warm Homes Plan, NPR, Sizewell C, grid) are not counted;
 only Foundations additions are (see [NHS and capital programmes](./nhs-and-capital-programmes.md)).
