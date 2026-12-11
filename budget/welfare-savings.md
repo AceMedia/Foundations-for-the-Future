@@ -41,7 +41,7 @@ This file captures **efficiency gains and avoided costs** within the welfare sys
 
 ## Verified anchor figures
 
-- Benefit sanctions were found to cost more to administer than they save (National Audit Office, 2016).
+- The National Audit Office (2016) found that the overall fiscal effect of benefit sanctions was unknown, and that DWP did not know whether they worked as intended.
 - Loneliness costs UK employers around **£2.5bn/yr** (British Red Cross).
 
 
@@ -61,6 +61,14 @@ The cost of the direct-provision model itself (procuring homes, food and energy 
 ---
 
 ## Direct provision: cost envelope (December 2026)
+
+> **Revised 11 December 2026:** provision in kind is now **voluntary opt-in**, with cash as the default,
+> and everyone on benefits gets a **protected basic living and well-being allowance**. Each £10 a week
+> added for about 7 million benefit households (6.58 million on Universal Credit plus other disability
+> and legacy benefit households, an estimate) costs about **£3.6bn a year**; ring-fencing part of
+> existing awards instead costs nothing extra but gives less. The envelope below now applies only to
+> households that opt in, and the energy figure should use single-person consumption for single
+> adults.
 
 *Built for issue #29. Indicative; test inputs are marked. The question is what it costs to provide
 housing, energy and food in kind, net of the cash it replaces, with a cash option for anyone who wants

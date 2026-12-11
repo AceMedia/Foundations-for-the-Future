@@ -9,10 +9,11 @@
 >   widespread, and food bank use has become permanent.
 > - **The options:** keep cash-and-hope, give more cash through a universal basic income, or provide
 >   the essentials directly.
-> - **Lead option:** **secure the essentials directly** (guaranteed housing, covered bills, bulk
->   food), with a well-being budget and personal-development support, treating welfare as investment
->   in people.
-> - **Timeline:** shift from crisis management to direct provision over a decade.
+> - **Lead option:** **cash stays the default, with a protected basic living and well-being allowance
+>   for everyone on benefits, including disability benefits, so life is about more than survival;
+>   anyone can opt in to cheaper bulk-procured food and energy**, alongside secure social homes and
+>   personal-development support (revised 11 December 2026).
+> - **Timeline:** build the opt-in schemes and the allowance over a parliament.
 >
 > *Costings are indicative; the detailed figures live in the budget files.*
 
@@ -76,33 +77,38 @@ and unconditional. *Cons:* in a market short of affordable housing and energy, m
 swallowed by rent and bills without fixing supply, and it does not secure the essentials people
 actually need. Not the lead.
 
-**Option 3: Direct provision *(lead option)*.** Secure housing, bills, and food directly, with a
-well-being budget and personal-development support. *Pros:* guarantees stability, cuts waste and
-landlord subsidy, improves health, and frees people's cash for things that improve their lives.
-*Cons:* needs the housing and food systems built to deliver it. **Recommended.**
+**Option 3: Direct provision by default.** Secure housing, bills and food in kind for everyone on
+benefits. *Pros:* guarantees stability and buys essentials cheaply. *Cons:* takes choice away from
+adults, risks leaving too little spendable cash, and means running two systems. Not the lead.
+
+**Option 4: Cash by default, a protected well-being allowance, and opt-in provision *(lead option)*.**
+People keep control of their money. Everyone on benefits, including disability benefits, gets a basic
+living and well-being allowance that is never reduced by sanctions or deductions, so there is always
+money for a social life, a hobby, a trip out. Anyone can opt in to bulk-procured food and a social
+energy tariff that cost less than buying alone. *Pros:* dignity, choice, lower admin, and cheaper
+essentials for those who want them. *Cons:* the allowance costs money and the opt-in schemes need
+building. **Recommended** (decided 11 December 2026).
 
 ---
 
 ## The proposals (under the lead option)
 
-1. **Guarantee housing.** Redirect housing support into council housing the state owns, with rents
-   covered within the welfare budget, building a public asset and cutting homelessness, in step with
-   the [housing chapter](../housing/housing-policy.md).
-2. **Secure essential bills.** Cover electricity, gas, and water within the welfare budget so people
-   are not at the mercy of volatile energy markets, preventing cold-home harm and crisis spending.
-3. **Provide food through bulk procurement.** Extend the state's existing bulk food systems to
-   households, with tailored nutrition and dietician input, cutting cost, ill health, and waste, in
-   step with [bulk food procurement](./bulk-food-procurement.md).
-4. **A cash option for anyone who wants it.** Housing, energy and food are guaranteed in kind by
-   default, but anyone can choose the cash equivalent instead. This protects autonomy for disabled
-   people, carers and anyone whose needs a standard package does not fit, and it stops direct
-   provision becoming control.
-5. **A well-being budget.** A dedicated allowance for community, recreation, and personal growth,
-   because people need more than food and shelter, with light accountability rather than punishment.
-5. **Personal development, not sanctions.** Replace punitive assessments and sanctions with training,
+1. **Secure homes.** Housing support moves over time into social homes the state owns, starting with
+   ending temporary accommodation, in step with the [housing chapter](../housing/housing-policy.md).
+2. **A basic living and well-being allowance for everyone on benefits.** A protected part of every
+   benefit award, including disability benefits, that can never be reduced by sanctions, debt
+   deductions or in-kind schemes, set so people can enjoy life, not just survive it. The amount is for
+   consultation; each £10 a week for about 7 million households costs roughly £3.6bn a year if it is
+   added on top of current awards, or nothing extra if it is carved out of them and protected (see
+   [welfare savings](../budget/welfare-savings.md)).
+3. **Opt-in essentials at lower cost.** Anyone can choose a social energy tariff with a metered
+   allowance, and food from bulk procurement with tailored nutrition, paid from their award at below
+   retail cost, in step with [bulk food procurement](./bulk-food-procurement.md). Choosing it is
+   voluntary and reversible.
+4. **Personal development, not sanctions.** Replace punitive assessments and sanctions with training,
    apprenticeships, volunteering, and coaching, and for those who cannot work, support focused on
    quality of life, linking to [disability policy](./disability-policy.md).
-6. **Easy, non-punitive recovery and medical relief.** Build confidential routes into addiction
+5. **Easy, non-punitive recovery and medical relief.** Build confidential routes into addiction
    treatment, treat relapse as a health setback, and ensure clinically prescribed cannabis and
    related products face low or zero vice duty so patients are not priced like leisure consumers, in
    step with [vice taxation](../health/vice-taxation-and-betterment.md).
@@ -122,7 +128,7 @@ covered. The figures belong in the budget files and the welfare-savings file.
 
 - **Years 1-3:** begin redirecting housing support into council housing; pilot direct food provision
   and the well-being budget; replace sanctions with development support.
-- **Years 3-7:** scale direct provision of housing, bills, and food; embed recovery support.
+- **Years 3-7:** scale the opt-in food and energy schemes and the social housing supply; embed recovery support.
 - **Years 7-10:** a welfare system that secures essentials directly and invests in people.
 
 ---

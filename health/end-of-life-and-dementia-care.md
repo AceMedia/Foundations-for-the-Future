@@ -8,7 +8,9 @@
 >   just £14,250 to £23,250, while care can cost over £60,000 a year.
 > - **The options:** the means-tested status quo, a simple care cap, or a funded guarantee.
 > - **Lead option:** a **Dementia and End-of-Life Care Guarantee** that protects ordinary savings,
->   funds the dementia premium, improves palliative care at home, and provides a dignity allowance.
+>   funds the dementia premium, improves palliative care at home, and provides a dignity allowance;
+>   and a **legal right to assisted dying for terminally ill adults** with strict safeguards, so no one
+>   has to suffer at the end of life.
 > - **Timeline:** legislate the guarantee and care cap over a parliament.
 
 Old age should not become a forced liquidation event.
@@ -366,7 +368,7 @@ The fund could draw from four sources.
 | Lower delivery costs through public-service rehabilitation | Carefully supervised, non-sensitive work can support food packing, equipment repair, gardens, laundry, logistics, and maintenance | Not a main funding source; should reduce some support costs while building skills |
 | Mature savings from wider repo reforms | Housing, welfare, nutrition, and admin reform reduce downstream pressure | Existing repo estimate: £3-6bn annual steady-state savings |
 
-A modest earmark is meaningful. Ten percent of alcohol, tobacco, and betting/gaming duties would be about **£2.4 billion** on 2025/26 OBR estimates. Fifteen percent would be about **£3.6 billion**, close to the government's previous estimate for restoring the adult social care charging reforms. That does not solve every social care problem, but it shows the scale is not fantasy.
+A modest earmark is meaningful. Ten percent of alcohol, tobacco, and betting/gaming duties would be about **£2.4 billion** on 2025/26 OBR estimates. Fifteen percent would be about **£3.6 billion**, close to the government's previous estimate for restoring the adult social care charging reforms. That does not solve every social care problem, but it shows the scale is not fantasy. *Under the Betterment Fund's 40/25/20/15 rule (settled 11 December 2026), care actually receives 25% of the earmark, about £0.6–0.9bn; the rest of the guarantee is funded by the care contribution (see [adult social care costs](../budget/adult-social-care-costs.md)).*
 
 The funding split could be:
 
@@ -392,7 +394,7 @@ The direct cost should be shown separately from the repo's existing **£3-6 bill
 The honest fiscal treatment is:
 
 - core reform cost: **TBD**, using the previous £3.7bn charging reform estimate as a scale marker;
-- earmarked vice-tax contribution: **£2.4-£3.6bn** if 10-15% of current alcohol, tobacco, and gambling duties is allocated;
+- earmarked vice-tax contribution: about **£0.6–0.9bn**, care's 25% share of a 10–15% earmark under the Betterment Fund rule; the care contribution funds the rest;
 - additional future revenue: **TBD** from regulated adult-use markets;
 - wider-system savings: **TBD**, with conservative modelling through the health and welfare savings files.
 
@@ -437,8 +439,8 @@ costs. *Cons:* needs a serious funding settlement. **Recommended.**
 
 ## Assisted dying
 
-Assisted dying is the hardest question at the end of life, and a genuine matter of conscience on
-which people of good faith disagree. **This framework supports a legal right to assisted dying for
+No one should have to suffer at the end of their life. The end of a life should be as peaceful and
+comfortable as we can make it, and for some people that means choosing when. **This framework supports a legal right to assisted dying for
 terminally ill adults with mental capacity, with strict safeguards.** That means a terminal diagnosis
 with a defined prognosis, a settled and voluntary wish confirmed more than once, independent assessment
 by two doctors, independent review before anything proceeds, and a reflection period. It should sit
@@ -446,9 +448,13 @@ alongside, never instead of, guaranteed palliative care. In England and Wales th
 (End of Life) Bill is before Parliament; it is not law. Health is devolved, so Scotland and Wales
 decide their own positions. A free vote remains the right way for Parliament to decide.
 
-Two things hold, and they are conditions of this support. First, no one should ever feel pressure to choose death because
-care, pain relief, or support was lacking; making that impossible is the whole point of the dignity
-guarantee above. Second, any change would need strict safeguards against coercion. The job of this
+Three things hold, and they are conditions of this support. First, everyone has access to excellent
+palliative and hospice care, at home if they want it, so the choice is real and never made because
+care, pain relief or support was lacking; the dignity guarantee exists to guard against that. Second,
+strict safeguards against coercion, with independent advocacy and accessible communication for
+disabled people, and disability, poverty or a lack of care are never acceptable reasons to steer
+anyone towards it. Third, assisted dying is **never** treated as a way to save public money; it appears
+nowhere in the framework's costings as a saving. The job of this
 chapter is to make palliative and end-of-life care so good that the choice, however it is settled, is
 never made out of neglect.
 

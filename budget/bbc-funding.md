@@ -157,8 +157,14 @@ There are 23.25m licences in total.
 Licence revenue still to find
 − collection costs genuinely avoided (up to £190.5m once the licence ends)
 − verified efficiency savings
-+ new costs (ad sales, compliance, the ad-free tier, regulator oversight)
++ any new public costs not already netted off the commercial figures (for example regulator oversight)
 = **independent public grant for the protected core**
+
+Ad sales, compliance and ad-free tier costs are already deducted in the *net* incremental income above,
+so they are not added again. On the whole-BBC basis, which also closes the existing £84m operating
+deficit, the remaining annual requirement after removing collection costs is about **£3.42bn**
+(cautious), **£2.62bn** (larger growth) or **£1.77bn** (stretch), before verified efficiencies. The grant
+for the protected core alone should be built from service-level costs, which is still to do.
 
 The grant is the guarantee. If net commercial income falls short, the grant covers the protected core
 and the licence phase-out pauses. Core services are never cut ahead of verified income.

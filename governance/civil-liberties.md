@@ -54,7 +54,7 @@ in a shouting match.
 *Checked 11 December 2026. These update the evidence; they do not change the lead option. See the [legal delta register](../implementation/legal-delta-register.md).*
 
 - The national Digital ID programme has been cancelled (GDS, July–September 2026 report); One Login and Wallet continue.[^dev-gds]
-- Regulations raising the minimum age for social media to 16 were laid on 8 December 2026, with a proposed start on 26 May 2027. This is in direct tension with this framework's device- and parent-led approach. That choice is open for consultation; until then the lead option is unchanged.[^dev-u16]
+- Regulations raising the minimum age for social media to 16 were laid on 8 December 2026, with a proposed start on 26 May 2027. This is in direct tension with this framework's device- and parent-led approach. Shane decided on 11 December 2026 to keep the device- and parent-led approach and not support the regulations (decision C13).[^dev-u16]
 
 ---
 

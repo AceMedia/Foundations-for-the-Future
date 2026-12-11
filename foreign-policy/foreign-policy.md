@@ -78,7 +78,9 @@ floor, "strategic" too easily becomes an excuse to cut.
 income in phases as fiscal room allows, concentrated on preventing crises upstream and tied to
 defence, trade, and migration, with independent evaluation deciding where it goes. *Pros:* a credible
 floor plus spending that follows impact. *Cons:* restoring 0.4 points from the government's 0.3% costs
-about £14.6bn a year by 2031 (see [aid restoration](../budget/aid-restoration.md)), which must be found. **Recommended.**
+up to about £14.6bn a year at 0.7%. So there is **no fixed timetable**: each 0.1-point step (about
+£3.3–3.7bn a year) happens only when the budget allows and results justify it (decided 11 December
+2026; see [aid restoration](../budget/aid-restoration.md)). **Recommended.**
 
 ---
 
@@ -86,8 +88,9 @@ about £14.6bn a year by 2031 (see [aid restoration](../budget/aid-restoration.m
 
 1. **Restore aid to 0.7% of national income over time, spent by strategy and results.** Return to
    the 0.7% commitment in phases as fiscal room allows, and direct the money to clear goals, above all
-   preventing crises upstream, judged by measurable outcomes. The level is the commitment; results
-   decide where it goes. Each 0.1-point step costs roughly £3.3–3.7bn a year; the profile is in
+   preventing crises upstream, judged by measurable outcomes. 0.7% is the goal, not a timetable: each step
+   is taken only when the budget allows and results justify it, after care, health and disability
+   commitments at home are funded. Each 0.1-point step costs roughly £3.3–3.7bn a year; the profile is in
    [aid restoration](../budget/aid-restoration.md).
 2. **Join up the levers.** Run foreign policy, defence, trade, and migration as one strategy, so
    diplomacy, aid, and capability reinforce each other.

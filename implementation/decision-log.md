@@ -38,7 +38,7 @@ Owner decisions on open editorial and policy choices, with the chapters they aff
 | C13 | Under-16 social media: keep the parent- and device-led stance; do not support the age-16 regulations; consult on the alternative, lawfully | civil-liberties |
 | C14 | Settlement: five-year standard route, shortened by language, work and contribution milestones | immigration |
 | C15 | Aid: restore 0.7% of GNI over time, spent by strategy and results | foreign-policy, cost-register (C08) |
-| C16 | Higher education: graduate tax replacing loans. Matches the existing lead. | education-and-skills (unchanged) |
+| C16 | ~~Higher education: graduate tax replacing loans.~~ Superseded by C29 (reform loans instead). | education-and-skills (unchanged) |
 | C17a | Water: special administration for failing firms; others at regulated value less penalties. Matches the existing lead. | water-and-utilities (unchanged) |
 | C17b | Rail and local: back Great British Railways with northern priority; needs-based local equalisation with retained local revenue. Matches existing leads. | transport, local-government (unchanged) |
 
@@ -51,7 +51,17 @@ Owner decisions on open editorial and policy choices, with the chapters they aff
 
 | C22 | Care contribution: **0.75%** each on employees, employers and the self-employed (NI base; revised from 1% on 11 December 2026 after HMRC's ready reckoner showed 1% raises £19.4bn), ring-fenced to adult social care; pensioners exempt on pension income; cap owned by the adult social care chapter, costed once in the social care and end-of-life file | adult-social-care, adult-social-care-costs, cost-register |
 
-| C23 | Capital gains tax: align with income tax rates **for fairness, accepting that HMRC's figures imply a revenue loss** (a 10-point rise on the higher rate loses about £3.6bn a year by 2027/28); scored at −£7.8bn to £0 | tax-and-fiscal-reform, tax-revenue, cost-register |
+| C23 | ~~Capital gains tax: align with income tax rates~~ (superseded by C25) **for fairness, accepting that HMRC's figures imply a revenue loss** (a 10-point rise on the higher rate loses about £3.6bn a year by 2027/28); scored at −£7.8bn to £0 | tax-and-fiscal-reform, tax-revenue, cost-register |
+
+| C24 | **Fiscal rule** (from Shane's principles and Codex's review): every new tax must show why spending better, efficiency or a lighter alternative cannot do the job; every new spending commitment must state its full cost, intended outcomes and what gives way if the money is not there | All chapters, README, budget |
+| C25 | Capital gains: **reform the base, not the rates.** Tax only real gains, end the tax-free uplift at death, cut weak reliefs, set rates for reliable receipts. Replaces C23 (full alignment) | tax-and-fiscal-reform, tax-revenue, cost-register |
+| C26 | Wealth tax: kept in the Green Paper **as a last resort**, used only if efficiency and base reforms fall short; the Wealth Tax Commission's preference for reforming existing taxes stated honestly. Modifies B8 | tax-and-fiscal-reform, wealth-tax, cost-register |
+| C27 | Care contribution: employer share kept at 0.75% but **the smallest employers protected** through a higher allowance; care providers' costs reimbursed through fee rates. Modifies C22 | adult-social-care-costs |
+| C28 | Aid: 0.7% kept as the goal, but **each 0.1-point step only when the budget allows and results justify it**; no fixed timetable. Modifies C15 | foreign-policy, aid-restoration |
+| C29 | Higher education: **reform student loans instead of a graduate tax**: inflation-only interest, earlier write-off, expanded apprenticeships. Replaces C16 | education-and-skills |
+| C30 | Welfare: in-kind provision is **voluntary opt-in**; cash stays the default; **everyone on benefits, including disability benefits, gets a basic living and well-being allowance to enjoy life**. Modifies B9 | welfare-and-wellbeing-reform, welfare-savings, disability-policy |
+| C31 | Housing: end temporary accommodation first; further building **conditional on cost-effectiveness, cheapest routes first** (buying and refurbishing empty homes before new build). Modifies C18 | housing-policy, housing-savings |
+| C32 | Northern base: **relocation first** into existing buildings; Commons sittings in an existing venue; no new campus unless the NAO costing supports it. Modifies C12b | constitution-and-devolution |
 
 ## Still open
 - Pace of aid restoration against other spending (modelled at 0.1 points a year from 2028; about £14.6bn/yr extra by 2031).

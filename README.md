@@ -61,8 +61,9 @@ buildings, fewer cladding scandals.
 → *[Housing policy](housing/housing-policy.md)*
 
 ### 💷 Welfare: investment in people, not crisis management
-Replace cash-and-hope with direct provision: secure housing, bulk food procurement,
-covered essentials, and well-being budgets for dignity and growth. Finland and others show
+Keep cash and choice, add a protected basic living and well-being allowance so people on benefits
+can enjoy life, offer cheaper opt-in food and energy, secure social homes, and help disabled people
+into work through a Disability Employment Guarantee. Finland and others show
 prevention costs less than crisis.
 → *[Welfare and well-being reform](welfare/welfare-and-wellbeing-reform.md)* ·
 *[Bulk food procurement](welfare/bulk-food-procurement.md)* ·
@@ -116,8 +117,9 @@ and recycle the revenue into treatment, recovery, social care, and end-of-life d
 ### 🎓 Education: skills for real jobs
 Match education to the jobs that exist (coding, engineering, green technology) on the
 German apprenticeship model, with strong second-chance routes back into learning and work.
-Replace upfront tuition fees with a fairer graduate contribution and rebalance funding toward
-technical and vocational routes, and guarantee public childcare so parents can work.
+Make student loans fairer (inflation-only interest, earlier write-off), rebalance funding toward
+technical and vocational routes, prepare every learner for work changed by AI, and give parents real
+choice of childcare.
 → *[Education and skills](education/education-and-skills.md)* ·
 *[Childcare and families](education/childcare-and-families.md)*
 
@@ -162,6 +164,11 @@ This framework is honest about both sides of the ledger. It generates **savings*
 makes **investments** those savings help fund. It is a reallocation of how Britain spends,
 not a free lunch.
 
+**The fiscal rule.** Every new tax has to show why spending better, cutting waste or a lighter
+alternative cannot do the same job. Every new spending commitment has to state its full cost, what it
+is meant to achieve, and what gives way if the money is not there. Care for older, sick and disabled
+people comes first.
+
 **On the savings side**, preventing failure rather than managing it yields around
 **£3–6bn a year** in indicative savings. Not all of it is cash: about **£1.9–3.9bn** would release
 money from budgets, while the rest is avoided NHS demand, avoided future liabilities and wider economic
@@ -189,7 +196,7 @@ So the honest headline is **£3–6bn of savings plus ~£2.4–3.6bn of earmarke
 deliberately reinvested** into a larger programme of repair and renewal, with potential bulk and
 local procurement savings on top. It is not self-funding on day one. But looking ahead, as savings
 compound, procurement gains scale, the public asset base builds, and growth widens the tax base, the
-investment increasingly pays for itself, and builds a country that costs less to run because less of
+aim is that the investment increasingly pays for itself (an aim, not yet a demonstrated result), and builds a country that costs less to run because less of
 it is broken. Refining all of this is part of the consultation.
 → *[Full budget analysis](budget/summary-of-savings.md)* ·
 *[The consolidated position](budget/consolidated-position.md)*

@@ -70,7 +70,7 @@ and sport keep shrinking, gambling harm grows, and online safety gets fought ove
 *Checked 11 December 2026. These update the evidence; they do not change the lead option. See the [legal delta register](../implementation/legal-delta-register.md).*
 
 - The **Sporting Events Bill** received Royal Assent on 8 December 2026.[^dev-sport]
-- Regulations to raise the social media age to 16 from 26 May 2027 were laid on 8 December 2026. They conflict with proposal 9's device- and parent-led approach; that choice is open.[^dev-u16]
+- Regulations to raise the social media age to 16 from 26 May 2027 were laid on 8 December 2026. They conflict with proposal 9's device- and parent-led approach; Shane decided on 11 December 2026 to keep that approach and not support the regulations (decision C13).[^dev-u16]
 
 ---
 

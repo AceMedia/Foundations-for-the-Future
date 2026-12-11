@@ -71,36 +71,32 @@ These are deliberate commitments. Figures are indicative and several overlap.
 | Commitment | Type | Indicative cost | Notes |
 |---|---|---|---|
 | Dementia and end-of-life care guarantee | Recurring | **~£5–7bn/yr** net | Part-funded by the vice earmark; the residual falls on taxation (see [social care costings](./social-care-and-end-of-life-savings.md)) |
-| Adult social care settlement (hybrid) | Recurring | **£8.2bn/yr** by 2028/29 (demand, fair fees, Band 3 pay) | With the cap and dementia guarantee, £13.4–15.6bn in all, funded by a 0.75% care contribution (about £14.6bn on HMRC figures) and the vice earmark, with general taxation adding at most £0.4bn (see [adult social care costs](./adult-social-care-costs.md)) |
-| Defence toward 2.5% of GDP | Recurring | **~£13bn/yr** more by 2027 | Capability-based; partly funded by immigration savings reinvested upstream |
+| Adult social care settlement (hybrid) | Recurring | **£8.2bn/yr** by 2028/29 (demand, fair fees, Band 3 pay) | With the cap and dementia guarantee, £13.4–15.6bn in all, funded by a 0.75% care contribution (about £13.8–14.8bn on HMRC figures, protecting the smallest employers) and the vice earmark, with general taxation covering any residual (see [adult social care costs](./adult-social-care-costs.md)) |
+| Defence | Recurring | Government baseline: about £54bn rising to almost £80bn a year by 2029 (Defence Investment Plan); the NATO 3.5% pledge by 2035 needs about £25bn a year more | This is government policy, not a Foundations addition; the framework's capability plan works within it (see [defence](../defence/defence-and-aid-resilience.md)) |
 | NHS front line and waits | Recurring + capital | Multi-£bn | GPs, dentistry, the £15.9bn estate backlog, cutting the waiting list |
 | Direct-provision welfare and childcare | Recurring | Multi-£bn | The provision itself (homes, food, energy, childcare places) is a real cost, partly offsetting cash payments |
 | Energy: grid, new nuclear, retrofit | Capital, financed | Large, mostly off-balance-sheet | Financed through the regulated asset base and bills, not all general taxation |
 | Water in public-interest ownership | One-off transition | Large, at fair value | Offset over time by a lower cost of capital and reinvested dividends |
-| Housing build-out | Capital, financed | £4.8–12.1bn/yr capital; net running cost £0.27bn (2028) rising to £4.3bn (2037), net of savings £2.5bn, at the chosen target (end temporary accommodation by 2031, then 30,000 homes a year) | Homes for temporary-accommodation households come close to paying for themselves (about £1.4k net a year each outside London); homes for private renters cost about £12–13.5k each a year (see [housing savings](./housing-savings.md)) |
+| Housing build-out | Capital, financed | £4.8–12.1bn/yr capital; net running cost £0.27bn (2028) rising to £4.3bn (2037), net of savings £2.5bn, if 30,000 homes a year continued after ending temporary accommodation by 2031; further building is now conditional on cost-effectiveness | Homes for temporary-accommodation households come close to paying for themselves (about £1.4k net a year each outside London); homes for private renters cost about £12–13.5k each a year (see [housing savings](./housing-savings.md)) |
 | Transport, mental health, courts, policing | Recurring + capital | Multi-£bn | Each modelled in its chapter and budget file |
 
-## 5. The honest net position
+## 5. The honest net position (rebuilt 11 December 2026)
 
-Put together, the **cashable savings (~£1.9–3.9bn), immigration savings (~£1–2bn), the earmarked
-revenue (~£2.4–3.6bn, a transfer needing an offset), and any procurement upside (up to ~£1bn if not
-already counted) still do not cover the full spending programme**. The dementia and care guarantee
-alone (~£5.2–7.4bn) absorbs most of the cash, and only £0.6–0.9bn of the earmark reaches it under the
-allocation rule. The [cost register](./cost-register.md) shows the arithmetic. The rest,
-defence, the NHS front line, direct provision, and the capital programmes, requires a mix of:
+The full line-by-line table is in the [cost register](./cost-register.md); this is the summary.
 
-- **prioritisation and phasing**, since not everything happens at once (the delivery sequence is in
-  [implementation/phasing-and-delivery.md](../implementation/phasing-and-delivery.md));
-- **financing** rather than taxation for the capital-heavy items (energy, housing, water), where the
-  asset and its returns carry much of the cost;
-- **growth**, since a healthier, better-skilled, better-connected economy widens the tax base;
-- **honest trade-offs** in a full Budget, including the tax reforms in
-  [tax-and-fiscal-reform.md](../economy/tax-and-fiscal-reform.md).
+- **Firm programme, around 2031:** between a shortfall of about **£9.4bn** and a surplus of about
+  **£3.8bn** a year, before the NHS front line, water, energy and transport capital programmes.
+- **Care is self-funding** through the 0.75% care contribution (about £13.8–14.8bn), within about
+  £2bn either way of the £13.4–15.6bn it pays for.
+- **The biggest swing factors** are the vice earmark (a transfer of £2.4–3.6bn from other uses) and
+  the size of the living and well-being allowance (about £3.6bn a year for each £10 a week added).
+- **Conditional commitments** (aid towards 0.7%, a BBC grant after the licence ends, housing beyond
+  temporary accommodation, the Disability Employment Guarantee) go ahead only from a positive balance.
+- **The wealth tax is a reserve**, worth about £6–9bn a year, used only if nothing better works.
 
-So the framework should be read as **a plan to spend Britain's money better and rebuild what has
-decayed, part-funded by the savings, earmarked revenue, and potential procurement gains it generates**,
-not as a costless package. That is the honest claim, and it is a stronger one than pretending reform
-pays for everything.
+So the framework is not self-funding today, and it says so. It funds care properly with its own
+contribution, protects the vulnerable first, and makes everything else earn its place under the
+fiscal rule.
 
 ### Looking to the future
 
@@ -121,8 +117,8 @@ year-one, and the balance tilts the right way as the reforms mature:
 
 In short, the up-front call on public money is real, but it is front-loaded investment set against a
 rising stream of savings, returns, and growth. The honest near-term position is a reallocation that does
-not fully self-fund. The honest long-term position is that it increasingly pays for itself, and builds a
-country that costs less to run because less of it is broken.
+not fully self-fund. The long-term aim, not yet a demonstrated result, is that it increasingly pays for itself and builds
+a country that costs less to run because less of it is broken.
 
 ---
 

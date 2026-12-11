@@ -11,8 +11,9 @@
 >   [social care and end-of-life](./social-care-and-end-of-life-savings.md)), care needs **£13.4–15.6bn
 >   a year** of new money.
 > - **Funding (decided 11 December 2026):** a **0.75% care contribution each on employees, employers
->   and the self-employed**, raising about **£14.6bn** on HMRC's figures, plus £0.6–0.9bn from the vice
->   earmark. That covers the need, with general taxation adding at most £0.4bn at the top of the range.
+>   and the self-employed**, with the smallest employers protected, raising about **£14.8bn** before
+>   that protection and before knock-on effects on wages and profits (HMRC's 2028/29 figures), plus
+>   £0.6–0.9bn from the vice earmark. A full net Exchequer costing is still needed.
 > - **Ownership:** the cap is policy in the adult social care chapter and costed once, in the
 >   social care and end-of-life file. This annex does not count it again.
 
@@ -67,13 +68,21 @@ It covers:
 (0.75%) and the self-employed (0.75%) on the same base as National Insurance, ring-fenced by law to adult social care
 and published each year. Pensioners do not pay it on pension income.
 
-**Yield (HMRC):** HMRC's ready reckoner values 1 percentage point in 2026/27 at £5.3bn on the employee
-main rate, £2.0bn on the employee additional rate, £11.25bn on the employer rate and £0.88bn on the
-self-employed Class 4 rates: **£19.4bn for 1 point on all three**.[^trr] At 0.75 points that is **about
-£14.6bn a year**. (An earlier estimate in this file, scaled from the 2021 Health and Social Care Levy,[^hscl]
-put 1 point at £11–12bn; HMRC's figure replaces it, and the rate was set at 0.75% on 11 December 2026
-as a result.) These are direct effects; lower wage growth and lower corporation tax receipts from the
-employer share would reduce the net yield somewhat.
+**Yield (HMRC):** HMRC's ready reckoner (June 2025) values 1 percentage point at, for 2026/27, 2027/28
+and 2028/29: employee main rate £5.35bn, £5.3bn, £5.4bn; employee additional rate £2.0bn, £2.0bn,
+£2.05bn; employer rate £11.15bn, £11.25bn, £11.55bn; self-employed Class 4 rates £0.74bn, £0.88bn,
+£0.77bn.[^trr] For 2028/29, 1 point on all three is about **£19.8bn**, so **0.75 points is about £14.8bn**.
+(An earlier version of this file wrongly labelled the 2027/28 column as 2026/27.)
+
+These are direct effects only. HMRC notes that higher employer contributions also reduce earnings and
+business profits, and so income tax and corporation tax receipts, so the net Exchequer gain is lower.
+The contribution is UK-wide while the care model here is England's, so devolved governments would
+receive their share through the usual funding arrangements.
+
+**Protecting small employers (decided 11 December 2026).** The employer share applies above a higher
+employment allowance, so the smallest firms pay little or nothing; this might cost in the order of
+£0.5–1bn of yield (to be costed). Care providers' own contributions are reimbursed through the fair fee
+rates in the settlement, so care is not taxed to fund care.
 
 **Who bears it:** working-age people and employers. Employer contributions are likely to pass partly
 into lower wage growth over time, so in practice most of the cost falls on workers. The trade-off of
@@ -84,12 +93,12 @@ route; they still contribute through the means test above the cap and through ge
 
 | Source | 2028/29, £bn/yr |
 |---|---:|
-| 0.75% care contribution (R06) | 14.6 |
+| 0.75% care contribution (R06), after small-employer protection, before knock-on effects | 13.8–14.8 |
 | Vice earmark, care share under 40/25/20/15 (R01) | 0.6–0.9 |
-| General taxation (residual; negative means a surplus) | −2.1 to +0.4 |
+| General taxation (residual; negative means a surplus), before knock-on effects | −2.3 to +1.2 |
 | **Total** | **13.4–15.6** |
 
-At the low end of the cost range the contribution and earmark exceed the need by up to £2.1bn; that
+At the low end of the cost range the contribution and earmark could exceed the need by up to £2.3bn; that
 surplus stays ring-fenced to care (improving access towards the Health Foundation's higher scenario)
 or the rate is trimmed. General taxation covers any residual, and the new revenue from the wealth tax and capital gains reform
 is committed to the framework's commitments first (see [tax revenue](./tax-revenue.md)).

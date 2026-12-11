@@ -118,6 +118,28 @@ the market does not supply places, with funding rates set from a published cost 
 
 ---
 
+## Parents first: responsibility and choice (December 2026)
+
+The framework puts more responsibility, and more freedom, with parents rather than the state.
+
+- **Choice of childcare, including parental care.** Funded hours should be usable at a nursery, a
+  childminder or a family member registered as a carer, and the framework recognises parents who
+  choose to look after young children themselves. State-run nurseries fill gaps where the market fails;
+  they are not the assumed default.
+- **Clear parental duties.** Parents are responsible for school attendance, for engaging with their
+  child's education, and for managing their children's online lives. Schools and councils support them
+  with information and early help, not by taking over.
+- **Online safety led by parents.** Device-level parental controls and age signals, with platforms
+  required to provide effective parental tools and safe defaults without collecting identity documents
+  (see [civil liberties](../governance/civil-liberties.md) and
+  [point-of-use verification](../governance/point-of-use-verification.md)).
+- **Help where it is genuinely needed.** Specialist support goes first to disabled children and families
+  facing real barriers. Statutory safeguarding stays in full where parents are absent, unable or
+  unwilling to protect a child.
+
+---
+
+
 ## Costs and benefits
 
 Direct provision costs more up front than thin subsidies, but it guarantees the places that let

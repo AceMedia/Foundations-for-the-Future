@@ -1,3 +1,7 @@
+> **Read this first.** This report records the session in order. Later addenda supersede earlier
+> figures and decisions (for example cashable savings, the care contribution rate, CGT, student
+> finance and welfare provision). The current position is in the decision log and cost register.
+
 # December 2026 update: change report
 
 *Baseline: commit 7a51732 (30 June 2026). Work done 11 December 2026. Sources checked on that date.*
@@ -89,3 +93,16 @@ funds get a mandated 5% UK allocation in default funds by 2030 (see decision log
 - **Graduate tax:** compared with loans (£21.4bn lent, 33% not expected to be repaid): about £14bn a year
   higher borrowing at first, recovered over decades; rate still to calibrate.
 - **BBC:** accounts figures verified against the PDF.
+
+## Addendum: Codex review and Shane's decisions (11 December 2026)
+
+Codex (read-only review of 7a517321..748ab08) found the framework more credible but drifting towards
+more tax, borrowing and spending at once. Shane decided (decision log C24 to C32): a fiscal rule for
+every tax and commitment; capital gains base reform instead of rate alignment; wealth tax held in
+reserve; small employers protected from the care contribution; aid to 0.7% only as fiscal room allows;
+fairer student loans instead of a graduate tax; cash by default with opt-in provision and a protected
+basic living and well-being allowance; housing beyond temporary accommodation only where cost-effective;
+northern base by relocation first. New sections: Disability Employment Guarantee, education for the age
+of AI, parents first in childcare, care entitlements, and a stronger assisted dying stance (no one
+should suffer; never a cost saving). Factual fixes: HMRC year columns, BBC double counting, sanctions
+evidence, overclaims, stale figures. The net position was rebuilt from the cost register.

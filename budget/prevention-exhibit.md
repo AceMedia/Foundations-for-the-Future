@@ -58,10 +58,13 @@ to be netted off, and the saving reverses if decisions slow or arrivals rise. **
 |---|---|---|
 | Downstream cost | £2.29bn council spending on temporary accommodation, England, 2023/24 | [housing savings](./housing-savings.md) |
 | Intervention | Social homes and Housing First support | [housing](../housing/housing-policy.md) |
-| Break-even | Not yet computable: needs per-household TA cost, build or acquisition cost, financing and support costs | Issue #28 |
+| Break-even | From the December 2026 housing model: about £12,100 a year of public cost avoided per household against about £13,480 a year net cost of a new home outside London | [housing savings](./housing-savings.md) |
 
-The direction is clear but the arithmetic is not yet done. Until [housing savings](./housing-savings.md)
-models the build ramp and financing, this example is shown as **unproven**, not as a saving.
+The housing model now gives a first answer: rehousing a household from temporary accommodation into a
+new social home outside London is **close to break-even but slightly short**, a net cost of about £1,400
+a year; in London, where build costs are much higher, it costs more. Buying and refurbishing existing
+homes may do better and should be tested. **Classification:** mostly cash (council and DWP spending),
+close to break-even.
 
 ## Cases where prevention does not, or may not, pay in cash
 

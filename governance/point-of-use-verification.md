@@ -39,7 +39,7 @@ the minimum detail needed), and keeps nothing else.
 
 **Credentials held by the person, not a register held by the state.** The issuing body (DVLA, HM
 Passport Office, DWP, an NHS trust) can give a person a digital credential stating one fact, signed so
-it cannot be forged. The person keeps it in a wallet app of their choice, or on paper with a code.
+it is very hard to forge (signing reduces forgery risk; it does not make fraud impossible). The person keeps it in a wallet app of their choice, or on paper with a code.
 
 **Selective disclosure.** A credential can prove "over 18" without revealing the birth date, or "has
 the right to work" without revealing nationality or immigration history.
@@ -95,7 +95,7 @@ signal from the device or a certified credential that proves only "over 13", "ov
 providers. Under this annex the check returns only "yes, until [date]" and does not hand the employer or
 landlord an immigration history.
 
-**Voting.** Voter ID rules are set by the Representation of the People Bill. Whatever document is
+**Voting.** Voter ID rules would be changed by the Representation of the People Bill, which is not yet law. Whatever document is
 accepted, a free paper voter card must remain available, and no digital credential may be required.
 
 **Fraud.** The usual argument for a national ID is fraud. Most benefit and tax fraud is about income,

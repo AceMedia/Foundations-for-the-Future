@@ -128,7 +128,7 @@ keep fintech regulation fast but strict on consumer protection.
 
 ## Costs and benefits
 
-This is mostly about incentives and rules rather than spending. The benefit is a financial sector
+This is mostly about incentives and rules, but not entirely: a public first-loss co-investment vehicle puts taxpayers' money at risk and must be capped and costed before it starts. The benefit is a financial sector
 that invests in the real economy, keeps growing firms here, and stays stable and trusted. Figures
 belong in the budget files.
 

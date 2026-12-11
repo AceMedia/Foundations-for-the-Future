@@ -38,18 +38,19 @@ checked independently.
 | S12 | Bulk food procurement | S | Cash, if delivered | New | 0.5 | 0.7 | FOOD, PROCURE | L | [consolidated-position](./consolidated-position.md) |
 | S13 | Public procurement consolidation | S | Cash, if delivered | New | 0.1 | 0.3 | PROCURE | L | [governance-and-admin-savings](./governance-and-admin-savings.md) |
 | R01 | Vice duty earmark (10–15% of existing receipts) | R | **Transfer** | Govt receipts | 2.4 | 3.6 | VICE | M | [health-and-care-betterment-revenue](./health-and-care-betterment-revenue.md) |
-| R03 | Annual wealth tax, 1% above £10m | R | Cash, uncertain (avoidance, valuation, flight) | New | 6.2 | 8.8 | – | L | [wealth-tax](./wealth-tax.md) |
-| R04 | CGT aligned with income tax rates (decided for fairness despite revenue risk) | R | Likely revenue loss on HMRC figures | New | −7.8 | 0 | – | L | [tax-revenue](./tax-revenue.md) |
+| R03 | Annual wealth tax, 1% above £10m, **held in reserve as a last resort** | R | Not counted unless used | New | 0 | 0 (8.8 if used) | – | L | [wealth-tax](./wealth-tax.md) |
+| R04 | CGT base reform: real gains only, end uplift at death, cut reliefs | R | Not yet costed | New | 0 | 0 | – | L | [tax-revenue](./tax-revenue.md) |
 | R05 | Proportional property tax replacing council tax and residential SDLT | R | Neutral by design (0.71%) | New | 0 | 0 | – | M | [tax-revenue](./tax-revenue.md) |
-| R06 | 0.75% care contribution (employees, employers, self-employed), ring-fenced to care | R | Cash, new tax (HMRC ready reckoner) | New | 14.6 | 14.6 | CARE | M | [adult-social-care-costs](./adult-social-care-costs.md) |
+| R06 | 0.75% care contribution (employees, employers above a small-employer allowance, self-employed), ring-fenced to care | R | Cash, new tax (HMRC direct effect, before wage and profit knock-ons) | New | 13.8 | 14.8 | CARE | M | [adult-social-care-costs](./adult-social-care-costs.md) |
 | R02 | BBC net new commercial income | R | Cash (BBC, not Exchequer) | New | 0.35 | 2.0 | BBC | L | [bbc-funding](./bbc-funding.md) |
 | C01 | Dementia and end-of-life care guarantee | C | Recurring | New | 5.2 | 7.4 | CARE, VICE | M | [social-care-and-end-of-life-savings](./social-care-and-end-of-life-savings.md) |
 | C02 | Adult social care settlement (demand, fair fees, Band 3 pay), net of govt £0.5bn, 2028/29 | C | Recurring | New | 8.2 | 8.2 | CARE | M | [adult-social-care-costs](./adult-social-care-costs.md) |
-| C03 | Defence toward 2.5% of GDP | C | Recurring | Partly Govt | TBD | ~13 | – | M | [defence](../defence/defence-and-aid-resilience.md) |
-| C04 | Direct-provision welfare, per million households taking it | C | Recurring, net of cash replaced | New | 0.15 | 1.4 | WELFARE-ADMIN, FOOD | L | [welfare-savings](./welfare-savings.md) |
-| C05 | Housing build-out: net cost of homes (debt service less net rent); capital £4.8–12.1bn/yr financed; target: end TA by 2031 then 30k/yr | C | Recurring, rising | New, on top of Govt £1.5bn | 0.27 (2028) | 4.3 (2037) | HOUSING | L | [housing-savings](./housing-savings.md) |
+| C03 | Defence: government baseline (about £80bn by 2029); 3.5% by 2035 needs about £25bn more | C | Recurring | Govt baseline, not counted as new | 0 | 0 | – | M | [defence](../defence/defence-and-aid-resilience.md) |
+| C04 | Opt-in direct provision, per million households choosing it | C | Recurring, net of cash replaced | New | 0.15 | 1.4 | WELFARE-ADMIN, FOOD | L | [welfare-savings](./welfare-savings.md) |
+| C09 | Basic living and well-being allowance, per £10 a week if added on top of awards | C | Recurring | New | 0 | 3.6 | WELFARE | M | [welfare-savings](./welfare-savings.md) |
+| C05 | Housing build-out: net cost of homes (debt service less net rent); capital £4.8–12.1bn/yr financed; target: end TA by 2031; further homes conditional on cost-effectiveness | C | Recurring, rising | New, on top of Govt £1.5bn | 0.27 (2028) | 1.9 (2031); up to 4.3 (2037) if 30k/yr continued | HOUSING | L | [housing-savings](./housing-savings.md) |
 | C06 | BBC protected-core grant | C | Recurring, replaces licence | New | 1.9 | 3.5 | BBC | L | [bbc-funding](./bbc-funding.md) |
-| C08 | Restore aid from the government's 0.3% to 0.7% of GNI, 0.1 points a year from 2028 | C | Recurring | New | 3.3 (2028) | 14.6 (2031) | ASYLUM-ODA | M | [aid-restoration](./aid-restoration.md) |
+| C08 | Restore aid towards 0.7% of GNI, **conditional on fiscal room and results**; ceiling if stepped 0.1 points a year from 2028 | C | Recurring, conditional | New | 0 | 14.6 (2031 ceiling) | ASYLUM-ODA | M | [aid-restoration](./aid-restoration.md) |
 | C07 | Water, energy, transport, NHS front line, childcare | C | Capital and recurring | Mixed | TBD | TBD | – | L | chapter files |
 
 ## What the register changes
@@ -99,23 +100,38 @@ and support that produce it.
 Games Duty changes, property and savings tax rates) are the government's, not this framework's, and are
 not counted here as Foundations savings or revenue.
 
-## Net position, recomputed
+## Net position, rebuilt (11 December 2026, indicative, around 2031)
 
-| | Low | High |
+The headline is **net additional cash available to spend**, after the commitments that are firm.
+Conditional commitments switch on only if that number is positive.
+
+| Firm lines | Low | High |
 |---|---:|---:|
-| Cashable savings (S01, S02, S06, S09) | 1.9 | 3.85 |
-| Immigration (S10) | 1.0 | 2.0 |
-| Procurement upside (S12, S13), only if not already inside S06/S09 | 0.0 | 1.0 |
-| **Cash available, excluding transfers** | **2.9** | **6.85** |
-| New tax revenue (R03 wealth tax, R04 CGT), committed to C05 and C08 first | −1.6 | 8.8 |
-| Vice earmark (R01), a transfer needing an offset | 2.4 | 3.6 |
-| Care guarantee (C01) | −5.2 | −7.4 |
-| Care settlement (C02), 2028/29 | −8.2 | −8.2 |
-| Care contribution (R06), ring-fenced to C01 and C02 | 14.6 | 14.6 |
+| Cashable savings (S01, S02, S06, S09), net of the build lag | +1.9 | +3.85 |
+| Immigration (S10), net of extra staffing | +1.0 | +2.0 |
+| Procurement upside (S12, S13), only if not already inside S06/S09 | 0 | +1.0 |
+| Care: contribution (R06) less settlement and guarantee (C01, C02), ring-fenced | −1.8 | +1.4 |
+| Vice earmark (R01): receipts diverted from general funds | −3.6 | −2.4 |
+| Housing: net cost of homes to end temporary accommodation (C05, 2031) | −1.9 | −1.9 |
+| Opt-in provision (C04), up to 1 million households | −1.4 | −0.15 |
+| Living and well-being allowance (C09), if £10 a week added on top | −3.6 | 0 |
+| **Net additional cash available (firm lines)** | **−9.4** | **+3.8** |
 
-The care guarantee alone uses most of the cashable savings. Everything else in the cost side (C02 to
-C07) is still unfunded beyond phasing, financing, growth and the tax reforms. That is the same honest
-conclusion the framework already reaches; the register makes it checkable.
+| Conditional lines (only if the firm position allows) | Cost |
+|---|---:|
+| Aid steps towards 0.7% (C08) | up to −14.6 by 2031 |
+| BBC protected-core grant once the licence ends (C06) | −1.8 to −3.4 |
+| Housing beyond temporary accommodation, if cost-effective (C05) | up to −2.4 more by 2037 |
+| Disability Employment Guarantee | to be costed |
+| Wealth tax, held in reserve (R03) | +6.2 to +8.8 if used |
+| CGT base reform (R04) | not yet costed |
+
+**Reading it.** On the cautious end the firm programme is short by up to about £9bn a year, mostly
+because the vice earmark moves money from elsewhere and the well-being allowance, if added on top,
+is new spending; on the hopeful end it leaves about £4bn spare. Care is funded by its own contribution.
+Under the fiscal rule (decision C24), aid steps, a BBC grant and further housing happen only from a
+positive balance, and the wealth tax is used only if the firm lines cannot be met any other way. NHS
+front-line, water, energy and transport costs are still largely outside this table and need adding.
 
 ## Still to do
 

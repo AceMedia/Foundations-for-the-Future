@@ -42,13 +42,14 @@ Each 0.1 points of GNI is roughly **£3.3–3.7bn** a year over this period.
 - **In-donor refugee costs.** Faster asylum decisions (see [immigration savings](./immigration-savings.md))
   cut the in-UK refugee costs scored as ODA. At a fixed aid budget that moves money abroad rather than
   saving it; counting it as both an immigration saving and aid would double-count.
-- **Funding.** Over a full parliament the wealth tax (about £6–8bn/yr, see
-  [wealth tax](./wealth-tax.md)) would cover roughly half of the 2031 cost. The pace of restoration
-  should be set in each Budget, as the lead option says, "as fiscal room allows".
+- **Funding and pace (decided 11 December 2026).** There is no fixed timetable. Each 0.1-point step is
+  taken only when the budget has room after the framework's care, health and disability commitments,
+  and when independent evaluation shows the money is achieving results. The table above is the cost
+  **if** the 0.1-point-a-year path were followed; it is a ceiling for planning, not a commitment.
 
 ## Scoring in the cost register
 
-Line **C08**: £3.3bn/yr in 2028 rising to £14.6bn/yr by 2031, confidence **medium** (the ratio is
+Line **C08**: conditional; ceiling £3.3bn/yr in 2028 rising to £14.6bn/yr by 2031 if stepped each year, confidence **medium** (the ratio is
 fixed by policy; GNI growth is the main uncertainty).
 
 [^sid]: FCDO (November 2026), *Statistics on International Development: final UK ODA spend 2025*. https://www.gov.uk/government/statistics/statistics-on-international-development-final-uk-oda-spend-2025

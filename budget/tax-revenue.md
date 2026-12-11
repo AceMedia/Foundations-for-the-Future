@@ -7,14 +7,14 @@ December 2026. Indicative; test inputs are marked.*
 > - **Proportional property tax:** a rate of about **0.71% of current value** would replace both
 >   council tax and residential stamp duty in England with the same revenue (about £57bn). Lower-value
 >   homes, mostly outside London and the South East, pay less; high-value homes pay more.
-> - **Capital gains aligned with income tax:** HMRC's own costings show higher CGT rates lose money,
->   because people hold assets rather than sell. The framework keeps alignment **as a fairness choice**
->   (decided 11 December 2026) and scores it honestly as **a loss of up to £7.8bn a year, to £0** with
->   base reforms.
-> - **Annual wealth tax:** **£6.2–8.8bn/yr** (see [wealth tax](./wealth-tax.md)).
-> - **Revenue:** the property tax is neutral by design. Wealth tax plus CGT alignment comes to between
->   **−£1.6bn and +£8.8bn a year**. Care is funded separately by the care contribution. New revenue goes
->   to the framework's commitments first (decided 11 December 2026).
+> - **Capital gains: reform the base, not the rates** (decided 11 December 2026). HMRC's own costings
+>   show higher rates lose money as people hold assets; the framework taxes real gains and ends the
+>   tax-free uplift at death instead, scored at **£0 until costed**.
+> - **Annual wealth tax:** held in reserve as a last resort; would raise about £6.2–8.8bn/yr if used
+>   (see [wealth tax](./wealth-tax.md)).
+> - **Revenue:** the property tax is neutral by design; the capital gains reform is scored at £0 until
+>   costed; the wealth tax is not counted unless it is used. Care is funded separately by the care
+>   contribution.
 
 ---
 
@@ -90,7 +90,7 @@ pay more. Buyers no longer pay stamp duty, which removes a tax on moving.
   [local government](../governance/local-government.md); decided 11 December 2026).
 - Renters are affected through rents; the tax on rented homes should fall on landlords.
 
-## 2. Capital gains aligned with income tax
+## 2. Capital gains: reform the base, not the rates
 
 ### Inputs
 
@@ -104,7 +104,7 @@ pay more. Buyers no longer pay stamp duty, which removes a tax on moving.
 
 | Estimate | Annual effect | Basis |
 |---|---:|---|
-| **HMRC ready reckoner, higher rate +10 points (24% to 34%)** | **−£0.5bn (2025/26), −£2.1bn (2026/27), −£3.6bn (2027/28)** | Official direct effect including behaviour[^trr] |
+| **HMRC ready reckoner, higher rate +10 points (24% to 34%)** | **−£0.5bn (2026/27), −£2.1bn (2027/28), −£3.6bn (2028/29)** | Official direct effect including behaviour[^trr] |
 | Office of Tax Simplification, static | +£14bn | No behaviour change[^tpa] |
 | IPPR | about +£12bn (£50bn over four years) | HMRC-style behavioural haircut of one fifth[^ippr] |
 | IG, using HMRC ready reckoner | **−£7.8bn** | Strong timing and avoidance response[^ig] |
@@ -123,22 +123,25 @@ encourage holding on, moving abroad before selling, or waiting for a lower-rate 
 
 ### Scoring
 
-HMRC's figures are the most authoritative, and they show the yield falling as the higher rate rises:
-a 10-point rise loses about £3.6bn a year by 2027/28, and full alignment (a rise of about 21 points)
-would very likely lose more. Shane decided on 11 December 2026 to **align anyway, as a matter of
-fairness** between income from work and income from wealth. Line **R04** in the
-[cost register](./cost-register.md) is therefore scored at **−£7.8bn to £0 a year**: the low end follows
-the IG extrapolation of HMRC's figures, the high end assumes the base reforms (no uplift at death, exit
-charge) stop most of the behavioural loss. The trade-off should be stated plainly in consultation.
+HMRC's figures are the most authoritative. They show the yield **falling** as the higher rate rises: a
+10-point rise loses about £3.6bn a year by 2028/29. HMRC also warns that the effects are non-linear, so
+these figures cannot be stretched to cost full alignment with income tax; the £7.8bn loss quoted above
+is a third party's extrapolation, not an HMRC costing.
+
+**Decision (11 December 2026): reform the base, not the rates.** Shane reversed the earlier choice to
+align rates with income tax. The framework instead taxes only real gains, ends the tax-free uplift of
+gains at death, cuts weak reliefs and adds an exit charge, then sets rates at whatever level raises the
+most reliable revenue. Line **R04** in the [cost register](./cost-register.md) is scored at **£0 until
+HMRC or the OBR costs the package**; ending the death uplift is the measure most likely to raise money.
 
 ## 3. Is the package revenue-neutral?
 
 | | £bn/yr |
 |---|---:|
 | Property tax replacing council tax and stamp duty | 0 (neutral by design) |
-| Wealth tax (R03) | +6.2 to +8.8 |
-| CGT alignment (R04) | −7.8 to 0 |
-| **New revenue** | **−1.6 to +8.8** |
+| Wealth tax (R03), only if used as a last resort | 0 (reserve: +6.2 to +8.8) |
+| CGT base reform (R04) | 0 until costed |
+| **New revenue counted** | **0** |
 
 The chapter's promise to "tax work less" and its statement that the aim is fairness "not raising the
 overall take" would need this money to go into cuts on income tax and National Insurance. But the same

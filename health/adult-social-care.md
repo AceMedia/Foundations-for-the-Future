@@ -87,7 +87,7 @@ catastrophic costs. *Cons:* needs a serious funding decision and reform. **Recom
 
 1. **Settle the funding through a hybrid model.** Put adult social care on a sustainable footing with
    a **dedicated 0.75% care contribution each on workers, employers and the self-employed** (about
-   £14.6bn a year on HMRC figures), **topped up from general taxation, and a lifetime cap** so no one loses everything. This shares the cost across society and across
+   £14.8bn a year on HMRC figures before protecting the smallest employers), **topped up from general taxation, and a lifetime cap** so no one loses everything. This shares the cost across society and across
    generations rather than leaving individuals exposed, draws on the German and Japanese care-insurance
    models (see [international comparisons](../budget/international-comparisons.md)), and builds on the
    [end-of-life and dementia](./end-of-life-and-dementia-care.md) proposals and the care cap. The
@@ -107,6 +107,22 @@ catastrophic costs. *Cons:* needs a serious funding decision and reform. **Recom
    respite, recognition, and financial support.
 5. **Make the system understandable.** Give people clear information and a single route in, so they
    are not lost in a confusing system at the worst time.
+
+---
+
+## What people can count on (December 2026)
+
+The settlement buys **entitlements people can rely on**, for older and working-age disabled people
+alike:
+- **Maximum waits:** a care assessment within four weeks of asking, and a package in place within four
+  weeks of assessment, or within days on leaving hospital.
+- **Unpaid carers:** a right to regular respite and practical help, and a carer's assessment that leads
+  to something.
+- **Home first:** adaptations, equipment and community nursing arranged quickly, so people can stay
+  at home for as long as they want to.
+- **Continuity:** the same small team of carers wherever possible, not a stranger every visit.
+- **Fairness:** the cap protects ordinary homes and savings from catastrophic costs; it is not unlimited
+  protection of large inheritances, and the means test above the cap still applies to the wealthiest.
 
 ---
 

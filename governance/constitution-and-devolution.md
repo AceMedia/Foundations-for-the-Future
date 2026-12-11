@@ -160,9 +160,11 @@ rights, the Human Rights Act and the no-digital-ID line, which [democracy and re
 applies to public services. Greater Manchester-style devolution is set out once, in local government,
 and cross-referenced here.
 
-**Costing the northern base (decided: major departmental headquarters plus some Commons sittings).**
-The cost drivers are: relocating departmental headquarters, building on the Places for Growth
-programme's 22,000 roles; a permanent chamber and offices for Commons sittings; and travel. Some
+**The northern base: relocation first (decided 11 December 2026).** Move departmental headquarters into
+existing public buildings in the North, building on the Places for Growth programme's 22,000 roles, and
+hold some Commons sittings in an existing venue. No new parliamentary campus is built unless an
+independent costing shows it is worth it. The cost drivers are relocation, any later permanent chamber,
+and travel. Some
 costs are offset by cheaper office space outside London and by smaller London estate. No reliable
 total exists yet; the framework commits to an independent costing by the National Audit Office before
 any building is commissioned, and to reusing existing public buildings where possible.

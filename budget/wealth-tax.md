@@ -3,6 +3,10 @@
 *Budget annex to [Tax and fiscal reform](../economy/tax-and-fiscal-reform.md). Proposal: 1% a year on
 individual net wealth above £10 million. Modelled 11 December 2026. Indicative.*
 
+> **Status (11 December 2026): held in reserve as a last resort.** The Wealth Tax Commission itself
+> preferred reforming existing wealth-related taxes to a permanent annual wealth tax; this framework
+> uses it only if spending reform, efficiency and capital gains base reform fall short.
+>
 > **Summary for the reader**
 > - **Who pays:** about **22,000 individuals** (Wealth Tax Commission modelling, 2020 base).
 > - **What it raises:** about **£7.8–8.8bn/yr** before any migration response, falling to about
@@ -35,7 +39,7 @@ departures that followed the 2025 non-dom changes. It is an assumption, not an e
 
 - **Wealth growth since 2020.** The WTC base uses wealth survey data adjusted to the Rich List. Top
   wealth has probably risen in nominal terms since, which would raise the yield; it is not counted.
-- **Interaction with other reforms.** Moving capital gains towards income-tax rates and the
+- **Interaction with other reforms.** Reforming the capital gains base (ending the uplift at death) and the
   proportional property tax both fall partly on the same people. Combined behavioural responses could
   shrink the base further.
 - **Concentration risk.** A small number of very large fortunes supply much of the yield; a few

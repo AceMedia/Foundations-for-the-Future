@@ -16,7 +16,8 @@
 >   public asset. Housing private renters costs more than it saves in benefits (about £12–13.5k per
 >   home a year net, more in London) and is justified by security, standards and the asset, not by savings. See [budget/housing-savings.md](../budget/housing-savings.md).
 > - **Build target:** enough additional social homes to end temporary accommodation by about 2031
->   (around 140,000), then 30,000 a year, on top of the government's own programme.
+>   (around 140,000); beyond that, expand only where it is cost-effective, using the cheapest routes
+>   first (buying and refurbishing empty homes before new build).
 > - **Timeline:** 10-year programme; pilots and capital reallocation in years 1–3.
 
 ---

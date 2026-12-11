@@ -8,8 +8,7 @@
 >   upfront debt while technical routes are underfunded.
 > - **The options:** keep the academic, exam-led status quo, push further toward academia, or build a
 >   skills-led system with vocational parity and fairer higher-education funding.
-> - **Lead option:** a **care-led, system-wide workforce ladder**, a **graduate contribution
->   replacing upfront tuition fees**, and **funding rebalanced toward technical and vocational
+> - **Lead option:** a **care-led, system-wide workforce ladder**, **fairer student loans** (inflation-only interest, earlier write-off), and **funding rebalanced toward technical and vocational
 >   routes**, with parents kept in charge of children's online safety.
 > - **Timeline:** build the workforce ladder early; phase the funding reforms over a parliament.
 >
@@ -74,8 +73,8 @@ crisis, and graduate debt unaddressed. The do-nothing baseline.
 university access. *Cons:* deepens the neglect of technical routes and the debt problem.
 
 **Option 3: Skills-led, with vocational parity and fairer funding *(lead option)*.** Build a
-care-led, system-wide workforce ladder, give technical routes parity and funding, and replace upfront
-tuition fees with a fairer graduate contribution. *Pros:* matches education to the jobs that exist,
+care-led, system-wide workforce ladder, give technical routes parity and funding, and make student loans
+fairer (inflation-only interest, earlier write-off) and grow apprenticeships. *Pros:* matches education to the jobs that exist,
 fixes the care pipeline, and treats students fairly. *Cons:* needs sustained investment and reform.
 **Recommended.**
 
@@ -106,9 +105,10 @@ fixes the care pipeline, and treats students fairly. *Cons:* needs sustained inv
 6. **Local workforce compacts.** Tie colleges, employers, councils, NHS bodies, housing providers, and
    justice partners together in local compacts that publish shortage occupations, training places,
    interview guarantees, and progression routes, and reward public contractors who train locally.
-7. **Fairer higher-education funding.** Replace upfront tuition fees and loans with a graduate
-   contribution tied to earnings, so graduates pay according to what they earn rather than carrying
-   heavy debt from day one, and **rebalance funding toward technical and vocational routes** so
+7. **Fairer higher-education funding.** Keep income-contingent student loans but make them fair:
+   interest at inflation only, so balances stop ballooning; write-off after a shorter period; and
+   clear annual statements. Graduates repay according to what they earn without a huge borrowing jump
+   for the state (decided 11 December 2026, replacing the earlier graduate tax idea), and **rebalance funding toward technical and vocational routes** so
    apprenticeships and technical education are genuinely on a par with degrees.
 8. **Parents first on online safety.** Children's online safety is first and foremost an at-home
    issue. Empower and inform parents, supported by the controls built into devices and operating
@@ -121,7 +121,7 @@ fixes the care pipeline, and treats students fairly. *Cons:* needs sustained inv
 
 ---
 
-## Schools, teachers and the graduate tax (December 2026)
+## Schools, teachers and student finance (December 2026)
 
 **Curriculum and assessment.** Keep a knowledge-rich core but reduce the volume of terminal exams at
 16: fewer GCSE papers, more assessed coursework and a broader record of achievement (including
@@ -135,33 +135,44 @@ full, not out of existing school budgets; a cap on workload through fewer data r
 inspection system that reports in plain language; protected time for training; and targeted retention
 payments in shortage subjects and disadvantaged areas.
 
-**The graduate tax (decided 11 December 2026).** Replace tuition fee loans for new students with a
-**graduate tax**: a percentage of earnings above a threshold, collected through PAYE for a fixed number
-of years, with no debt balance and no interest. Illustrative design for consultation: **3% of earnings
-above about £28,000 for 30 years** after graduation, universities funded directly by grant. The fiscal
-effect depends on the rate, threshold and duration: today much of the loan book is never repaid and
-is already a cost to the state; a graduate tax makes that cost visible each year rather than hiding it
-in loan write-offs. **How it compares with loans.** In 2025/26 the state lent about **£21.4bn** to students in England and
-expects **33%** of new Plan 5 full-time lending never to be repaid; only 55% of borrowers starting in
-2025/26 are expected to repay in full, and the median takes 30 years.[^loans] Since 2019 the part not
-expected to be repaid already counts as public spending when the loan is made (about £7bn a year).
+**Student finance: reform loans rather than replace them (decided 11 December 2026).** In 2025/26 the
+state lent about **£21.4bn** to students in England, and expects **33%** of new Plan 5 full-time
+lending never to be repaid; only 55% of borrowers starting in 2025/26 are expected to repay in full,
+and the median takes 30 years.[^loans] A graduate tax was considered: funding universities by grant and
+collecting a percentage of graduate earnings. It was set aside because replacing repayable loans with
+grants would add roughly **£14bn a year** to public sector net borrowing in the early years (on ONS
+accounting rules for student loans), before graduate tax receipts built up. That fails the framework's
+fiscal rule.
 
-Switching to a graduate tax changes the timing, not the underlying cost:
+Instead: keep income-contingent repayment, cut interest to inflation only so balances stop growing
+in real terms, shorten the write-off period, and expand apprenticeships and employer-funded routes so
+fewer people need large loans. The cost of these changes (a higher share of lending not repaid) must be
+costed with DfE's loan model before the rates are fixed; issue #44.
 
-| | Loans now | Graduate tax |
-|---|---|---|
-| Up-front public spending | about £7bn/yr (the unrepaid share) | about £21bn/yr (all tuition and maintenance funded by grant) |
-| Effect on borrowing in early years | baseline | **about £14bn/yr higher** until graduate tax receipts build up |
-| Receipts | loan repayments, rising over decades | graduate tax, rising over decades |
-| Break-even steady state | n/a | graduate tax must raise about **£14bn/yr** once all cohorts are paying to match today's expected repayments |
-| Debt on graduates | balance with interest | none |
 
-So a graduate tax is affordable only if the framework accepts about £14bn a year of higher borrowing
-for a decade or more, recovered later, or phases it in by cohort. The illustrative 3% above about
-£28,000 for 30 years must be calibrated with DfE's graduate earnings model to reach the £14bn
-steady-state target; starting with new students only means
-roughly a third of the extra borrowing in the first year (about £4–5bn), reaching the full £14bn once
-every year group is on the new system. That calibration is the remaining work on issue #44.
+---
+
+## Education and work in the age of AI (December 2026)
+
+AI is changing what work needs and how people learn, faster than any curriculum review cycle. Education
+should prepare people to adapt for a lifetime, not only to fill today's vacancies.
+
+- **AI literacy for every pupil.** How AI tools work, where they go wrong, how to check what they
+  produce, and how to use them responsibly, built into English, maths, science and computing rather
+  than bolted on.
+- **Assessment that tests real understanding.** More spoken, practical and supervised work, so
+  qualifications show what a person knows and can do, alongside sensible use of modern tools.
+- **The human skills that matter more as machines do more.** Reasoning, writing, judgement,
+  collaboration, care, creativity and practical trades, which AI complements rather than replaces.
+- **Teachers first.** Training and time for teachers to use AI well, and approved tools that cut
+  marking and admin so teachers spend more time teaching.
+- **Lifelong retraining.** A personal learning account adults can use when their job changes, linked
+  to apprenticeships and further education colleges, so people whose work is reshaped by AI can move
+  into new roles.
+- **Access for disabled learners.** AI tools for reading, writing, speech and communication can open
+  doors for disabled pupils and adults; they should be available free through schools and colleges.
+- **Privacy and fairness.** No sale or training on pupils' data without consent, and the same quality
+  of tools for every pupil regardless of family income.
 
 
 ---
@@ -170,8 +181,7 @@ every year group is on the new system. That calibration is the remaining work on
 
 The workforce ladder and technical investment are funded partly by rebalancing higher-education
 spending, and they pay back through a stronger care system, fewer skills gaps, and higher
-productivity. A graduate contribution spreads the cost of higher education more fairly over working
-life. The figures belong in the budget files and the skills-savings file.
+productivity. Fairer loan terms spread the cost of higher education more fairly over working life. The figures belong in the budget files and the skills-savings file.
 
 ---
 
@@ -179,7 +189,7 @@ life. The figures belong in the budget files and the skills-savings file.
 
 - **Years 1-3:** stand up the workforce ladder and short certificates; set national care standards;
   begin the shift of funding toward technical routes.
-- **Years 3-7:** scale apprenticeships and local compacts; phase in the graduate contribution.
+- **Years 3-7:** scale apprenticeships and local compacts; introduce the fairer loan terms.
 - **Years 7-10:** a skills-led system with vocational parity, a professional care workforce, and
   fairer higher-education funding.
 
@@ -189,8 +199,8 @@ life. The figures belong in the budget files and the skills-savings file.
 
 - **Care left as low-status work.** *Mitigation:* national pay bands and a real profession, not just
   warm words.
-- **Graduate contribution seen as a tax rise.** *Mitigation:* be clear it replaces upfront fees and
-  is fairer, tied to earnings.
+- **Loan reform costs more than expected.** *Mitigation:* cost it with DfE's model first and phase it
+  in for new borrowers.
 - **Technical routes still treated as second best.** *Mitigation:* fund them to genuine parity with
   degrees.
 - **Online safety overreach.** *Mitigation:* support parents and device controls rather than mandatory
@@ -201,7 +211,7 @@ life. The figures belong in the budget files and the skills-savings file.
 ## Consultation questions
 
 1. How should the workforce ladder and guaranteed interviews be designed?
-2. What should a graduate contribution look like, and how does it compare with the current system?
+2. What fairer terms for student loans (interest, write-off period) would be right, and at what cost?
 3. How far should funding shift from degrees toward technical and vocational routes?
 4. What tools best help parents keep children safe online without a digital nanny state?
 5. How should the curriculum and assessment be reformed, and how do we recruit and keep teachers?

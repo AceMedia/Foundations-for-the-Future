@@ -10,9 +10,10 @@
 > - **The options:** leave it alone, cut and flatten, or rebalance away from work and toward
 >   wealth and property while simplifying.
 > - **Lead option:** **shift tax off work and onto wealth and property.** Lower the taxes on
->   earnings, replace council tax with a proportional property tax, and move capital gains
->   closer to income-tax rates, with a narrow 1% annual wealth tax above £10m and a simpler
->   system overall.
+>   earnings, replace council tax with a proportional property tax, and close the loopholes in
+>   capital gains tax (taxing real gains, ending the tax-free uplift at death) rather than simply
+>   raising its rates. A narrow wealth tax is held in reserve as a last resort. Every new tax must
+>   be clearly warranted.
 > - **Timeline:** legislate over a parliament, phase the transition to avoid cliff edges.
 >
 > *Costings are indicative; the detailed figures live in the budget files.*
@@ -91,28 +92,27 @@ creates winners and losers and must be phased carefully. **Recommended.**
    the housing market, into the same reform.
 3. **Reform business rates.** Rebalance the tax on premises so the high street is not punished
    relative to large low-footprint online operations.
-4. **Move capital gains toward income-tax rates.** Treat income from assets more like income
-   from work, so wealth is not taxed more lightly than effort.
+4. **Reform the capital gains base, not just the rates.** Tax only real gains (with inflation
+   relief), end the rule that wipes out capital gains at death, cut reliefs that mainly benefit
+   people with advisers, and set rates to raise reliable revenue. HMRC's own figures show that
+   simply raising rates makes people hold on to assets and can lose money, so rates follow the base
+   reform rather than lead it (decided 11 December 2026).
 5. **Simplify.** Strip out reliefs and complexity that mostly benefit those who can afford
    advisers, making the whole system easier to understand and harder to game.
 
-**A narrow annual wealth tax at the very top.** Alongside the proportional property tax and
-capital-gains alignment, levy **1% a year on net wealth above £10 million**. The threshold keeps it to
-the very wealthiest, about 22,000 individuals on Wealth Tax Commission modelling, and away from ordinary homeowners, farmers and small-business owners. The known
-weaknesses of wealth taxes are real: valuation is hard, and several European countries abandoned theirs
-after capital and people moved abroad. So the design matters: a single register built on HMRC data,
-standard valuation rules for unlisted assets, payment by instalment or deferral for illiquid holdings,
-few reliefs, and an exit charge on those who emigrate to avoid it. It would raise about **£6–8bn a year**
-after avoidance and a stress test for emigration; the working is in [wealth tax](../budget/wealth-tax.md),
-and the framework scores only the low end until real receipts are known. Inheritance tax is left broadly as it is.
+**A wealth tax held in reserve.** A narrow annual tax of 1% on net wealth above £10 million (about
+22,000 people) could raise roughly £6–9bn a year on Wealth Tax Commission modelling. But the Commission
+itself preferred reforming existing wealth-related taxes to a permanent annual wealth tax, because of
+repeated valuations, illiquid assets and the risk that people and capital leave. So this framework
+treats it as **a last resort**: it is used only if spending reform, efficiency and the capital gains
+base reform fall short of what the framework's commitments need. If it is ever used, the design
+safeguards in [wealth tax](../budget/wealth-tax.md) apply. Inheritance tax is left broadly as it is.
 
 This is about fairness and a system that supports work. The property tax is designed to raise the
 same as council tax and stamp duty together: about **0.71% of a home's current value** in England,
 less than now for most lower-value homes and more for high-value ones, with deferral for anyone
-asset-rich and cash-poor. The wealth tax raises new money, about £6–9bn a year. Aligning capital
-gains with income tax is a fairness measure: HMRC's figures suggest it could lose up to £7.8bn a year as
-people hold assets rather than sell, unless the base reforms (no uplift at death, an exit charge) work.
-Any new money goes **first to the commitments in this framework** (aid, care and
+asset-rich and cash-poor. The capital gains base reform raises an amount that has not yet been
+costed and is scored at nothing until it is. Any new money goes **first to the commitments in this framework** (aid, care and
 housing), with cuts to taxes on work following from growth. The working and the winners and losers
 are in [tax revenue](../budget/tax-revenue.md).
 

@@ -53,7 +53,7 @@ This file collects **housing-related fiscal savings and avoided liabilities**. I
 
 The ranges rest on the verified baselines above and a deliberately cautious method:
 
-- **Temporary accommodation:** the avoided share of the £2.3bn local-authority bill as secure social housing replaces hotel and B&B placements, phased as stock comes online.
+- **Temporary accommodation** *(superseded by the December 2026 model below, which uses £2.9bn for 2025/26)*: the avoided share of the £2.3bn local-authority bill as secure social housing replaces hotel and B&B placements, phased as stock comes online.
 - **Housing Benefit reallocation** *(superseded by the December 2026 model below, which finds the saving much smaller)*: the largest and slowest line. Only the *growth* in the ~£30bn housing-support bill is redirected into capital, so the saving builds over a decade as public stock replaces subsidised private rent. The key uncertainty is the genuine leakage share, since rent for stock that must exist anyway is not a saving.
 - **Safety failures:** an avoided future-liability share, on the principle that building safe is cheaper than remediation.
 - **Poor-housing health costs:** counted in the health-savings file, not here, to avoid double-counting.
@@ -113,9 +113,12 @@ ended.
 
 ### Ten-year profile at the chosen target (5% borrowing)
 
-Target decided by Shane on 11 December 2026: **build enough additional social homes to end temporary
-accommodation first (about 140,000 by 2031), then 30,000 a year.** Homes go first to households in
-temporary accommodation, then to private renters on housing support.
+Target decided by Shane on 11 December 2026 and revised the same day: **end temporary
+accommodation first (about 140,000 homes by 2031); further building only where cost-effective, cheapest
+routes first** (buying and refurbishing empty homes before new build). The years after 2031 below show
+the cost **if** 30,000 new-build homes a year continued; that is a ceiling, not a target. The
+temporary accommodation count is a snapshot: new homelessness and turnover mean the stock needed to end
+it will be larger than 140,000 over time.
 
 | Year | New homes | Cumulative | Capital (£bn, financed) | Net cost of homes (£bn) | Savings (£bn) | Net revenue position (£bn) |
 |---|---:|---:|---:|---:|---:|---:|

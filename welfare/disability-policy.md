@@ -84,6 +84,36 @@ savings. *Cons:* causes fear and hardship, pushes costs elsewhere, and saves les
 
 ---
 
+## A Disability Employment Guarantee (December 2026)
+
+**The gap.** 5.6 million disabled people are in work, but the disability employment rate is **53%**
+against **82.4%** for non-disabled people: a gap of **29.4 percentage points** in April to June
+2026.[^dwp-dis] Many disabled people who are out of work want to work and could, with the right help.
+
+**The guarantee.** Every disabled person who wants to work gets:
+- **A named specialist employment adviser and job coach**, voluntary, not tied to sanctions.
+- **Workplace adjustments decided in weeks, not months**, with Access to Work funding paid promptly
+  and able to move with the person between jobs.
+- **Supported apprenticeships and flexible, part-time and remote roles**, with public sector employers
+  going first.
+- **A safe trial of work.** Starting a job never puts support at risk: disability benefits that meet
+  extra costs (such as PIP) continue in work, and if a job does not work out, income-related benefits
+  are reinstated at the previous rate without a new assessment.
+- **Employer support paid on sustained employment**, at six and twelve months, not just job starts.
+
+**The line it never crosses.** A disabled person's right to care, support and a decent income never
+depends on whether they can work. The guarantee is an offer, not a test. Those who cannot work are
+supported to live well, with the basic living and well-being allowance in
+[welfare](./welfare-and-wellbeing-reform.md).
+
+**Cost.** Each extra 1 percentage point of disabled people in sustained work is roughly 100,000
+people; the cost of specialist support and adjustments must be set against higher tax receipts and
+lower benefit spending, but the framework scores only the programme cost until results are measured
+(see the [prevention exhibit](../budget/prevention-exhibit.md)). A costed annex is the next step.
+
+---
+
+
 ## Costs and benefits
 
 Accurate assessment and good employment support cost money up front but reduce appeals, move
@@ -118,3 +148,4 @@ wider [welfare reform](./welfare-and-wellbeing-reform.md). Figures belong in the
 4. Which accessibility barriers should we tackle first?
 [^dev-timms]: DWP (24 November 2026), *Final report of the Timms Review of Personal Independence Payment*. https://www.gov.uk/government/publications/the-timms-review-final-report/final-report-of-the-timms-review-of-personal-independence-payment
 [^dev-dwp26]: DWP (2026), *Benefit expenditure and caseload tables 2026*. https://www.gov.uk/government/publications/benefit-expenditure-and-caseload-tables-2026
+[^dwp-dis]: DWP (2026), *The employment of disabled people 2026*. https://www.gov.uk/government/statistics/the-employment-of-disabled-people-2026/the-employment-of-disabled-people-2026
