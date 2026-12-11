@@ -38,7 +38,7 @@ checked independently.
 | S12 | Bulk food procurement | S | Cash, if delivered | New | 0.5 | 0.7 | FOOD, PROCURE | L | [consolidated-position](./consolidated-position.md) |
 | S13 | Public procurement consolidation | S | Cash, if delivered | New | 0.1 | 0.3 | PROCURE | L | [governance-and-admin-savings](./governance-and-admin-savings.md) |
 | R01 | Vice duty earmark (10–15% of existing receipts) | R | **Transfer** | Govt receipts | 2.4 | 3.6 | VICE | M | [health-and-care-betterment-revenue](./health-and-care-betterment-revenue.md) |
-| R03 | Annual wealth tax, 1% above £10m, **held in reserve as a last resort** | R | Not counted unless used | New | 0 | 0 (8.8 if used) | – | L | [wealth-tax](./wealth-tax.md) |
+| R03 | Annual wealth tax, 1% above £10m, **funding the Essentials Guarantee** (decided 11 Dec 2026) | R | Cash, uncertain (avoidance, valuation, flight) | New | 6.2 | 8.8 | WELFARE | L | [wealth-tax](./wealth-tax.md) |
 | R04 | CGT base reform: real gains only, end uplift at death, cut reliefs | R | Not yet costed | New | 0 | 0 | – | L | [tax-revenue](./tax-revenue.md) |
 | R05 | Proportional property tax replacing council tax and residential SDLT | R | Neutral by design (0.71%) | New | 0 | 0 | – | M | [tax-revenue](./tax-revenue.md) |
 | R06 | 0.75% care contribution (employees, employers above a small-employer allowance, self-employed), ring-fenced to care | R | Cash, new tax (HMRC direct effect, before wage and profit knock-ons) | New | 13.8 | 14.8 | CARE | M | [adult-social-care-costs](./adult-social-care-costs.md) |
@@ -113,7 +113,8 @@ Conditional commitments switch on only if that number is positive.
 | Vice earmark (R01): receipts diverted from general funds | −3.6 | −2.4 |
 | Housing: net cost of homes to end temporary accommodation (C05, 2031) | −1.9 | −1.9 |
 | Essentials Guarantee (C10) at £200 a month free money | −6.8 | −6.8 |
-| **Net additional cash available (firm lines)** | **−11.2** | **−2.9** |
+| Wealth tax (R03), funding the Essentials Guarantee | +6.2 | +8.8 |
+| **Net additional cash available (firm lines)** | **−5.0** | **+5.9** |
 
 | Conditional lines (only if the firm position allows) | Cost |
 |---|---:|
@@ -121,14 +122,13 @@ Conditional commitments switch on only if that number is positive.
 | BBC protected-core grant once the licence ends (C06) | −1.8 to −3.4 |
 | Housing beyond temporary accommodation, if cost-effective (C05) | up to −2.4 more by 2037 |
 | Disability Employment Guarantee | to be costed |
-| Wealth tax, held in reserve (R03) | +6.2 to +8.8 if used |
 | CGT base reform (R04) | not yet costed |
 
-**Reading it.** The firm programme is short by between about £3bn and £11bn a year. The biggest single
-line is the Essentials Guarantee's £200 a month of free money (about £6.8bn; at about £114 a month it
-would be roughly cost-neutral), then the vice earmark moving £2.4–3.6bn from elsewhere. Under the
-fiscal rule that gap has to be closed by efficiency, a lower free-money level, phasing, or, as a last
-resort, the wealth tax. Care is funded by its own contribution.
+**Reading it.** With the wealth tax funding the Essentials Guarantee (decided 11 December 2026), the
+firm programme runs from a shortfall of about £5bn to a surplus of about £6bn a year. The wealth tax
+roughly covers the guarantee's £6.8bn; the remaining risk is mainly the vice earmark moving £2.4–3.6bn
+from elsewhere and whether the wealth tax lands at the low end. If it does, efficiency, phasing or a
+lower free-money level close the rest. Care is funded by its own contribution.
 Under the fiscal rule (decision C24), aid steps, a BBC grant and further housing happen only from a
 positive balance, and the wealth tax is used only if the firm lines cannot be met any other way. NHS
 front-line, water, energy and transport costs are still largely outside this table and need adding.

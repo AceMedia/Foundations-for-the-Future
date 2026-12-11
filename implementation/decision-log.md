@@ -65,6 +65,8 @@ Owner decisions on open editorial and policy choices, with the chapters they aff
 
 | C33 | **Essentials Guarantee** (Shane's core concept, clarified 11 December 2026): for working-age Universal Credit households including carers, the state handles rent, council tax, energy, water, food and household basics, phone and broadband, bought in bulk through expanded public food and procurement systems (schools, NHS, prisons, armed forces); people keep **£200 a month of free money** (single adult, scaled for families), never reduced by sanctions or deductions; **default with needs-based exemptions** (tailored provision or cash for medical, disability, domestic abuse, rural needs); **PIP stays cash on top**; Pension Credit recipients may opt in; state pension stays cash. Cost about £6.8bn a year. Supersedes C30 | welfare, welfare-savings, disability, pensions, bulk-food, energy, housing, cost-register, README |
 
+| C34 | **Use the wealth tax** (1% above £10m, about £6.2–8.8bn) to fund the Essentials Guarantee and close the gap, rather than phasing the guarantee in. Modifies C26 (no longer a reserve) | tax-and-fiscal-reform, wealth-tax, tax-revenue, cost-register, consolidated-position |
+
 ## Still open
 - Pace of aid restoration against other spending (modelled at 0.1 points a year from 2028; about £14.6bn/yr extra by 2031).
 - BBC trigger levels, local radio revenue share and live sport rules.

@@ -12,7 +12,7 @@
 > - **Lead option:** **shift tax off work and onto wealth and property.** Lower the taxes on
 >   earnings, replace council tax with a proportional property tax, and close the loopholes in
 >   capital gains tax (taxing real gains, ending the tax-free uplift at death) rather than simply
->   raising its rates. A narrow wealth tax is held in reserve as a last resort. Every new tax must
+>   raising its rates. A narrow 1% wealth tax above £10m funds the Essentials Guarantee. Every new tax must
 >   be clearly warranted.
 > - **Timeline:** legislate over a parliament, phase the transition to avoid cliff edges.
 >
@@ -100,13 +100,15 @@ creates winners and losers and must be phased carefully. **Recommended.**
 5. **Simplify.** Strip out reliefs and complexity that mostly benefit those who can afford
    advisers, making the whole system easier to understand and harder to game.
 
-**A wealth tax held in reserve.** A narrow annual tax of 1% on net wealth above £10 million (about
-22,000 people) could raise roughly £6–9bn a year on Wealth Tax Commission modelling. But the Commission
-itself preferred reforming existing wealth-related taxes to a permanent annual wealth tax, because of
-repeated valuations, illiquid assets and the risk that people and capital leave. So this framework
-treats it as **a last resort**: it is used only if spending reform, efficiency and the capital gains
-base reform fall short of what the framework's commitments need. If it is ever used, the design
-safeguards in [wealth tax](../budget/wealth-tax.md) apply. Inheritance tax is left broadly as it is.
+**A narrow wealth tax to fund the Essentials Guarantee.** A tax of 1% a year on net wealth above
+£10 million (about 22,000 people) raises roughly **£6.2–8.8bn a year** on Wealth Tax Commission
+modelling. The Commission itself preferred reforming existing wealth-related taxes to a permanent
+annual wealth tax, because of repeated valuations, illiquid assets and the risk that people and capital
+leave, and this framework does not pretend otherwise. It passes the fiscal rule here because it pays
+for something specific that efficiency alone cannot: the Essentials Guarantee, which gives people on
+benefits secure essentials and £200 a month of free money (decided 11 December 2026). It falls only on
+the very wealthiest, never on ordinary homes, farms or small businesses, and the design safeguards in
+[wealth tax](../budget/wealth-tax.md) apply. Inheritance tax is left broadly as it is.
 
 This is about fairness and a system that supports work. The property tax is designed to raise the
 same as council tax and stamp duty together: about **0.71% of a home's current value** in England,

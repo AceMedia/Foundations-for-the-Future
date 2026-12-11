@@ -3,9 +3,10 @@
 *Budget annex to [Tax and fiscal reform](../economy/tax-and-fiscal-reform.md). Proposal: 1% a year on
 individual net wealth above £10 million. Modelled 11 December 2026. Indicative.*
 
-> **Status (11 December 2026): held in reserve as a last resort.** The Wealth Tax Commission itself
-> preferred reforming existing wealth-related taxes to a permanent annual wealth tax; this framework
-> uses it only if spending reform, efficiency and capital gains base reform fall short.
+> **Status (11 December 2026): in use, to fund the Essentials Guarantee.** Shane decided to use the
+> wealth tax to close the gap left by the Essentials Guarantee's £200 a month of free money. The Wealth
+> Tax Commission itself preferred reforming existing wealth-related taxes to a permanent annual wealth
+> tax; the framework states that honestly and scores only the low end until receipts are known.
 >
 > **Summary for the reader**
 > - **Who pays:** about **22,000 individuals** (Wealth Tax Commission modelling, 2020 base).
