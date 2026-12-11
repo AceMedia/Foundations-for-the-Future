@@ -69,4 +69,5 @@ Person conditional on health cover; a distance-based road charge via odometer re
 framework and food security floor; write-off of council SEND deficits tied to formula reform; keeping
 EHCP rights while building new tiers; frontier-AI testing on a statutory footing; the pension-capital
 mechanism owned in financial services; an NAO costing before the northern base is built. These sit
-within existing lead options but should be confirmed or changed.
+within existing lead options. **All confirmed by Shane on 11 December 2026**, with one change: pension
+funds get a mandated 5% UK allocation in default funds by 2030 (see decision log C20, C21).

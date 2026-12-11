@@ -111,8 +111,11 @@ Scheme pools into fewer, larger funds with the scale to invest in infrastructure
 (2) a public co-investment vehicle, run through the British Business Bank and the National Wealth
 Fund, that takes first-loss positions in UK scale-up and infrastructure funds so pension money can
 follow at acceptable risk; (3) a regional allocation so northern and coastal firms see some of the
-capital. Savers come first: trustees keep their duty to members, there is no mandated allocation, and
-fees and returns are published.
+capital; and (4) **a mandated UK allocation** (decided 11 December 2026): the default funds of large
+workplace schemes must hold at least **5% in UK productive assets by 2030**, making the Mansion House
+Accord's voluntary UK target binding. Savers still come first: the requirement applies to default
+funds only, members can choose a different fund, trustees publish fees and returns against
+comparable global funds, and the floor is reviewed if UK assets underperform for members.
 
 **Post-Brexit City.** Listings have drifted to New York and companies have left the London market.
 Pension consolidation gives London a deeper domestic investor base, which is what listing reforms alone
