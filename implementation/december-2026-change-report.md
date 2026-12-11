@@ -201,3 +201,15 @@ core cost is about £8.1bn (full guarantee £9.5–10.7bn, 2026/27 prices). On a
 coverage the programme is £3–15bn a year short by 2036/37 even with the efficiency target; on the gated
 path the guarantee reaches only about 27–29% of households by the mid-2030s, because NHS additions,
 childcare and AI education also grow. Written up in budget/ten-year-budget.md.
+
+## Addendum: guarantee first and a higher efficiency target (11 December 2026)
+
+Shane decided two further levers. **C54:** the Essentials Guarantee is funded ahead of the NHS front line
+and capital additions (C11 to C16); core NHS budgets are unaffected. On its own this lifts coverage from
+about 27–29% to about 69% by the mid-2030s, but the NHS additions almost stop from 2031/32. **C55:** the
+departmental efficiency target rises from 1% to 1.5% a year (modifying C51), with 2% as a stretch, still
+counted only once audited. At 1.5% the guarantee reaches every household by 2035/36 and part of the NHS
+additions survive (about 17% in 2035/36); at 2% both are funded in full. The model gained a priority path
+and an efficiency sensitivity table. Updated: README, framework map, NHS and welfare chapters, cost
+register, consolidated position, efficiency and NHS annexes, ten-year budget. Risk flagged: long-run
+public service productivity growth has been well under 1% a year, so 1.5–2% is ambitious.
