@@ -57,9 +57,13 @@ def lines(year, core):
     housing = {2027: 0.0, 2028: 0.27, 2029: 0.67, 2030: 1.21}
     h = housing.get(year, 1.89)
     L["Housing to end temporary accommodation (C05)"] = (-h, -h)
-    nlo, nhi = ramp(year, 2028, 2035, 3.3, 6.5)
+    # C14 to C16 (crisis cover, courts, Disability Employment Guarantee) are protected, not phased (C35)
+    plo, phi = ramp(year, 2028, 2029, 0.9, 1.6)
+    L["Crisis cover, courts, Disability Employment Guarantee (C14 to C16), protected"] = (-phi, -plo)
+    # C11 to C13 (dental, hospital backlog, roads) are funded after the guarantee (C54)
+    nlo, nhi = ramp(year, 2028, 2035, 2.4, 4.9)
     nlo, nhi = nlo * NHS_SHARE.get(year, 1.0), nhi * NHS_SHARE.get(year, 1.0)
-    L["NHS front line and capital additions (C11 to C16), gated"] = (-nhi, -nlo)
+    L["Dental, hospital backlog, roads (C11 to C13), after the guarantee"] = (-nhi, -nlo)
     a = ramp(year, 2028, 2029, 0.2, 0.5); L["AI in education (C18)"] = (-a[1], -a[0])
     ch = ramp(year, 2028, 2030, 0.5, 1.5); L["Childcare choice (C19)"] = (-ch[1], -ch[0])
     return L
@@ -139,12 +143,12 @@ def priority_path(core):
 def print_priority(core):
     saved = dict(ROLLOUT)
     r = priority_path(core)
-    print("\nPriority path (C54: guarantee first, NHS additions take what is left; central case with audited efficiency):")
-    print("| Year | Guarantee coverage | NHS additions funded | NHS additions, £bn | Central balance |")
+    print("\nPriority path (C54: guarantee first, C11 to C13 take what is left; central case with audited efficiency):")
+    print("| Year | Guarantee coverage | C11 to C13 funded | C11 to C13, £bn | Central balance |")
     print("|---|---:|---:|---:|---:|")
     for y in YEARS:
         cov, n, c = r[y]
-        lo, hi = ramp(y, 2028, 2035, 3.3, 6.5)
+        lo, hi = ramp(y, 2028, 2035, 2.4, 4.9)
         print(f"| {y}/{str(y+1)[2:]} | {cov*100:.0f}% | {n*100:.0f}% | {n*(lo+hi)/2:.1f} | {c:+.1f} |")
     ROLLOUT.update(saved); NHS_SHARE.clear()
 
@@ -152,14 +156,20 @@ def print_efficiency_sensitivity(core):
     """Decision C55: efficiency above 1% a year. Scales the audited efficiency path and reruns
     the guarantee-first priority path. Shows coverage / NHS additions funded, in %."""
     base = globals()["EFF"]
-    print("\nEfficiency sensitivity on the priority path (coverage % / NHS additions funded %):")
-    print("| Efficiency a year | 2030/31 | 2031/32 | 2033/34 | 2035/36 | 2036/37 | Efficiency in 2036/37, £bn |")
-    print("|---|---:|---:|---:|---:|---:|---:|")
+    print("\nEfficiency sensitivity on the priority path (coverage % / C11 to C13 funded %):")
+    print("| Efficiency a year | 2030/31 | 2031/32 | 2033/34 | 2035/36 | 2036/37 | Efficiency in 2036/37, £bn | Pessimistic balance 2036/37 |")
+    print("|---|---:|---:|---:|---:|---:|---:|---:|")
     for k in (1.0, 1.25, 1.5, 1.75, 2.0):
-        globals()["EFF"] = lambda y, k=k: (base(y)[0] * k, base(y)[1] * k)
-        saved = dict(ROLLOUT); r = priority_path(core); ROLLOUT.update(saved); NHS_SHARE.clear()
+        saved = dict(ROLLOUT)
+        try:
+            globals()["EFF"] = lambda y, k=k: (base(y)[0] * k, base(y)[1] * k)
+            r = priority_path(core)            # leaves ROLLOUT / NHS_SHARE set to the path
+            pess = sum(v[0] for v in lines(2036, core).values()) + EFF(2036)[0]
+            eff36 = sum(EFF(2036)) / 2
+        finally:
+            ROLLOUT.update(saved); NHS_SHARE.clear(); globals()["EFF"] = base
         cells = " | ".join(f"{r[y][0]*100:.0f} / {r[y][1]*100:.0f}" for y in (2030, 2031, 2033, 2035, 2036))
-        print(f"| {k:.2f}% | {cells} | {sum(EFF(2036))/2:.1f} |")
+        print(f"| {k:.2f}% | {cells} | {eff36:.1f} | {pess:+.1f} |")
     globals()["EFF"] = base
 
 if __name__ == "__main__":

@@ -175,9 +175,10 @@ reform closes loopholes rather than raising rates, a road charge replaces fuel d
 vice duties are reformed by harm, with no ring-fence. The Essentials Guarantee is rolled out region by
 region. Around 2031 the cost register shows the programme from about £14bn to £5bn a year short, or
 close to balance if the efficiency target is delivered. Over ten years the
-[ten-year budget](budget/ten-year-budget.md) shows the guarantee reaching every household by 2035/36
-only if audited efficiency reaches 1.5% a year (C55), with the guarantee funded ahead of the NHS
-additions (C54); a 2% stretch would fund both in full.
+[ten-year budget](budget/ten-year-budget.md) projects, in the central case, the guarantee reaching about 96% of
+eligible households by 2035/36 at the 1.5% audited efficiency target (C55), funded ahead of the dental,
+hospital-backlog and roads additions (C54); about 1.55% reaches all of them and a 2% stretch funds both
+in full. The pessimistic case stays £5–7bn short, so a contingency reserve and shortfall rule are proposed.
 
 **The fiscal rule.** Every new tax has to show why spending better, cutting waste or a lighter
 alternative cannot do the same job, except that a narrowly targeted tax may fund an essential social

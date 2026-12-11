@@ -180,8 +180,11 @@ northern relocation, recurring SEND reform, care providers' reimbursement and Lo
 rollout path, is in the [ten-year budget](./ten-year-budget.md). On a fixed timetable to full coverage the
 programme is £3–15bn a year short by 2036/37 even with 1% efficiency; within budget, the
 guarantee reaches only about 27–29% of households. With the guarantee funded first (C54) it reaches
-about 69%, and the NHS additions (C11 to C16) almost stop from 2031/32. Raising audited efficiency to
-1.5% a year (C55) reaches every household by 2035/36 with part of the NHS additions; 2% funds both.
+about 59%, and dental, hospital backlog and roads (C11 to C13) almost stop from 2030/31; C14 to C16 stay
+protected (C35). At 1.5% audited efficiency (C55) the central case reaches about 96% of eligible
+households by 2035/36 (about 1.55% for all); 2% funds C11 to C13 in full too. The pessimistic case stays
+£5–7bn short. This register's 2031 snapshot still uses the 1% path and full phased additions; a full
+reconciliation with the ten-year model is still to do.
 
 ## Still to do
 

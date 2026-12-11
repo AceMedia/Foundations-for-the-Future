@@ -206,10 +206,19 @@ childcare and AI education also grow. Written up in budget/ten-year-budget.md.
 
 Shane decided two further levers. **C54:** the Essentials Guarantee is funded ahead of the NHS front line
 and capital additions (C11 to C16); core NHS budgets are unaffected. On its own this lifts coverage from
-about 27–29% to about 69% by the mid-2030s, but the NHS additions almost stop from 2031/32. **C55:** the
+about 29% to about 59% by the mid-2030s, but dental, hospital backlog and roads (C11 to C13) almost stop
+from 2030/31. **C55:** the
 departmental efficiency target rises from 1% to 1.5% a year (modifying C51), with 2% as a stretch, still
-counted only once audited. At 1.5% the guarantee reaches every household by 2035/36 and part of the NHS
-additions survive (about 17% in 2035/36); at 2% both are funded in full. The model gained a priority path
+counted only once audited. In the central case 1.5% reaches about 96% of eligible households by 2035/36
+(about 1.55% for all); at 2% C11 to C13 are funded in full too. The model gained a priority path
 and an efficiency sensitivity table. Updated: README, framework map, NHS and welfare chapters, cost
 register, consolidated position, efficiency and NHS annexes, ten-year budget. Risk flagged: long-run
 public service productivity growth has been well under 1% a year, so 1.5–2% is ambitious.
+
+**Sixth Codex review (11 December 2026).** The tables matched the model, but the model had wrongly scaled
+C14 to C16, which C35 protects. Fixed: only C11 to C13 give way under C54, which lowers 1.5% coverage
+from 100% to about 96%. Also added: pessimistic-case balances (still £5–7bn short in 2036/37), a proposed
+contingency reserve and shortfall rule, ONS and Treasury sources for the productivity warning, safer
+model state handling, and "eligible households" wording. Still open: rebuild the efficiency path from
+departmental spending bases, reconcile the cost register's 2031 snapshot with the ten-year model, and
+harmonise the £10.1–11.4bn welfare chapter figure with the household model's £9.5–10.7bn.

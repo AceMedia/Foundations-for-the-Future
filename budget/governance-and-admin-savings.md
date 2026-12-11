@@ -43,9 +43,12 @@ Naming specific mergers and a per-transaction cost base is the next refinement.
 
 Every department is set a target of **1.5% a year extra efficiency** on top of existing plans (raised
 from 1% by C55), with **2% as a stretch**. The 1% path alone is worth roughly £4–6bn a year by 2031
-(*est.*); 1.5% is about £6–9bn and reaches about £13.5bn by 2036/37. This is ambitious: long-run public
-service productivity growth has averaged well under 1% a year. At 1.5% the Essentials Guarantee reaches
-every household by 2035/36; at 2% the NHS additions are also funded in full (see the
-[ten-year budget](./ten-year-budget.md)). Savings count only once audited by the National Audit Office and
+(*est.*); 1.5% is about £6–9bn and about £12–15bn by 2036/37. This is ambitious: ONS estimates public
+service productivity grew about 0.2% a year from 1997 to 2019, and the Treasury's Government Efficiency
+Framework separates productivity gains from cash-releasing savings; only audited cash-releasing savings
+count here. In the central case, 1.5% takes the Essentials Guarantee to about 96% of eligible households
+by 2035/36 (about 1.55% for all); 2% also funds the dental, hospital-backlog and roads additions in full
+(see the [ten-year budget](./ten-year-budget.md)). Still to do: build the path up from each department's
+eligible spending base. Savings count only once audited by the National Audit Office and
 are never banked in advance. Line **S14** in the [cost register](./cost-register.md) shows it separately as
 "if delivered".
