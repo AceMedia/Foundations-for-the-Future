@@ -57,6 +57,13 @@ preventable illness keeps flowing into the most expensive parts of the system.
 - **Integration cuts delayed discharge.** Joining up health and social care frees beds and improves
   outcomes.[^ltp] *Transferable* as the prize from getting the boundary right.
 
+### Developments since June 2026
+
+*Checked 11 December 2026. These update the evidence; they do not change the lead option. See the [legal delta register](../implementation/legal-delta-register.md).*
+
+- The **Health Bill** (Lords committee stage) proposes abolishing NHS England and restructuring DHSC and integrated care boards around community and preventative care. Until it is enacted and commenced, current structures apply.[^dev-hb]
+- The **Tobacco and Vapes Act 2026** received Royal Assent on 8 May 2026; its age-of-sale provisions are due from January 2027 (exact commencement to verify).[^dev-tva]
+
 ---
 
 ## Options appraisal
@@ -163,3 +170,5 @@ of Illicit Drugs?*, British Journal of Criminology. Decriminalisation with publi
 reduced harm, crime, and cost.
 [^ltp]: NHS England (2023), *The Long Term Plan*. Integration of health and care improves outcomes and
 reduces delayed discharge. https://www.longtermplan.nhs.uk/
+[^dev-hb]: DHSC (2026), *Health Bill: summary fact sheet*. Lords committee stage, 10 December 2026. https://www.gov.uk/government/publications/health-bill-summary-fact-sheet/health-bill-summary-fact-sheet
+[^dev-tva]: *Tobacco and Vapes Act 2026*, s175 (commencement). https://www.legislation.gov.uk/ukpga/2026/18/section/175

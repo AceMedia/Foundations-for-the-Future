@@ -53,6 +53,12 @@ illness.
 - **Mental and physical health are linked.** Treating them together improves both, which connects
   to the wider [NHS and public health](./nhs-and-public-health.md) chapter.
 
+### Developments since June 2026
+
+*Checked 11 December 2026. These update the evidence; they do not change the lead option. See the [legal delta register](../implementation/legal-delta-register.md).*
+
+- The **Health Bill** (Lords committee stage) would restructure NHS commissioning; mental health delivery would move with it if enacted.[^dev-hb]
+
 ---
 
 ## Options appraisal
@@ -138,3 +144,4 @@ of thousands waiting more than a year. https://www.england.nhs.uk/mental-health/
 [^mha]: NHS Digital, *Mental Health Act Statistics, 2024-25*. There were 52,731 detentions; Black
 people were detained about four times as often as white people (262.4 versus 65.8 per 100,000) and
 placed on community treatment orders about eight times as often. https://www.ethnicity-facts-figures.service.gov.uk/health/mental-health/detentions-under-the-mental-health-act/latest/
+[^dev-hb]: DHSC (2026), *Health Bill: summary fact sheet*. Lords committee stage, 10 December 2026. https://www.gov.uk/government/publications/health-bill-summary-fact-sheet/health-bill-summary-fact-sheet

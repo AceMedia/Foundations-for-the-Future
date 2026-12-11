@@ -55,6 +55,14 @@ state nearest to people becomes the one that visibly stops working.
   by council; they need the reforms in the [adult social care](../health/adult-social-care.md)
   and [housing](../housing/housing-policy.md) chapters.
 
+### Developments since June 2026
+
+*Checked 11 December 2026. These update the evidence; they do not change the lead option. See the [legal delta register](../implementation/legal-delta-register.md).*
+
+- The Fiscal Devolution Roadmap (28 October 2026) sets out reform of local funding in England.[^dev-fiscdev]
+- The local government reorganisation programme was reviewed and partly withdrawn on 8 September 2026.[^dev-lgr]
+- The **Visitor Levy (England) Bill** (Commons report stage) would let some English authorities charge a visitor levy.[^dev-visitor]
+
 ---
 
 ## Options appraisal
@@ -145,3 +153,6 @@ and stability rather than raising the overall take.
 [^s114]: Institute for Government (2024), *Local authority section 114 notices*, and the House of Commons Library. There were more section 114 (effective bankruptcy) notices in 2023 than in the previous thirty years combined; affected councils include Birmingham, Nottingham, Woking, and Thurrock. https://www.instituteforgovernment.org.uk/explainer/local-authority-section-114-notices
 [^lga-pressure]: Local Government Association (2025), *Save local services: council pressures explained*. Between 2022/23 and 2024/25 councils overspent on average by 5.2% on adult social care, 14.2% on children's social care, 25.1% on SEND home-to-school transport, and 51.9% on homelessness, with a £5bn high-needs deficit hanging over budgets. https://www.local.gov.uk/about/campaigns/save-local-services/save-local-services-council-pressures-explained
 [^gm-localgov]: Greater Manchester Combined Authority (2024), *A decade of good growth in Greater Manchester*. The city region's economy passed £100bn GVA in 2023 and grew about 3.1% a year from 2015 to 2023, against 1.5% for the rest of the UK. https://www.greatermanchester-ca.gov.uk/news/a-decade-of-good-growth-in-greater-manchester/
+[^dev-fiscdev]: MHCLG (28 October 2026), *The Fiscal Devolution Roadmap*. https://www.gov.uk/government/publications/fiscal-devolution-roadmap/the-fiscal-devolution-roadmap-reforming-the-funding-model-for-regional-and-local-government-in-england
+[^dev-lgr]: MHCLG (8 September 2026), *Local government reorganisation programme: review and decisions*. https://www.gov.uk/government/publications/local-government-reorganisation-programme-review-and-decisions-withdrawal-letter-to-council-leaders/local-government-reorganisation-programme-review-and-decisions-withdrawal-letter-to-council-leaders
+[^dev-visitor]: UK Parliament, *Visitor Levy (England) Bill*, Commons report stage, 11 December 2026. https://bills.parliament.uk/

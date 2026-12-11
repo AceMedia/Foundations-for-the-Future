@@ -54,6 +54,13 @@ loses public consent because it so obviously is not fair.
   Institute for Fiscal Studies have long argued that shifting tax off work and onto land and
   property improves both fairness and efficiency. *Transferable* as a direction of travel.
 
+### Developments since June 2026
+
+*Checked 11 December 2026. These update the evidence; they do not change the lead option. See the [legal delta register](../implementation/legal-delta-register.md).*
+
+- Budget 2026 (28 October) proposed higher property and savings income tax rates of 24%, 44% and 49% from April 2027 and a higher Machine Games Duty rate. The Finance Bill is at Commons committee stage. These are the government's baseline; Foundations proposals are shown separately in the budget files.[^dev-budget26]
+- The OBR's October 2026 outlook is the current fiscal baseline for this framework.[^dev-obr26]
+
 ---
 
 ## Options appraisal
@@ -150,3 +157,5 @@ and outdated. https://www.gov.uk/council-tax-bands
 [^burden]: Office for Budget Responsibility (2024), *The UK's tax burden in historical and
 international context*. The tax burden is forecast to rise from 35.3% of GDP in 2024/25 to 37.7% by
 2027/28, the highest since records began in 1948. https://obr.uk/box/the-uks-tax-burden-in-historical-and-international-context/
+[^dev-budget26]: HM Treasury (28 October 2026), *Budget 2026*. https://www.gov.uk/government/publications/budget-2026-document/budget-2026-html
+[^dev-obr26]: OBR (October 2026), *Economic and fiscal outlook*. https://www.gov.uk/government/publications/october-2026-economic-and-fiscal-outlook/economic-and-fiscal-outlook-october-2026

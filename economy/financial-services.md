@@ -52,6 +52,12 @@ and poor at investing it, with capital chasing property while productive firms g
 - **Consumer protection builds trust.** Clear rules against poor products and scams keep the system
   trusted. *Transferable* as basic competence.
 
+### Developments since June 2026
+
+*Checked 11 December 2026. These update the evidence; they do not change the lead option. See the [legal delta register](../implementation/legal-delta-register.md).*
+
+- The **Financial Services and Markets Bill** is at Commons report stage.[^dev-fsmb]
+
 ---
 
 ## Options appraisal
@@ -141,3 +147,4 @@ their main listing from the London market (the most since 2009), against 18 new 
 since 2010), with Flutter, Just Eat, and Ashtead among those moving to New York. https://www.rte.ie/news/business/2025/0106/1489304-london-stock-exchange-companies-exit/
 [^fintech]: Innovate Finance / industry data (2024). UK fintech attracted around £8bn ($9.9bn) of
 investment in 2024, nearly half of all fintech funding across Europe, the Middle East, and Africa. https://www.tenity.com/articles/uk-fintech/
+[^dev-fsmb]: UK Parliament, *Financial Services and Markets Bill [HL]*, Commons report stage, 11 December 2026. https://bills.parliament.uk/

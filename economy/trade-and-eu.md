@@ -47,6 +47,13 @@ friction rather than a managed, productive one.
 - **Smaller firms need active support.** Where exporters get help with paperwork and access,
   trade holds up better. *Transferable* as a matter of competent delivery.
 
+### Developments since June 2026
+
+*Checked 11 December 2026. These update the evidence; they do not change the lead option. See the [legal delta register](../implementation/legal-delta-register.md).*
+
+- The UK–EU summit on 20 November 2026 concluded negotiations on an SPS agreement, ETS linkage and a Youth Experience Scheme, without single market or customs union membership. This matches the cooperation-without-rejoining lead option.[^dev-eu]
+- The **European Partnership Bill** (Commons committee of the whole House) would implement these; the SPS target date is March 2028, subject to process.[^dev-epb]
+
 ---
 
 ## Options appraisal
@@ -130,3 +137,5 @@ than a running argument.
 [^smes]: Surveys by bodies such as the British Chambers of Commerce have reported higher costs and
 falling EU sales for many small and medium-sized exporters since leaving the single market.
 (indicative) https://www.britishchambers.org.uk/
+[^dev-eu]: Cabinet Office (20 November 2026), *UK–EU summit 2026: joint statement*. https://www.gov.uk/government/publications/ukeu-summit-2026-key-documents/uk-eu-summit-2026-joint-statement-html
+[^dev-epb]: Cabinet Office (2026), *European Partnership Bill explainer*. Commons committee of the whole House, 11 December 2026. https://www.gov.uk/government/publications/european-partnership-bill/european-partnership-bill-explainer-html

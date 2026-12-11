@@ -52,6 +52,14 @@ capital pulled to one city while the regions decline.
 - **State relocation anchors investment.** The BBC at Salford and the Places for Growth programme
   show moving institutions out of London works.[^places] *Transferable* as a lever.
 
+### Developments since June 2026
+
+*Checked 11 December 2026. These update the evidence; they do not change the lead option. See the [legal delta register](../implementation/legal-delta-register.md).*
+
+- The **Commercial Payments Bill** (Commons 2nd reading) proposes stronger late-payment protection for smaller firms.[^dev-cpb]
+- PPN 026 brings the Social Value Model into central government procurement from 1 January 2027.[^dev-ppn]
+- The **Steel Industry (Nationalisation) Act 2026** received Royal Assent on 19 August 2026.[^dev-steel]
+
 ---
 
 ## Options appraisal
@@ -148,3 +156,6 @@ https://www.ons.gov.uk/economy/grossdomesticproductgdp/bulletins/regionaleconomi
 [^places]: Institute for Government (2024), *Lessons from the Darlington Economic Campus for civil
 service relocation*. The Places for Growth programme targets 22,000 civil service roles out of London,
 with more than 16,000 created. https://www.instituteforgovernment.org.uk/publication/darlington-civil-service-relocation
+[^dev-cpb]: DBT (2026), *Commercial Payments Bill: overview*. Commons 2nd reading, 11 December 2026. https://www.gov.uk/government/publications/commercial-payments-bill-factsheets/commercial-payments-bill-overview
+[^dev-ppn]: Cabinet Office (2026), *PPN 026: the Social Value Model*. https://www.gov.uk/government/publications/ppn-026-the-social-value-model/guidance-on-using-ppn-026-the-social-value-model-html
+[^dev-steel]: UK Parliament, *Steel Industry (Nationalisation) Act 2026*, Royal Assent 19 August 2026. https://bills.parliament.uk/

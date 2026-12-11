@@ -56,6 +56,13 @@ environment and bill-payers lose.
   which suggests the ownership model, not just the rulebook, is the problem. *Relevant* to choosing
   the lead option below.
 
+### Developments since June 2026
+
+*Checked 11 December 2026. These update the evidence; they do not change the lead option. See the [legal delta register](../implementation/legal-delta-register.md).*
+
+- The government announced a pathway to stronger public control of water on 29 September 2026, including lifting shareholding limits, and mayoral oversight of investment on 5 November. A government Water Bill is expected in early 2027. None of this is public ownership in force.[^dev-water]
+- Local and mayoral input into water investment was announced on 5 November 2026.[^dev-water2]
+
 ---
 
 ## Options appraisal
@@ -141,3 +148,5 @@ debt, and recorded over 464,000 sewage spills in 2023. https://www.ofwat.gov.uk/
 [^scotland]: PSIRU, University of Greenwich (2025), *Leaking money*. Publicly owned Scottish Water
 invested around 35% more per household than the English companies over 2002-2018 while charging lower
 bills, with financing costs about 8% of revenue against roughly 35% in England and Wales. https://blogs.gre.ac.uk/psiru/2025/03/25/leaking-money-the-finance-costs-of-privatised-water-and-regulation-in-england-and-wales-scottish-public-ownership-shows-potential-savings-by-david-hall-and-conor-gray/
+[^dev-water]: Defra (29 September 2026), *Pathway to stronger public control of the water industry revealed*. https://www.gov.uk/government/news/pathway-to-stronger-public-control-of-the-water-industry-revealed
+[^dev-water2]: Defra (5 November 2026), *Communities to get a stronger say over billions of pounds of water investment*. https://www.gov.uk/government/news/communities-to-get-a-stronger-say-over-billions-of-pounds-of-water-investment

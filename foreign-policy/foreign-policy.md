@@ -55,6 +55,12 @@ fades.
 - **Alliances multiply influence.** Working through NATO and with close partners gives Britain
   reach it cannot have alone. *Transferable* as the basis of strategy.
 
+### Developments since June 2026
+
+*Checked 11 December 2026. These update the evidence; they do not change the lead option. See the [legal delta register](../implementation/legal-delta-register.md).*
+
+- The UK–EU summit on 20 November 2026 deepened cooperation on SPS, ETS linkage and youth mobility, without re-entry.[^dev-eu]
+
 ---
 
 ## Options appraisal
@@ -135,3 +141,4 @@ defence, and diplomacy belong in the budget files.
 [^aid]: UK official development assistance was reduced from 0.7% to 0.5% of gross national income,
 and the Department for International Development was merged into the Foreign, Commonwealth and
 Development Office. https://www.gov.uk/government/organisations/foreign-commonwealth-development-office
+[^dev-eu]: Cabinet Office (20 November 2026), *UK–EU summit 2026: joint statement*. https://www.gov.uk/government/publications/ukeu-summit-2026-key-documents/uk-eu-summit-2026-joint-statement-html

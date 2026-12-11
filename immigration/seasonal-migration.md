@@ -68,6 +68,12 @@ workers coming here are exactly what we would want for our own people working ab
   Canada. The outbound leg is not new; it is just not yet organised as a deliberate, reciprocal
   scheme.[^outbound] *Transferable* as the basis for the two-way design.
 
+### Developments since June 2026
+
+*Checked 11 December 2026. These update the evidence; they do not change the lead option. See the [legal delta register](../implementation/legal-delta-register.md).*
+
+- The UK–EU summit on 20 November 2026 concluded negotiations on an SPS agreement, ETS linkage and a separate Youth Experience Scheme. This is cooperation, not re-entry, and the Youth Experience Scheme is relevant to the reciprocal leg proposed here.[^dev-eu]
+
 ---
 
 ## Options appraisal
@@ -161,3 +167,4 @@ Countries*. Labour protections and wage guarantees.
 [^impact]: Migration Advisory Committee (2022) and Cornwall Council (2021). Each seasonal worker
 generates roughly £3,000-£6,000 in local economic activity and contributes tax and National Insurance.
 (indicative)
+[^dev-eu]: Cabinet Office (20 November 2026), *UK–EU summit 2026: joint statement*. https://www.gov.uk/government/publications/ukeu-summit-2026-key-documents/uk-eu-summit-2026-joint-statement-html

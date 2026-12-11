@@ -21,3 +21,24 @@ Owner decisions on open editorial and policy choices, with the chapters they aff
 
 ## Note for drafting
 - Funding shortfall is not a stop rule, but the batch 1 decision already gates every licence cut on audited net replacement income, so a shortfall halts the phase-out rather than the advertising.
+
+## Open decisions (Priority B and C), not yet put to Shane
+
+Shane asked on 11 December 2026 for the rest of the handover to be completed without interruption. These
+choices need his answer and have **not** been assumed. Each chapter keeps its current lead option until
+he decides. Current position is what the text says now.
+
+| # | Decision | Current position in the text | Options | Affects |
+|---|---|---|---|---|
+| B7 | Care guarantee funding | Hybrid; earmark plus general taxation; exact design unresolved (#34) | General taxation; social-insurance hybrid; progressive estate contribution; existing hybrid with set rates | adult-social-care, end-of-life, budget/social-care, cost-register |
+| B7a | Betterment fund split | 40/25/20/15; care gets £0.6–0.9bn | Keep; raise care share; raise earmark to 20% | betterment-revenue, cost-register |
+| B8 | Wealth, inheritance and capital gains | No new annual wealth tax; CGT toward income rates (#33) | Keep as written; specify IHT and CGT reforms; property tax safeguards and deferrals | tax-and-fiscal-reform |
+| B9 | Direct provision scope | Housing, food, utilities guaranteed in kind (#29) | Which essentials in kind vs cash; safeguards for disability, carers, autonomy | welfare, disability, bulk-food |
+| B10 | Assisted dying | No position (#32). Terminally Ill Adults (End of Life) Bill at Commons 2nd reading (E&W) | Support with safeguards; oppose; outside this framework | end-of-life |
+| B11 | Vice regulation split and pub smoking | Harm-led regulated markets (#38) | Allocation of revenue; response to Tobacco and Vapes Act; medical cannabis kept separate | vice-taxation |
+| C12 | Voting system, Northern base, HRA | Proportional reform with constituency link; HRA reform inside ECHR (#47) | Specific system; scale of Northern base; specific HRA changes | democracy, constitution, civil-liberties |
+| C13 | Under-16 social media | Parent- and device-led; no mandatory age/ID checks | Keep; hybrid; accept the age-16 regulations laid 8 Dec 2026 | culture, civil-liberties, technology |
+| C14 | Migration design | Points system to design; reciprocal seasonal leg (#40) | Route design; settlement principles vs 10-year earned settlement | immigration, seasonal-migration |
+| C15 | Aid and resilience level | Needs-based, not percentage target (#46) | Level and governance | defence, foreign-policy |
+| C16 | Education funding | Direct public childcare; graduate contribution (#44) | Contribution rate; childcare delivery model | education, childcare |
+| C17 | Water, rail, energy, local fiscal equalisation | Public-interest water ownership; nuclear plus renewables | Compensation basis; GBR structure; equalisation formula | water, transport, energy, local-government |

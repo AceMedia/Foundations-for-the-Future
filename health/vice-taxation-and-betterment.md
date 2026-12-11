@@ -35,6 +35,14 @@ The goal is to replace three bad outcomes at once:
 - public-health costs without dedicated funding;
 - hollow moralism that punishes users while tolerating the demand that created the market.
 
+### Developments since June 2026
+
+*Checked 11 December 2026. These update the evidence; they do not change the lead option. See the [legal delta register](../implementation/legal-delta-register.md).*
+
+- The **Tobacco and Vapes Act 2026** is now law, with age-of-sale provisions due from January 2027 (exact commencement to verify).[^dev-tva]
+- Budget 2026 raises the higher-stake rate of Machine Games Duty from 20% to 25% from April 2027. That money already has uses in the government baseline; earmarking it here would need an offset elsewhere.[^dev-budget26]
+- HMRC's November 2026 bulletin and the OBR's October forecast give the current tax base. Falling tobacco receipts are a public-health success, not a funding failure to correct.[^dev-hmrc]
+
 ---
 
 ## Options appraisal
@@ -469,3 +477,6 @@ That is the right balance for a serious country. Freedom without denial. Regulat
 Britain does not need to choose between puritanism and chaos. It can choose regulation. Adults can be trusted with freedom, but markets must be structured so that profit does not float free of responsibility.
 
 Vice will never disappear. The sensible question is whether it is licensed, taxed, supervised, and made to contribute back. If we are honest about that, then beer, cigarettes, cannabis, and even tightly controlled future psychedelic markets can become part of a broader national bargain: if society tolerates the vice, the vice should help fund the repair.
+[^dev-tva]: *Tobacco and Vapes Act 2026*, s175 (commencement). https://www.legislation.gov.uk/ukpga/2026/18/section/175
+[^dev-budget26]: HM Treasury (28 October 2026), *Budget 2026*. https://www.gov.uk/government/publications/budget-2026-document/budget-2026-html
+[^dev-hmrc]: HMRC (20 November 2026), *HMRC tax receipts and National Insurance contributions for the UK*. https://www.gov.uk/government/statistics/hmrc-tax-and-nics-receipts-for-the-uk

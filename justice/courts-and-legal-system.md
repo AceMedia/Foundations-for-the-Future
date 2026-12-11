@@ -47,6 +47,13 @@ unrepresented, and confidence in justice falls, dragging down the rest of the ju
 - **Legal aid underpins fair trials.** Representation is part of a fair system, not a luxury.
   *Transferable* as a principle.
 
+### Developments since June 2026
+
+*Checked 11 December 2026. These update the evidence; they do not change the lead option. See the [legal delta register](../implementation/legal-delta-register.md).*
+
+- The **Courts and Tribunals Bill** was at Commons consideration of Lords amendments on 9 December 2026 and is not yet law. This chapter's preference for protecting jury trial stands.[^dev-ctb]
+- Employment tribunal claim time limits rose from three to six months on 1 October 2026, which will add to tribunal caseloads.[^dev-era]
+
 ---
 
 ## Options appraisal
@@ -128,3 +135,5 @@ could exceed 104,000 by 2029. https://research.senedd.wales/research-articles/th
 a new Crown Court Bench Division (a judge and two magistrates) for some either-way offences; the
 government's December 2025 response proposed curtailing jury trials for offences carrying a likely
 sentence under three years. https://www.barcouncil.org.uk/policy-representation/work-in-parliament/leveson-criminal-courts-review.html
+[^dev-ctb]: UK Parliament, *Courts and Tribunals Bill*, Commons consideration of Lords amendments, 9 December 2026. https://bills.parliament.uk/
+[^dev-era]: DBT (25 November 2026), *Implementing the Plan to Make Work Pay*; SI 2026/1065. https://www.gov.uk/government/publications/implementing-the-plan-to-make-work-pay-and-employment-rights-act

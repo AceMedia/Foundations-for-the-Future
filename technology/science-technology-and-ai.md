@@ -55,6 +55,13 @@ and stay exposed on cyber, while the regions miss out on the growth.
   identity database, in line with the framework's [civil liberties](../governance/civil-liberties.md)
   position. *Transferable* as a principle.
 
+### Developments since June 2026
+
+*Checked 11 December 2026. These update the evidence; they do not change the lead option. See the [legal delta register](../implementation/legal-delta-register.md).*
+
+- GDS's July–September 2026 roadmap report confirms the proposed national Digital ID programme has been cancelled, while GOV.UK One Login and Wallet continue. That supports this framework's no-national-ID stance; it is not a legal ban on identity checks.[^dev-gds]
+- The **Cyber Security and Resilience Bill** is at Commons consideration of Lords message.[^dev-cyber]
+
 ---
 
 ## Options appraisal
@@ -139,3 +146,5 @@ rejoined the EU's Horizon Europe research programme in January 2024. https://www
 [^ai]: The UK established the AI Safety Institute in 2023 (now the AI Security Institute) to test
 frontier models; its approach diverges from the EU AI Act and the US executive-order model, and there
 is no statutory regime for foundation models. https://www.aisi.gov.uk/
+[^dev-gds]: GDS (2026), *Roadmap for modern digital government: quarterly report July to September 2026*. https://roadmap-for-modern-digital-government.campaign.gov.uk/about/roadmap-quarterly-report-july-september-2026/
+[^dev-cyber]: UK Parliament, *Cyber Security and Resilience (Network and Information Systems) Bill*, Commons consideration of Lords message, 11 December 2026. https://bills.parliament.uk/

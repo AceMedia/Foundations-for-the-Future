@@ -77,6 +77,17 @@ evictions and assured shorthold tenancies, converting tenancies to periodic assu
 with reformed possession grounds.[^rra] Tenant security is therefore now largely a question
 of *implementation*, and this Green Paper builds on it rather than re-proposing it.
 
+### Developments since June 2026
+
+*Checked 11 December 2026. These update the evidence; they do not change the lead option. See the [legal delta register](../implementation/legal-delta-register.md).*
+
+- New national planning decision-making policies took effect in England on 17 August 2026. They are policy, not statute.[^dev-nppf]
+- The **Social Housing Bill** (Commons report stage) proposes Right to Buy reforms, protection of social stock and stronger homelessness duties. It supports this chapter's direction but is not yet law.[^dev-shb]
+- The **Commonhold and Leasehold Reform Bill** (awaiting Commons 2nd reading) proposes a £250 ground-rent cap six months after Royal Assent; the **cladding remediation Bill** is at Commons report stage.[^dev-clrb]
+- The October Budget committed £1.5bn for around 10,000 social and affordable homes in England, cheaper council borrowing, and proposed zero VAT on qualifying land sales from April 2027. That is the government baseline; the build programme here is additional to it and is costed separately in [housing savings](../budget/housing-savings.md).[^dev-budget26]
+- On 3 December the government allocated £382m of £432m extra rough-sleeping funding to councils, plus £20m from dormant assets. This is extra spending on the baseline, not an avoided cost.[^dev-rough]
+- DWP now forecasts £38.7bn of housing-related benefit spending in 2026/27 (GB). That is a different scope and year from the £28.97bn 2022/23 figure above, so the two must not be compared directly; private, social and supported housing still need separating.[^dev-dwp26]
+
 ---
 
 ## Options appraisal
@@ -220,3 +231,9 @@ capital and standards. Dependencies and sequencing are set out in
 [^canada]: Government of Canada, *Resettlement Assistance Program*. Https://www.canada.ca/en/immigration-refugees-citizenship/services/refugees/help-within-canada/government-assisted-refugee-program/resettlement-assistance-program.html
 [^riba]: Royal Institute of British Architects (2020), *The Case for Beautiful Homes*. Https://www.architecture.com/knowledge-and-resources/resources-landing-page/the-case-for-beautiful-homes
 [^ifg]: Institute for Government (2021), *Net Zero and the Future of UK Housing*. Retrofit of the existing stock as a route to lower bills and emissions. https://www.instituteforgovernment.org.uk/publications/net-zero-and-future-uk-housing
+[^dev-nppf]: MHCLG (2026), *Creating a clear, rules-based planning system*, decision-making policies effective 17 August 2026. https://www.gov.uk/government/publications/creating-a-clear-rules-based-planning-system/creating-a-clear-rules-based-planning-system
+[^dev-shb]: MHCLG (2026), *Social Housing Bill to strengthen homelessness prevention and protect social housing stock*. Bill at Commons report stage, 11 December 2026. https://www.gov.uk/government/news/social-housing-bill-to-strengthen-homelessness-prevention-and-protect-social-housing-stock
+[^dev-clrb]: MHCLG (2026), *Guide to the Commonhold and Leasehold Reform Bill*. Commons 2nd reading pending, 11 December 2026. https://www.gov.uk/government/publications/guide-to-the-commonhold-and-leasehold-reform-bill
+[^dev-budget26]: HM Treasury (28 October 2026), *Budget 2026*. https://www.gov.uk/government/publications/budget-2026-document/budget-2026-html
+[^dev-rough]: MHCLG (3 December 2026), *More help for people sleeping rough*. https://www.gov.uk/government/news/more-help-for-people-sleeping-rough
+[^dev-dwp26]: DWP (2026), *Benefit expenditure and caseload tables 2026*. https://www.gov.uk/government/publications/benefit-expenditure-and-caseload-tables-2026

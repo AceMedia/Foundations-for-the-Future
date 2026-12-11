@@ -18,18 +18,22 @@ are shown as such.
 
 ## 1. Savings (recurring)
 
-Around **£3–6bn a year** in steady-state direct savings, set out in
-[summary-of-savings.md](./summary-of-savings.md): redirecting housing support and ending temporary
+Around **£3–6bn a year** in steady-state savings and avoided costs, of which about **£2.4–4.7bn** is
+cashable, set out in [summary-of-savings.md](./summary-of-savings.md) and split line by line in the
+[cost register](./cost-register.md): redirecting housing support and ending temporary
 accommodation, healthier homes and diets cutting NHS demand, less welfare churn, fewer NEETs, and a
-leaner digital state. Immigration reform adds a further **£1–2bn** (see
-[immigration-savings.md](./immigration-savings.md)).
+leaner digital state. Immigration reform adds a further **£1–2bn**, net of the extra staffing that
+produces it (see [immigration-savings.md](./immigration-savings.md)), and is now carried into the net
+position in section 5.
 
 ## 2. Earmarked revenue (recurring)
 
 Regulated vice duties raise about **£23.9bn a year**; ring-fencing 10–15% into the Health and Care
 Betterment Fund yields roughly **£2.4–3.6bn a year** for health and care (see
 [health-and-care-betterment-revenue.md](./health-and-care-betterment-revenue.md)). This is hypothecated
-to care, not general spending, and sits outside the savings above.
+to care, not general spending, and sits outside the savings above. It is a **transfer**: those receipts
+fund other services today, so the earmark needs an offset. Under the Fund's 40/25/20/15 allocation
+rule, social care and end-of-life dignity receive 25%, about **£0.6–0.9bn**, not the whole earmark.
 
 ## 3. Potential procurement savings (indicative, not banked)
 
@@ -54,7 +58,9 @@ depend on delivery and on the savings being genuinely cashable, and they are not
 
 Applied as potential offsets, procurement savings of the order of **£0.6–1bn+ a year** could be directed
 toward the spending commitments below, narrowing the gap, but only if the systems are built and the
-savings are real. They are potential, not promised.
+savings are real. They are potential, not promised. They also overlap with the welfare and government
+admin savings already counted (same buying, same back offices), so until modelled they are treated as
+the upside of those lines, not an addition.
 
 ---
 
@@ -76,8 +82,11 @@ These are deliberate commitments. Figures are indicative and several overlap.
 
 ## 5. The honest net position
 
-Put together, the **savings (~£3–6bn), the earmarked revenue (~£2.4–3.6bn), and the potential
-procurement savings (~£0.6–1bn if delivered) still do not cover the full spending programme**. The dementia and care guarantee alone (~£5–7bn) absorbs most of them. The rest,
+Put together, the **cashable savings (~£2.4–4.7bn), immigration savings (~£1–2bn), the earmarked
+revenue (~£2.4–3.6bn, a transfer needing an offset), and any procurement upside (up to ~£1bn if not
+already counted) still do not cover the full spending programme**. The dementia and care guarantee
+alone (~£5.2–7.4bn) absorbs most of the cash, and only £0.6–0.9bn of the earmark reaches it under the
+allocation rule. The [cost register](./cost-register.md) shows the arithmetic. The rest,
 defence, the NHS front line, direct provision, and the capital programmes, requires a mix of:
 
 - **prioritisation and phasing**, since not everything happens at once (the delivery sequence is in

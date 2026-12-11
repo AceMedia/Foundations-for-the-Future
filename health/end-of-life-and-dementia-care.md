@@ -411,6 +411,13 @@ Older people's care should be governed by the same principle. A decent country d
 
 The end of life should be a chapter of dignity, not a financial extraction process.
 
+### Developments since June 2026
+
+*Checked 11 December 2026. These update the evidence; they do not change the lead option. See the [legal delta register](../implementation/legal-delta-register.md).*
+
+- A new assisted dying bill, the **Terminally Ill Adults (End of Life) Bill**, is a ballot private members' bill at Commons 2nd reading in the 2026–27 session (England and Wales). It is not law. This framework has not yet taken a position (see issue #32); Scotland and Wales positions are to verify.[^dev-tiab]
+- Care worker pay talks (from 2027, pay from April 2028) and the Casey commission (2027) bear on the workforce proposals here.[^dev-carepay]
+
 ---
 
 ## Options appraisal
@@ -480,3 +487,5 @@ never made out of neglect.
 - Office for Budget Responsibility (2026). *Tobacco duties*. https://obr.uk/forecasts-in-depth/tax-by-tax-spend-by-spend/tobacco-duties/
 - Office for Budget Responsibility (2026). *Betting and gaming duties*. https://obr.uk/forecasts-in-depth/tax-by-tax-spend-by-spend/betting-gaming-duties/
 - Department of Health and Social Care (2024). *Adult social care charging reform: analysis*. https://www.gov.uk/government/publications/build-back-better-our-plan-for-health-and-social-care/adult-social-care-charging-reform-analysis
+[^dev-tiab]: UK Parliament, *Terminally Ill Adults (End of Life) Bill*, ballot private members' bill, Commons 2nd reading stage, session 2026–27 (checked 11 December 2026). https://bills.parliament.uk/bills/4157
+[^dev-carepay]: DHSC (2026), *New chair to lead landmark care worker pay talks*. https://www.gov.uk/government/news/new-chair-to-lead-landmark-care-worker-pay-talks

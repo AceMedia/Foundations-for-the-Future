@@ -75,6 +75,13 @@ These are **earmarked receipts**, not savings. They should sit outside the repo'
 
 ## Recommended allocation rule
 
+> **Reconciliation note (11 December 2026):** under this rule social care and end-of-life dignity
+> receive 25% of the earmark, £0.60bn at 10% or £0.90bn at 15%. The care costings elsewhere had assumed
+> the whole 10% earmark funds the dignity layer. Both cannot hold. The [cost register](./cost-register.md)
+> uses this rule as the single allocation; any larger care share is an open choice in the
+> [decision log](../implementation/decision-log.md). Earmarked receipts are a transfer from existing
+> uses, not new money.
+
 The current framework uses this split:
 
 - **40% national health and recovery**

@@ -53,6 +53,13 @@ nature keeps declining, and flood bills rise, while the subsidy transition drift
 - **Upstream land management cuts flooding.** Slowing water in the hills protects towns below.
   *Transferable*, linking land, water, and flooding.
 
+### Developments since June 2026
+
+*Checked 11 December 2026. These update the evidence; they do not change the lead option. See the [legal delta register](../implementation/legal-delta-register.md).*
+
+- SI 2026/1269 defers the flexible plastic film collection date in England to 1 April 2030 from 31 December 2026; the 31 March 2027 deadline for microbusinesses stays.[^dev-recyc]
+- The UK–EU SPS agreement concluded on 20 November 2026 will ease agri-food trade once implemented.[^dev-eu]
+
 ---
 
 ## Options appraisal
@@ -139,3 +146,5 @@ consumes (and about 75% of the food it can grow domestically). https://www.gov.u
 [^nature]: State of Nature Partnership (2023). The UK is one of the most nature-depleted countries;
 around one in six species is at risk of extinction in Great Britain, and species abundance has fallen
 by about 19% on average since 1970. https://stateofnature.org.uk/
+[^dev-recyc]: *Separation of Waste (England) (Amendment) Regulations 2026*, SI 2026/1269. https://www.legislation.gov.uk/uksi/2026/1269/made
+[^dev-eu]: Cabinet Office (20 November 2026), *UK–EU summit 2026: joint statement*. https://www.gov.uk/government/publications/ukeu-summit-2026-key-documents/uk-eu-summit-2026-joint-statement-html

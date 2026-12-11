@@ -27,7 +27,7 @@ This file consolidates **headline, order‑of‑magnitude savings** implied by p
 | **Government inefficiency & duplication** | Merge overlapping agencies; digitalize services; centralize procurement      | Multi‑£billion spent on duplicative admin and siloed systems across government    | **£0.6–£1.2 billion/yr**                   | See **[governance-and-admin-savings.md](./governance-and-admin-savings.md)** |
 | **Planning delays & housing under‑supply** | Speed up planning; enable mid‑rise development where appropriate            | Lost economic output from housing shortfall (*e.g.* 70k delayed homes ≈ **£1.9 billion/yr** GVA lost | **TBD** *(likely multi‑£billion/yr)*       | See housing/economy chapters                 |
 
-> **Directional takeaway:** Even before any dynamic growth effects, this reform package yields on the order of **£3–6 billion per year** in steady‑state *direct* savings or cost avoidances. The bulk comes from **housing reforms** – redirecting Housing Benefit into new social homes, cutting the £2.3 billion temporary accommodation bill, and preventing another £5 billion cladding‑type debacle – alongside **NHS savings** from healthier homes and diets. On top of that, streamlining government and investing in people’s well-being (skills, community, digital services) can each return on the order of a billion-plus annually over time.
+> **Directional takeaway (relabelled 11 December 2026):** the lines above total roughly **£4.2–8.2 billion per year** if summed, but they are not one kind of money. Only about **£2.4–4.7bn/yr** (temporary accommodation, Housing Benefit, welfare admin, government admin) would release cash, and only after build lags and transition costs. The NHS lines free capacity rather than cash, building safety is an avoided future liability, loneliness is economy-wide value, and the skills figure includes dynamic growth. The README's **£3–6bn** is the sum of its five headline areas, read as indicative savings and avoided costs, not cash. The [cost register](./cost-register.md) sets out the split and the overlaps.
 
 ---
 
@@ -35,9 +35,9 @@ This file consolidates **headline, order‑of‑magnitude savings** implied by p
 
 This framework is not a pure savings exercise, and the table above is only one side of the ledger. To be honest about the whole picture:
 
-- **Savings:** around **£3–6bn/yr** in steady-state direct savings (the table above).
+- **Savings:** around **£3–6bn/yr** in steady-state savings and avoided costs, of which about **£2.4–4.7bn/yr** is cashable (see [cost-register.md](./cost-register.md)).
 - **Deliberate new spending:** the dementia and end-of-life care guarantee is a **net cost of about £5.2–7.4bn/yr** (see [social-care-and-end-of-life-savings.md](./social-care-and-end-of-life-savings.md)). Other commitments (new nuclear, water in public ownership, defence capability, direct-provision welfare, public childcare, transport) are real costs still being modelled.
-- **Earmarked revenue:** regulated vice duties raise about **£23.9bn/yr**; ring-fencing 10–15% yields roughly **£2.4–3.6bn/yr** for health and care (see [health-and-care-betterment-revenue.md](./health-and-care-betterment-revenue.md)), separate from the savings.
+- **Earmarked revenue:** regulated vice duties raise about **£23.9bn/yr**; ring-fencing 10–15% yields roughly **£2.4–3.6bn/yr** for health and care (see [health-and-care-betterment-revenue.md](./health-and-care-betterment-revenue.md)), separate from the savings. This moves existing receipts from other uses, so it needs a named offset.
 
 - **Potential procurement savings:** a further **£0.6–1bn/yr** could come from extending bulk food
   procurement and consolidating government and local buying, shown as potential rather than banked and

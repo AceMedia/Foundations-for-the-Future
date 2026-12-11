@@ -64,6 +64,10 @@ This file maps the current documents, shows the strongest cross-links, and sugge
 | Governance savings | [budget/governance-and-admin-savings.md](./budget/governance-and-admin-savings.md) | Digital government, agency simplification, procurement | Governance, food procurement |
 | Immigration & asylum savings | [budget/immigration-savings.md](./budget/immigration-savings.md) | Asylum-hotel and backlog costs, processing savings, upstream reinvestment | Immigration, defence, courts |
 | International comparisons | [budget/international-comparisons.md](./budget/international-comparisons.md) | Evidence from other countries | Housing, welfare, health, vice, governance |
+| Cost register | [budget/cost-register.md](./budget/cost-register.md) | One ledger: every saving, revenue and cost line with ID, nature (cash, avoided, GVA, transfer), overlaps and confidence | All budget files, README |
+| Prevention exhibit | [budget/prevention-exhibit.md](./budget/prevention-exhibit.md) | Upstream versus downstream, worked break-even examples and negative cases (#48) | Defence, foreign policy, immigration, justice, housing, health |
+| Legal delta register | [implementation/legal-delta-register.md](./implementation/legal-delta-register.md) | Bills, Acts, SIs and policy since June 2026 with status, extent and affected chapters | All chapters |
+| Decision log | [implementation/decision-log.md](./implementation/decision-log.md) | Shane's decisions on open choices, and what is still open | All chapters |
 | Consolidated position | [budget/consolidated-position.md](./budget/consolidated-position.md) | Savings, earmarked revenue, and new spending netted together; the honest whole-of-framework position | All budget files, README |
 
 ---
@@ -144,9 +148,9 @@ The framework is now a complete first-draft Green Paper: every policy area has a
 
 The highest-leverage items:
 
-1. **A consolidated cost side.** The budget tallies savings and earmarked vice revenue but not the framework's full spending commitments (the £5-7bn care guarantee, new nuclear, water buyback, defence, childcare, transport). A net-position annex is the top priority.
+1. **Cost the open spending lines.** The [consolidated position](./budget/consolidated-position.md) and [cost register](./budget/cost-register.md) now set savings, revenue and spending together and separate cash from avoided cost. The adult social care settlement, direct provision, housing build-out and capital programmes still read "TBD" and need modelling.
 2. **Model the load-bearing savings.** `budget/housing-savings.md` carries half the headline and needs a build-rate and time-profile model; the welfare direct-provision cost and the tax-reform revenue are central levers with no budget representation yet.
-3. **Reconcile the betterment fund** across the NHS, mental health, social care, and end-of-life chapters, which all draw on the same ~£2.4-3.6bn earmark.
+3. **Decide the betterment fund split.** The cost register uses the 40/25/20/15 rule as the single allocation, which gives care only £0.6–0.9bn; a larger care share is an open decision in the [decision log](./implementation/decision-log.md).
 4. **Depth in the thinner chapters** (policing, courts, mental health, foreign policy) and the missing flagship sub-topics (assisted dying, primary care and dentistry, a wealth-tax position, the Mental Health Act).
 5. **Decisions for consultation** that unblock several chapters: assisted dying, wealth and inheritance tax, the social-care funding model, the aid level, and the voting system.
 

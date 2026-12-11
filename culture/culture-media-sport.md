@@ -65,6 +65,13 @@ and sport keep shrinking, gambling harm grows, and online safety gets fought ove
 - **Device-level online safety works.** Operating-system controls protect children while
   protecting privacy, as Apple's 2026 tools show.[^apple] *Transferable* as the right model.
 
+### Developments since June 2026
+
+*Checked 11 December 2026. These update the evidence; they do not change the lead option. See the [legal delta register](../implementation/legal-delta-register.md).*
+
+- The **Sporting Events Bill** received Royal Assent on 8 December 2026.[^dev-sport]
+- Regulations to raise the social media age to 16 from 26 May 2027 were laid on 8 December 2026. They conflict with proposal 9's device- and parent-led approach; that choice is open.[^dev-u16]
+
 ---
 
 ## Options appraisal
@@ -199,3 +206,5 @@ returns in health and community. The figures belong in the budget files.
 [^apple]: Apple (2026), *Apple previews new child safety features*. Tools include Ask to Browse,
 per-category Time Allowances, Contact Approval, and a Declared Age Range API that shares a child's
 age range with apps without revealing their birthday. https://www.apple.com/newsroom/2026/06/apple-previews-new-child-safety-features/
+[^dev-sport]: UK Parliament, *Sporting Events Bill [HL]*, Royal Assent 8 December 2026. https://bills.parliament.uk/
+[^dev-u16]: DSIT (8 December 2026), *Childhood first: government raises social media age to 16 from May 2027*. https://www.gov.uk/government/news/childhood-first-government-raises-social-media-age-to-16-from-may-2027

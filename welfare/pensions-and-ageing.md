@@ -48,6 +48,12 @@ shortfalls surface only when it is too late to fix them.
   pension capital into infrastructure and growth while protecting savers. *Transferable*, with
   strong safeguards and no compulsion that puts retirements at risk.
 
+### Developments since June 2026
+
+*Checked 11 December 2026. These update the evidence; they do not change the lead option. See the [legal delta register](../implementation/legal-delta-register.md).*
+
+- On 29 September 2026 the government announced that from April 2030 the state pension would rise by the higher of 2.5% or CPI, with earnings alignment if needed, linked to a National Care Service plan. This is an announced plan, not legislation, and differs from this chapter's earnings/CPI double lock. The lead option is unchanged.[^dev-ncs]
+
 ---
 
 ## Options appraisal
@@ -129,3 +135,4 @@ investment of pension capital supports growth. The fiscal detail belongs in the 
 [^triplelock]: The state pension triple lock uprates by the highest of average earnings growth,
 inflation, or 2.5%. Its long-term cost and unpredictability have been examined by the Office for
 Budget Responsibility and the Institute for Fiscal Studies. (indicative) https://obr.uk/
+[^dev-ncs]: DWP (29 September 2026), *Triple lock reform factsheet*. https://www.gov.uk/government/publications/state-pension-uprating-analysis-2026/triple-lock-reform-factsheet

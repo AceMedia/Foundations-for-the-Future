@@ -1,0 +1,49 @@
+# December 2026 update: change report
+
+*Baseline: commit 7a51732 (30 June 2026). Work done 11 December 2026. Sources checked on that date.*
+
+## What changed, chapter by chapter
+
+| Area | Change | Position changed? |
+|---|---|---|
+| culture/culture-media-sport.md | New lead option: free, advertising-led BBC with ad-free protected core; licence phased out only as audited income arrives. Licence facts corrected (£180, £3.879bn, not a charge on every household). | **Yes, on Shane's decisions** (decision log) |
+| budget/bbc-funding.md (new) | Licence and accounts baseline, ad-market scale, ad formula, stress tests, core grant, stop triggers, transition | New annex |
+| 34 chapters | "Developments since June 2026" section with dated, sourced bullets from the legal delta register | No. Tensions flagged (under-16 social media, pension uprating, Energy Bill cost shift) without changing lead options |
+| housing/housing-policy.md | Corrected comparison of DWP 2026/27 housing benefit forecast with the 2022/23 figure | No |
+| defence/defence-and-aid-resilience.md | Promised upstream/downstream comparison now points to the shared exhibit | No |
+| README.md | BBC summary; savings relabelled (about £2.4–4.7bn of the £3–6bn is cash); vice earmark described as a transfer | No |
+| budget/summary-of-savings.md | Headline relabelled by nature of saving | No |
+| budget/consolidated-position.md | Cashable split, immigration carried into net position, procurement overlap, earmark as transfer, care share of earmark | No |
+| budget/health-and-care-betterment-revenue.md, social-care-and-end-of-life-savings.md | Reconciliation of the double-claimed earmark | No; allocation choice logged as open |
+| budget/cost-register.md (new) | One ledger with IDs, nature, overlap keys, confidence; recomputed net position | New annex |
+| budget/prevention-exhibit.md (new) | Method plus three worked examples and negative cases (#48) | New annex |
+| implementation/legal-delta-register.md (new) | 46 dated entries with stage, extent and affected chapters | New |
+| implementation/decision-log.md (new) | BBC decisions; Priority B and C choices listed as open, not assumed | New |
+| implementation/phasing-and-delivery.md | BBC pilot with measures and stop rules | No |
+| FRAMEWORK-MAP.md | New files mapped; stale "build a cost side" priority replaced | No |
+
+## Corrections to the handover found on checking
+
+See the legal delta register: Sporting Events Bill has Royal Assent; three bills further on than the
+handover said; the live assisted dying bill is the Terminally Ill Adults (End of Life) Bill; the Water
+Regulation Bill is a private members' bill.
+
+## Remaining uncertainty
+
+- BBC trust statement, accounts and Ofcom figures are as given in the handover; the GOV.UK pages exist
+  and match on the £180 fee and Charter expiry, but the PDF figures were not re-extracted.
+- Provision-level commencement for Tobacco and Vapes Act ss175–176, Children's Wellbeing and Schools
+  Act s30, Mental Health Act changes, and devolved assisted dying positions.
+- OBR October 2026 vice receipts (about £25bn) to verify against the detailed tables.
+- Cost lines still TBD: adult social care settlement, direct provision, housing build-out, capital
+  programmes, reoffending (#28, #29, #34).
+- Market-harm trigger levels and the local radio revenue share are proposals for consultation.
+
+## Not done, and why
+
+- **Shane's Priority B and C decisions** were not asked, at his request not to be interrupted. They
+  are in the decision log; no lead option has been changed on them.
+- **Full chapter depth** for issues #36 to #47 (new evidence sections, options and costings in every
+  thin chapter) is beyond a factual refresh and needs the decisions above first.
+- **Housing, welfare and tax costing models** (#28, #29, #30) need year-by-year modelling the existing
+  files do not yet support.

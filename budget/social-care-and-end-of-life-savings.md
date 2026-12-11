@@ -348,7 +348,7 @@ Illustrative gross package:
 
 Interpretation:
 
-- a **10% vice-duty earmark** at around **£2.4bn** could broadly fund the core dignity-and-community layer;
+- a **10% vice-duty earmark** at around **£2.4bn** could broadly fund the core dignity-and-community layer *if the whole earmark went to care*; under the Betterment Fund's 40/25/20/15 rule care receives about £0.6bn, so the rest of this layer falls to general taxation unless the allocation changes (see [cost register](./cost-register.md));
 - a **15% earmark** at around **£3.6bn** could fund a stronger version of that layer with some headroom.
 
 ### Full insurance layer including care-cap reform

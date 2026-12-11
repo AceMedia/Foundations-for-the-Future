@@ -43,6 +43,13 @@ once: stressful, inaccurate, and expensive, with disabled people locked out of w
 - **Security supports work.** People are more able to try work when they are not terrified of
   losing support if it does not work out. *Transferable* as the basis for fair conditionality.
 
+### Developments since June 2026
+
+*Checked 11 December 2026. These update the evidence; they do not change the lead option. See the [legal delta register](../implementation/legal-delta-register.md).*
+
+- The **Timms review** of PIP published its final report on 24 November 2026. Its recommendations are not law; where they align with this chapter's humane-assessment proposals they strengthen the evidence base.[^dev-timms]
+- DWP forecasts £83.3bn of spending on disabled people and people with health conditions in 2026/27 (GB).[^dev-dwp26]
+
 ---
 
 ## Options appraisal
@@ -109,3 +116,5 @@ wider [welfare reform](./welfare-and-wellbeing-reform.md). Figures belong in the
 2. What employment support actually helps disabled people into suitable, lasting work?
 3. How do we let people try work without risking their security?
 4. Which accessibility barriers should we tackle first?
+[^dev-timms]: DWP (24 November 2026), *Final report of the Timms Review of Personal Independence Payment*. https://www.gov.uk/government/publications/the-timms-review-final-report/final-report-of-the-timms-review-of-personal-independence-payment
+[^dev-dwp26]: DWP (2026), *Benefit expenditure and caseload tables 2026*. https://www.gov.uk/government/publications/benefit-expenditure-and-caseload-tables-2026

@@ -56,6 +56,12 @@ than to scramble after it.
 - **Alliances multiply strength.** Standing cooperation with trusted allies and partners gives
   Britain reach it cannot have alone. *Transferable* as the basis of strategy.
 
+### Developments since June 2026
+
+*Checked 11 December 2026. These update the evidence; they do not change the lead option. See the [legal delta register](../implementation/legal-delta-register.md).*
+
+- Budget 2026 and the OBR October 2026 outlook are the current baseline for defence and aid spending; this chapter's figures should be read against them.[^dev-budget26]
+
 ---
 
 ## Options appraisal
@@ -138,7 +144,8 @@ not in doubt: it is cheaper to hold usable capacity before a crisis than to impr
 
 - **Years 1-3 (restore the basics):** set the multi-year capability plan; map logistics, engineering,
   medical, and stockpile gaps; create joint crisis-response structures; publish a comparison of
-  upstream intervention costs against downstream churn.
+  upstream intervention costs against downstream churn, using the method in the shared
+  [prevention exhibit](../budget/prevention-exhibit.md).
 - **Years 3-7 (build usable capability):** expand engineering, lift, and field-support units;
   strengthen domestic procurement and industrial depth; deepen alliance cooperation.
 - **Years 7-10 (integrate):** faster humanitarian deployment, stronger alliance support, better
@@ -176,3 +183,4 @@ since 1800, amid a recruitment and retention crisis. https://fullfact.org/news/s
 [^spending]: House of Commons Library; Institute for Government (2025). UK defence spending is around
 2.3% of GDP, with a commitment to reach 2.5% (NATO definition) by 2027, costing roughly £13.4bn more a
 year. https://commonslibrary.parliament.uk/research-briefings/cbp-8175/
+[^dev-budget26]: HM Treasury (28 October 2026), *Budget 2026*. https://www.gov.uk/government/publications/budget-2026-document/budget-2026-html

@@ -55,6 +55,12 @@ basics.
   trade liberty for little, and sit badly with the framework's [civil liberties](../governance/civil-liberties.md)
   position. *Relevant* to keeping policing both effective and free.
 
+### Developments since June 2026
+
+*Checked 11 December 2026. These update the evidence; they do not change the lead option. See the [legal delta register](../implementation/legal-delta-register.md).*
+
+- Sentencing Act changes to probation and rehabilitation activity requirements began on 1 October 2026.[^dev-sent]
+
 ---
 
 ## Options appraisal
@@ -140,3 +146,4 @@ around 2.5%. https://www.gov.uk/government/statistics/crime-outcomes-in-england-
 [^fraud]: Office for National Statistics, *Crime in England and Wales*. Fraud accounted for around 41%
 of all crime against individuals (the largest single category) in the year ending September 2024, and
 rose by about a third to roughly 4.1 million incidents. https://www.ons.gov.uk/peoplepopulationandcommunity/crimeandjustice/bulletins/crimeinenglandandwales/yearendingdecember2024
+[^dev-sent]: *The Sentencing Act 2026 (Commencement) Regulations*, SI 2026/772 and SI 2026/953. https://www.legislation.gov.uk/uksi/2026/772/regulation/3

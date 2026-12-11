@@ -52,6 +52,12 @@ the SEND crisis deepens, and councils sink further.
 - **Childcare unlocks work.** Affordable, available childcare lets parents work, raising incomes
   and the tax base. *Transferable* as plain economics.
 
+### Developments since June 2026
+
+*Checked 11 December 2026. These update the evidence; they do not change the lead option. See the [legal delta register](../implementation/legal-delta-register.md).*
+
+- Breakfast club provision in English primary schools now has a statutory basis in the Children's Wellbeing and Schools Act 2026 (commencement to verify).[^dev-cws30]
+
 ---
 
 ## Options appraisal
@@ -134,3 +140,4 @@ averaging over £305 a week, against about 7% of income in France. https://www.o
 [^send]: Department for Education / House of Commons Library (2024). The number of children with an
 Education, Health and Care Plan has more than doubled since 2015 to around 576,000, and councils'
 cumulative high-needs deficits are projected to exceed £5 billion. https://explore-education-statistics.service.gov.uk/find-statistics/education-health-and-care-plans
+[^dev-cws30]: *Children's Wellbeing and Schools Act 2026*, section 30. https://www.legislation.gov.uk/ukpga/2026/21/section/30

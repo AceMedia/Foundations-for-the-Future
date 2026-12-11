@@ -62,6 +62,13 @@ bills persist, criminal networks profit, and confidence in the whole system keep
 - **France and Italy** show enforcement alone shifts routes rather than ending them. *Relevant* as a
   warning against an enforcement-only approach.[^ecre]
 
+### Developments since June 2026
+
+*Checked 11 December 2026. These update the evidence; they do not change the lead option. See the [legal delta register](../implementation/legal-delta-register.md).*
+
+- The **Immigration and Asylum Bill** passed the Commons and awaits Lords 2nd reading. It proposes changes to appeals, modern slavery protections and Article 8. None of it is law yet; this chapter's commitment to due process and non-refoulement stands.[^dev-iab]
+- The earned-settlement consultation response (12 November 2026) proposes a 10-year standard route to settlement with exceptions.[^dev-settle]
+
 ---
 
 ## Options appraisal
@@ -180,3 +187,5 @@ Mediterranean*. Enforcement alone shifts routes rather than ending crossings.
 organisers is more effective than prosecuting migrants.
 [^savings]: National Audit Office (2023). Indicative reformed-system savings of £1-2bn a year from
 faster processing, streamlined procedures, and targeted enforcement. (indicative)
+[^dev-iab]: Home Office (2026), *Immigration and Asylum Bill: overarching factsheet*. Lords 2nd reading pending, 11 December 2026. https://www.gov.uk/government/publications/immigration-and-asylum-bill-2026-factsheets/immigration-and-asylum-bill-overarching-factsheet
+[^dev-settle]: Home Office (12 November 2026), *A fairer pathway to settlement: government response*. https://www.gov.uk/government/consultations/earned-settlement/outcome/a-fairer-pathway-to-settlement-government-response-to-the-consultation

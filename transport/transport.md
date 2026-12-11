@@ -72,6 +72,13 @@ poorer health.
 The lesson is consistent. Where one body controls the network and is accountable for it,
 service improves. Where provision is fragmented and deregulated, it declines.
 
+### Developments since June 2026
+
+*Checked 11 December 2026. These update the evidence; they do not change the lead option. See the [legal delta register](../implementation/legal-delta-register.md).*
+
+- The **Railways Bill** awaits Lords 3rd reading. It would create Great British Railways from more than 17 bodies.[^dev-gbr]
+- The **Highways (Financing) Bill** (Commons report stage) proposes new financing for strategic roads.[^dev-hfb]
+
 ---
 
 ## Options appraisal
@@ -185,3 +192,5 @@ Electric Vehicle Excise Duty (a per-mile charge) begins in April 2028. https://o
 [^roads]: Asphalt Industry Alliance, *ALARM survey 2026*. The local road repair backlog in England and Wales reached about £18.6bn, an estimated twelve years of work, with nearly one in six local roads having under five years of structural life remaining. https://www.highwaysindustry.com/alarm-survey-reveals-local-roads-in-england-and-wales-face-over-18bn-repair-backlog/
 [^buses]: Department for Transport, *Annual bus statistics, year ending March 2025*, and the House of Commons Transport Committee. Local bus journeys outside London fell from about 4.6 billion in 2009 to 3.6 billion in 2024, council-supported mileage roughly halved, and local authority financial support fell by around 38% between 2010-11 and 2018-19. https://www.gov.uk/government/statistics/annual-bus-statistics-year-ending-march-2025/annual-bus-statistics-year-ending-march-2025
 [^northern-rail]: Rail Magazine / Transport for the North (2024), *Northern under fire by TfN on poor performance*. In 2024 Northern and TransPennine Express each cancelled more than one train in twenty, with Northern three-minute punctuality around 69% against a national average of 86%. https://www.railmagazine.com/news/2024/11/20/northern-under-fire-by-tfn-on-poor-performance
+[^dev-gbr]: DfT (2026), *Journey to Great British Railways: policy publication timetable*. Railways Bill at Lords 3rd reading, 11 December 2026. https://www.gov.uk/government/publications/journey-to-great-british-railways-policy-publication-timetable/journey-to-great-british-railways-policy-publication-timetable
+[^dev-hfb]: DfT (2026), *Highways Financing Bill: overview*. Commons report stage, 11 December 2026. https://www.gov.uk/government/publications/highways-financing-bill/overview-highways-financing-bill

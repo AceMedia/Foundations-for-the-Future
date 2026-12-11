@@ -59,6 +59,13 @@ proposals lack the system around them to work.
 - **Integration cuts delayed discharges.** Joining up health and care frees hospital beds and
   improves outcomes. *Transferable* as the prize from getting the boundary right.
 
+### Developments since June 2026
+
+*Checked 11 December 2026. These update the evidence; they do not change the lead option. See the [legal delta register](../implementation/legal-delta-register.md).*
+
+- On 29 September 2026 the government announced a National Care Service plan. It is a plan, not a funded reform.[^dev-ncs]
+- Regulations for a care worker pay negotiating body in England were laid on 3 November 2026, with £500m pledged, talks in 2027 and pay changes from April 2028. The Casey commission has been brought forward to report in 2027.[^dev-carepay]
+
 ---
 
 ## Options appraisal
@@ -137,3 +144,5 @@ and the budget files.
 4. What support would most help unpaid family carers?
 5. How should the settlement cover working-age disabled adults as well as older people?
 6. How do we steady the provider market and end the self-funder cross-subsidy?
+[^dev-ncs]: DWP (29 September 2026), *Triple lock reform factsheet*. https://www.gov.uk/government/publications/state-pension-uprating-analysis-2026/triple-lock-reform-factsheet
+[^dev-carepay]: DHSC (2026), *New chair to lead landmark care worker pay talks*. https://www.gov.uk/government/news/new-chair-to-lead-landmark-care-worker-pay-talks

@@ -50,6 +50,12 @@ falls, and politics polarises, because the ordinary channels for being heard fee
   seriously when their input actually decides something. The key is that participation has to
   be real, not decorative.
 
+### Developments since June 2026
+
+*Checked 11 December 2026. These update the evidence; they do not change the lead option. See the [legal delta register](../implementation/legal-delta-register.md).*
+
+- *Rewiring the State* (31 July 2026) is the government's current statement on reforming how the centre works with citizens and places.[^dev-rewire]
+
 ---
 
 ## Options appraisal
@@ -139,3 +145,4 @@ govern and more stable.
 Assembly helped to break years of political deadlock*. A Citizens' Assembly of 99 randomly
 selected citizens deliberated on abortion over five months in 2016-17; 87% favoured change,
 leading to the 2018 referendum in which 66.4% voted to reform the law. https://electoral-reform.org.uk/the-irish-abortion-referendum-how-a-citizens-assembly-helped-to-break-years-of-political-deadlock/
+[^dev-rewire]: Cabinet Office (31 July 2026), *Rewiring the State*. https://www.gov.uk/government/publications/rewiring-the-state-cabinet-statement/rewiring-the-state-cabinet-statement-html

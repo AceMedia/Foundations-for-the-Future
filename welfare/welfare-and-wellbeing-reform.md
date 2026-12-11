@@ -55,6 +55,14 @@ services, people stay insecure, and the state pays repeatedly for failure it cou
   supports local economies.[^ancv] Loneliness costs UK employers around £2.5 billion a year.[^lonely]
   *Transferable* as the case for a well-being budget.
 
+### Developments since June 2026
+
+*Checked 11 December 2026. These update the evidence; they do not change the lead option. See the [legal delta register](../implementation/legal-delta-register.md).*
+
+- The **National Jobs Guarantee** went live on 23 November 2026: eligible 18–24-year-olds on Universal Credit who have been looking for work for 18 months are offered a six-month paid job, with expansion due in April 2027. It is narrower than this chapter's guarantee and is the baseline it builds on.[^dev-jobs]
+- The government's response to the Milburn review (17 November 2026) proposes an Opportunity and Support Guarantee for young people, with a White Paper in 2027.[^dev-milburn]
+- DWP forecasts £83.3bn on support for disabled people and people with health conditions and £38.7bn on housing benefits in 2026/27.[^dev-dwp26]
+
 ---
 
 ## Options appraisal
@@ -157,3 +165,6 @@ blanket sanctions.
 exclusion.
 [^lonely]: British Red Cross (2021), *Loneliness and the Value of Social Connection*. Loneliness costs
 UK employers around £2.5 billion a year.
+[^dev-jobs]: DWP (2026), *Jobs Guarantee*. https://www.gov.uk/government/publications/jobs-guarantee
+[^dev-milburn]: DWP (17 November 2026), *Government commits to new settlement for young people*. https://www.gov.uk/government/news/government-commits-to-new-settlement-for-young-people-and-to-invest-in-success-rather-than-pay-for-failure
+[^dev-dwp26]: DWP (2026), *Benefit expenditure and caseload tables 2026*. https://www.gov.uk/government/publications/benefit-expenditure-and-caseload-tables-2026

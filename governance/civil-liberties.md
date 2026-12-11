@@ -49,6 +49,13 @@ in a shouting match.
   membership and a sensible domestic settlement are not contradictory. *Transferable* as the
   basis for reform rather than exit.
 
+### Developments since June 2026
+
+*Checked 11 December 2026. These update the evidence; they do not change the lead option. See the [legal delta register](../implementation/legal-delta-register.md).*
+
+- The national Digital ID programme has been cancelled (GDS, July–September 2026 report); One Login and Wallet continue.[^dev-gds]
+- Regulations raising the minimum age for social media to 16 were laid on 8 December 2026, with a proposed start on 26 May 2027. This is in direct tension with this framework's device- and parent-led approach. That choice is open for consultation; until then the lead option is unchanged.[^dev-u16]
+
 ---
 
 ## Options appraisal
@@ -157,3 +164,5 @@ people accept, and no costly central identity system to build and secure.
 [^apple]: Apple (2026), *Apple previews new child safety features*. New tools include Ask to Browse,
 per-category Time Allowances, Contact Approval, and a Declared Age Range API that shares a child's
 age range with apps without revealing their birthday. https://www.apple.com/newsroom/2026/06/apple-previews-new-child-safety-features/
+[^dev-gds]: GDS (2026), *Roadmap for modern digital government: quarterly report July to September 2026*. https://roadmap-for-modern-digital-government.campaign.gov.uk/about/roadmap-quarterly-report-july-september-2026/
+[^dev-u16]: DSIT (8 December 2026), *Childhood first: government raises social media age to 16 from May 2027*. https://www.gov.uk/government/news/childhood-first-government-raises-social-media-age-to-16-from-may-2027

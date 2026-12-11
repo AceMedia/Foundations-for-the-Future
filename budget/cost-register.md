@@ -1,0 +1,118 @@
+# Cost Register: One Ledger for Every Saving, Revenue and Spending Line
+
+*The single source the other budget files should reconcile to. Built 11 December 2026 from the
+existing budget files; figures are theirs unless marked. All £bn/yr, steady state, nominal, unless
+stated. Indicative throughout.*
+
+This register exists because the budget files were written one at a time. Read together, some lines
+are counted twice, some avoided costs are presented as cash, and one revenue stream is claimed by more
+than one programme. Each line below has one ID, one owner file and one classification, so it can be
+checked independently.
+
+## How each line is classified
+
+- **Type:** S = saving, R = revenue, C = new cost.
+- **Nature:** *Cash* = releases money from a budget line; *Avoided* = stops future spending rising, no
+  cash returned to the Treasury; *Liability* = avoids a one-off future bill; *GVA* = wider economic
+  value, not public money; *Transfer* = moves existing money from one use to another (creates a gap
+  elsewhere).
+- **Baseline:** *New* = Foundations proposal; *Govt* = already government policy or spending.
+- **Overlap key:** lines sharing a key draw on the same pound and must not be summed without netting.
+- **Confidence:** H / M / L.
+
+## The register
+
+| ID | Line | Type | Nature | Baseline | Low | High | Overlap key | Conf. | Owner file |
+|---|---|---|---|---|---:|---:|---|---|---|
+| S01 | Temporary accommodation reduction | S | Cash (councils) | New | 0.6 | 1.0 | HOUSING | M | [housing-savings](./housing-savings.md) |
+| S02 | Housing Benefit shift from private rent to social homes | S | Cash, after build lag | New | 1.0 | 2.0 | HOUSING | L | [housing-savings](./housing-savings.md) |
+| S03 | Building safety, avoided remediation | S | Liability | New | 0.3 | 0.6 | – | L | [housing-savings](./housing-savings.md) |
+| S04 | Poor housing, NHS demand | S | Avoided | New | 0.3 | 0.6 | NHS-DEMAND, HOUSING | L | [health-savings](./health-savings.md) |
+| S05 | Diet and obesity, NHS demand | S | Avoided | New | 0.2 | 0.4 | NHS-DEMAND, FOOD | L | [health-savings](./health-savings.md) |
+| S06 | Welfare admin and crisis churn | S | Cash | New | 0.2 | 0.5 | WELFARE-ADMIN, PROCURE | M | [welfare-savings](./welfare-savings.md) |
+| S07 | Loneliness and isolation | S | GVA (economy-wide) | New | 0.2 | 0.4 | – | L | [welfare-savings](./welfare-savings.md) |
+| S08 | Skills and NEETs | S | Mixed: direct tax/benefit plus dynamic GVA | New | 0.8 | 1.5 | SKILLS | L | [education-and-skills-savings](./education-and-skills-savings.md) |
+| S09 | Government admin and duplication | S | Cash, after transition cost | New | 0.6 | 1.2 | PROCURE, WELFARE-ADMIN | L | [governance-and-admin-savings](./governance-and-admin-savings.md) |
+| S10 | Immigration: faster decisions, fewer hotel nights | S | Cash, net of extra staffing | New | 1.0 | 2.0 | – | M | [immigration-savings](./immigration-savings.md) |
+| S11 | Reoffending and prison churn | S | Avoided (prison places) | New | TBD | TBD | SKILLS | L | [justice-savings](./justice-savings.md) |
+| S12 | Bulk food procurement | S | Cash, if delivered | New | 0.5 | 0.7 | FOOD, PROCURE | L | [consolidated-position](./consolidated-position.md) |
+| S13 | Public procurement consolidation | S | Cash, if delivered | New | 0.1 | 0.3 | PROCURE | L | [governance-and-admin-savings](./governance-and-admin-savings.md) |
+| R01 | Vice duty earmark (10–15% of existing receipts) | R | **Transfer** | Govt receipts | 2.4 | 3.6 | VICE | M | [health-and-care-betterment-revenue](./health-and-care-betterment-revenue.md) |
+| R02 | BBC net new commercial income | R | Cash (BBC, not Exchequer) | New | 0.35 | 2.0 | BBC | L | [bbc-funding](./bbc-funding.md) |
+| C01 | Dementia and end-of-life care guarantee | C | Recurring | New | 5.2 | 7.4 | CARE, VICE | M | [social-care-and-end-of-life-savings](./social-care-and-end-of-life-savings.md) |
+| C02 | Adult social care settlement | C | Recurring | New | TBD | ~8 gap | CARE | L | [adult-social-care](../health/adult-social-care.md) |
+| C03 | Defence toward 2.5% of GDP | C | Recurring | Partly Govt | TBD | ~13 | – | M | [defence](../defence/defence-and-aid-resilience.md) |
+| C04 | Direct-provision welfare | C | Recurring, offsets cash benefits | New | TBD | TBD | WELFARE-ADMIN, FOOD | L | [welfare-savings](./welfare-savings.md) |
+| C05 | Housing build-out | C | Capital, financed | New, on top of Govt £1.5bn | TBD | TBD | HOUSING | L | [housing-savings](./housing-savings.md) |
+| C06 | BBC protected-core grant | C | Recurring, replaces licence | New | 1.9 | 3.5 | BBC | L | [bbc-funding](./bbc-funding.md) |
+| C07 | Water, energy, transport, NHS front line, childcare | C | Capital and recurring | Mixed | TBD | TBD | – | L | chapter files |
+
+## What the register changes
+
+**1. The "£3–6bn direct savings" headline was mislabelled.** The lines summed to that range (S01 to S09
+give £4.2–8.2bn including the dynamic skills figure; the README's quoted lines sum to £3.1–6.2bn) mix
+four different kinds of money. Split honestly, using S01 to S09:
+
+| Nature | Lines | Low | High |
+|---|---|---:|---:|
+| Cash-releasing (after lags and transition costs) | S01, S02, S06, S09 | 2.4 | 4.7 |
+| Avoided NHS demand (frees capacity, not cash) | S04, S05 | 0.5 | 1.0 |
+| Avoided future liability | S03 | 0.3 | 0.6 |
+| Wider economic value, partly fiscal | S07, S08 | 1.0 | 1.9 |
+| **All lines, not a cash total** | | **4.2** | **8.2** |
+
+Only the first row should be called *direct* or *cashable*. The headline in
+[summary-of-savings](./summary-of-savings.md) is relabelled accordingly.
+
+**2. Overlaps to net before any total.**
+- PROCURE: S06, S09, S12 and S13 all assume cheaper buying and less admin. Count each pound once; until
+  modelled, treat S12 and S13 as the upside of S06 and S09, not additional.
+- FOOD: S05 depends on S12 and C04 being delivered. It is a consequence, not a separate source.
+- HOUSING: S02 cannot arrive before C05 builds the homes; S01 and S04 share the same households.
+- SKILLS: S08 and S11 share employment outcomes for the same people.
+
+**3. The vice earmark is a transfer, not new money.** R01 diverts receipts that already fund general
+spending. Unless an offset is named, ring-fencing £2.4–3.6bn creates a hole of the same size elsewhere.
+The current base is about £23.9bn (OBR 2025/26 forecast as used in the existing files); the OBR's
+October 2026 forecast puts 2026/27 nearer £25bn (alcohol about £13bn, tobacco about £7bn,
+betting and gaming about £5bn, to verify against the detailed tables).[^obr] That forecast is not
+extra money either. Falling tobacco receipts are a success, not a shortfall to correct.
+
+**4. The vice earmark is claimed twice.** The Betterment Fund's 40/25/20/15 rule gives social care and
+end-of-life dignity 25%: £0.60bn at a 10% earmark, £0.90bn at 15%. But the care costings say a 10%
+earmark (£2.4bn) "could broadly fund the core dignity-and-community layer". Both cannot be true. Under
+the allocation rule, the care guarantee (C01, £5.2–7.4bn net) receives at most £0.6–0.9bn from R01,
+leaving **£4.3–6.8bn/yr to general taxation**, not "part-funded by the vice earmark" in any large sense.
+The alternatives (give care a bigger share, or raise the earmark) are a choice for Shane and are logged
+in the [decision log](../implementation/decision-log.md).
+
+**5. Immigration is now in the net position.** S10 (£1–2bn) was mentioned in the consolidated position
+but not carried into its arithmetic. It is now, with the caveat that it is net of the extra staffing
+and support that produce it.
+
+**6. Government baseline is separate.** Budget 2026 measures (the £1.5bn housing programme, Machine
+Games Duty changes, property and savings tax rates) are the government's, not this framework's, and are
+not counted here as Foundations savings or revenue.
+
+## Net position, recomputed
+
+| | Low | High |
+|---|---:|---:|
+| Cashable savings (S01, S02, S06, S09) | 2.4 | 4.7 |
+| Immigration (S10) | 1.0 | 2.0 |
+| Procurement upside (S12, S13), only if not already inside S06/S09 | 0.0 | 1.0 |
+| **Cash available, excluding transfers** | **3.4** | **7.7** |
+| Vice earmark (R01), a transfer needing an offset | 2.4 | 3.6 |
+| Care guarantee (C01) | −5.2 | −7.4 |
+
+The care guarantee alone uses most of the cashable savings. Everything else in the cost side (C02 to
+C07) is still unfunded beyond phasing, financing, growth and the tax reforms. That is the same honest
+conclusion the framework already reaches; the register makes it checkable.
+
+## Still to do
+
+- Year-by-year (years 1–5 and 10) profiles with lags, capital/resource split and financing.
+- Cost C02, C04, C05 and C07 in their own budget files (issues #28, #29, #34).
+- Replace "TBD" with modelled ranges, and record source dates for every figure.
+
+[^obr]: OBR (October 2026), *Economic and fiscal outlook*. https://www.gov.uk/government/publications/october-2026-economic-and-fiscal-outlook/economic-and-fiscal-outlook-october-2026

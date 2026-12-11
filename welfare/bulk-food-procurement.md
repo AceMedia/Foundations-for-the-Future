@@ -46,6 +46,13 @@ wasting billions, with worse nutrition and higher NHS costs than necessary.
 - **France's catering standards** source a share of food locally, supporting agriculture while keeping
   quality and cost reasonable.[^france] *Transferable* as a procurement standard.
 
+### Developments since June 2026
+
+*Checked 11 December 2026. These update the evidence; they do not change the lead option. See the [legal delta register](../implementation/legal-delta-register.md).*
+
+- Section 30 of the **Children's Wellbeing and Schools Act 2026** puts breakfast club provision in English primary schools on a statutory footing (commencement to verify). It is a natural first customer for the local food procurement proposed here.[^dev-cws30]
+- **PPN 026** applies the Social Value Model to central government procurements of £1m and over from 1 January 2027, with a 20% social-value weighting announced for contracts of £5m and over. It rewards social value; it is not a blanket local-supplier preference, and trade rules still apply.[^dev-ppn]
+
 ---
 
 ## Options appraisal
@@ -142,3 +149,5 @@ System reaches hundreds of millions.
 institutions.
 [^savings]: Indicative procurement and waste savings of £500-700 million a year across food-supported
 households. (indicative)
+[^dev-cws30]: *Children's Wellbeing and Schools Act 2026*, section 30. https://www.legislation.gov.uk/ukpga/2026/21/section/30
+[^dev-ppn]: Cabinet Office (2026), *PPN 026: the Social Value Model*. https://www.gov.uk/government/publications/ppn-026-the-social-value-model/guidance-on-using-ppn-026-the-social-value-model-html

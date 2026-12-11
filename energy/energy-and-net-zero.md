@@ -55,6 +55,12 @@ its targets, loses industry to cheaper-energy countries, and faces repeated bill
   one-off plants. *Promising but to be proven*, which argues for backing them while not betting
   everything on them.
 
+### Developments since June 2026
+
+*Checked 11 December 2026. These update the evidence; they do not change the lead option. See the [legal delta register](../implementation/legal-delta-register.md).*
+
+- The **Energy Independence Bill** (Commons committee stage) proposes moving 75% of domestic Renewables Obligation costs from bills to taxpayers, plus clean-power planning and an end to new oil and gas licences. The Regulatory Policy Committee red-rated its impact assessment. Shifting a cost from bills to taxes lowers bills but is not a saving to the economy.[^dev-eib]
+
 ---
 
 ## Options appraisal
@@ -147,3 +153,4 @@ measures aim to reduce this. https://www.carbonbrief.org/qa-how-the-uk-governmen
 [^heat]: National Audit Office and heat-pump deployment data (2024-25). Around 1.5 million gas boilers
 are installed each year against fewer than 100,000 heat pumps; about 1% of homes (roughly 260,000) use
 a heat pump, against a target of 600,000 installations a year by 2028. https://www.nao.org.uk/press-releases/low-heat-pump-uptake-slowing-progress-on-decarbonising-home-heating/
+[^dev-eib]: DESNZ (2026), *Energy Independence Bill: overview*; RPC (2026), *Opinion: Energy Independence Bill*. Commons committee stage, 11 December 2026. https://www.gov.uk/government/publications/energy-independence-bill-factsheets/energy-independence-bill-overview

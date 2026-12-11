@@ -163,7 +163,9 @@ makes **investments** those savings help fund. It is a reallocation of how Brita
 not a free lunch.
 
 **On the savings side**, preventing failure rather than managing it yields around
-**£3–6bn a year** in indicative direct savings:
+**£3–6bn a year** in indicative savings. Not all of it is cash: about **£2.4–4.7bn** would release
+money from budgets, while the rest is avoided NHS demand, avoided future liabilities and wider economic
+value (see the [cost register](budget/cost-register.md)):
 
 | Area | Indicative annual saving | Source of saving |
 |---|---|---|
@@ -180,7 +182,8 @@ nuclear, water, defence, childcare, and transport commitments still being costed
 
 **On the revenue side**, regulated vice duties already raise about **£23.9bn a year**.
 Ring-fencing 10–15% of that into a Health and Care Betterment Fund would yield roughly
-**£2.4–3.6bn a year** for health and care, separate from the savings above.
+**£2.4–3.6bn a year** for health and care, separate from the savings above. That is money moved from
+other uses, not new money, so it needs an offset elsewhere.
 
 So the honest headline is **£3–6bn of savings plus ~£2.4–3.6bn of earmarked revenue,
 deliberately reinvested** into a larger programme of repair and renewal, with potential bulk and
@@ -236,8 +239,8 @@ account to take part, and there is no digital ID. The thinking behind all this i
   a second base for government in the North with deep devolution, Lords and voting reform; no
   national digital ID; online safety led by parents and devices; and a listening state where the
   public shapes policy between elections.
-- **The money:** around **£3–6bn a year** in indicative savings, plus about **£2.4–3.6bn** from
-  ring-fencing 10–15% of existing vice duties, deliberately reinvested into a larger programme
+- **The money:** around **£3–6bn a year** in indicative savings (about £2.4–4.7bn of it cash), plus about
+  **£2.4–3.6bn** ring-fenced from existing vice duties (a transfer, not new money), deliberately reinvested into a larger programme
   (including a roughly £5–7bn dementia and end-of-life care guarantee). A reallocation of how
   Britain spends, not a free lunch.
 - **Have your say:** every chapter ends with open consultation questions. Share an idea or

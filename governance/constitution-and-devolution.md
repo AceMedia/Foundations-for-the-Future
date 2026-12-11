@@ -64,6 +64,13 @@ in the whole settlement keeps draining away.
   Manchester grow at roughly double the UK rate and pass £100 billion in output.[^gm-const]
   *Directly transferable* as the model for extending devolution across England.
 
+### Developments since June 2026
+
+*Checked 11 December 2026. These update the evidence; they do not change the lead option. See the [legal delta register](../implementation/legal-delta-register.md).*
+
+- *Rewiring the State* (31 July 2026) and the Fiscal Devolution Roadmap (28 October 2026) set the government's direction on central-local relations in England.[^dev-rewire]
+- The Fiscal Devolution Roadmap proposes changes to how English regional and local government is funded.[^dev-fiscdev]
+
 ---
 
 ## Options appraisal
@@ -193,3 +200,5 @@ note will be added where figures are material.
 [^gm-const]: Greater Manchester Combined Authority (2024), *A decade of good growth in Greater Manchester*. The city region's economy passed £100bn GVA in 2023 and grew about 3.1% a year from 2015 to 2023, against 1.5% for the rest of the UK. https://www.greatermanchester-ca.gov.uk/news/a-decade-of-good-growth-in-greater-manchester/
 [^places-const]: Institute for Government (2024), *Lessons from the Darlington Economic Campus for civil service relocation*. The Places for Growth programme targets 22,000 civil service roles out of London, with more than 16,000 created and around 80% of Darlington staff recruited from the North. https://www.instituteforgovernment.org.uk/publication/darlington-civil-service-relocation
 [^lords-york]: House of Lords Library (2022), *Co-location of the Houses of Parliament*. The 2020 proposal to move the House of Lords to York was criticised for separating the Lords from the Commons and government departments, and as symbolism without wider reform. https://lordslibrary.parliament.uk/co-location-of-the-houses-of-parliament/
+[^dev-rewire]: Cabinet Office (31 July 2026), *Rewiring the State*. https://www.gov.uk/government/publications/rewiring-the-state-cabinet-statement/rewiring-the-state-cabinet-statement-html
+[^dev-fiscdev]: MHCLG (28 October 2026), *The Fiscal Devolution Roadmap*. https://www.gov.uk/government/publications/fiscal-devolution-roadmap/the-fiscal-devolution-roadmap-reforming-the-funding-model-for-regional-and-local-government-in-england

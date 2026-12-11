@@ -47,6 +47,13 @@ Community Payback also already exists. Courts in England and Wales can impose un
 
 The missing piece is scale, purpose, and integration. Work exists, but it is not yet treated as a national workforce and rehabilitation pathway tied into food security, social care, health support, and skills policy.
 
+### Developments since June 2026
+
+*Checked 11 December 2026. These update the evidence; they do not change the lead option. See the [legal delta register](../implementation/legal-delta-register.md).*
+
+- Sentencing Act commencement regulations changed probation requirements and maximum rehabilitation activity days from 1 October 2026, with earned progression under SI 2026/953. These are existing reforms; the paid rehabilitation programme proposed here is separate and additional.[^dev-sent]
+- The National Jobs Guarantee (from 23 November 2026) offers a parallel route into paid work for young claimants that a rehabilitation pathway could connect to.[^dev-jobs]
+
 ---
 
 ## Options appraisal
@@ -334,3 +341,5 @@ A Public Service Rehabilitation Corps connects those needs. It gives punishment 
 - New Futures Network. *Employment Hubs*. https://newfuturesnetwork.gov.uk/employment-hubs/
 - Department of Health and Social Care (2025). *Care workforce pathway for adult social care*. https://www.gov.uk/government/publications/care-workforce-pathway-for-adult-social-care/
 - Department for Environment, Food and Rural Affairs (2025). *United Kingdom Food Security Digest 2025*. https://www.gov.uk/government/statistics/united-kingdom-food-security-digest-2025/united-kingdom-food-security-digest-2025
+[^dev-sent]: *The Sentencing Act 2026 (Commencement) Regulations*, SI 2026/772 and SI 2026/953. https://www.legislation.gov.uk/uksi/2026/772/regulation/3
+[^dev-jobs]: DWP (2026), *Jobs Guarantee*. https://www.gov.uk/government/publications/jobs-guarantee

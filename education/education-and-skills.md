@@ -56,6 +56,13 @@ deliver it.
 - **Skills investment pays back.** Better skills raise productivity and wages.[^oecd] *Transferable*
   as long-term value.
 
+### Developments since June 2026
+
+*Checked 11 December 2026. These update the evidence; they do not change the lead option. See the [legal delta register](../implementation/legal-delta-register.md).*
+
+- V Levels begin teaching in September 2027 alongside A levels and T Levels.[^dev-vlevel]
+- The government's Milburn review response (17 November 2026) proposes an Opportunity and Support Guarantee for young people.[^dev-milburn]
+
 ---
 
 ## Options appraisal
@@ -168,3 +175,5 @@ Care*. https://www.gov.uk/government/publications/care-workforce-pathway-for-adu
 [^oecd]: OECD (2020), *Skills Outlook*. Skills investment supports productivity and wages. (indicative)
 [^ofsted]: Ofsted (2022), *Online Safety in Education*; and device-level parental controls such as
 Apple's 2026 child-safety features. (indicative)
+[^dev-vlevel]: DfE (2026), *Post-16 pathways implementation plan*. https://www.gov.uk/government/publications/post-16-pathways-implementation-plan/post-16-pathways-implementation-plan
+[^dev-milburn]: DWP (17 November 2026), *Government commits to new settlement for young people*. https://www.gov.uk/government/news/government-commits-to-new-settlement-for-young-people-and-to-invest-in-success-rather-than-pay-for-failure

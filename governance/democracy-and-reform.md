@@ -61,6 +61,13 @@ catalogued.
   privacy at once, and it is where government should look rather than to mandatory age or
   identity checks.
 
+### Developments since June 2026
+
+*Checked 11 December 2026. These update the evidence; they do not change the lead option. See the [legal delta register](../implementation/legal-delta-register.md).*
+
+- The **Representation of the People Bill** (Lords committee) proposes accepting named bank cards as voter ID and an optional digital photo ID, with direct-registration pilots in 2027.[^dev-rpb]
+- The **Public Office (Accountability) Bill** is at Lords 3rd reading.[^dev-poab]
+
 ---
 
 ## Options appraisal
@@ -170,3 +177,5 @@ the mandatory national digital ID on which the Estonian system is built. https:/
 Browse, per-category Time Allowances, Contact Approval, and a Declared Age Range API that
 shares a child's age range with apps in a privacy-protective way, without revealing their
 birthday. https://www.apple.com/newsroom/2026/06/apple-previews-new-child-safety-features/
+[^dev-rpb]: MHCLG (2026), *Representation of the People Bill: voter identification*. Lords committee stage, 11 December 2026. https://www.gov.uk/government/publications/representation-of-the-people-bill-policy-summaries/voter-identification
+[^dev-poab]: UK Parliament, *Public Office (Accountability) Bill*, Lords 3rd reading, 11 December 2026. https://bills.parliament.uk/
