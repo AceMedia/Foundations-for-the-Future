@@ -119,7 +119,44 @@ public consent. *Cons:* requires patience and consistency rather than headline-c
    and a clear settlement path: a **five-year standard route to settlement, shortened for people who
    meet language, work and contribution milestones**, rather than the ten-year standard the government
    has proposed. People who come to stay can then work, contribute, and belong, which is
-   what makes migration work for the communities that receive it.
+   what makes migration work for the communities that receive it. The milestones are below.
+
+### Earned settlement: fair to people who contribute, closed to people who don't (decision C59)
+
+Settlement (indefinite leave to remain) comes after **five years** for anyone who meets all four
+standard milestones. Citizenship follows **12 months after settlement**, as now.
+
+| Milestone | Standard (five years) |
+|---|---|
+| **English** | Basic English to enter; a good working level (B1) by settlement |
+| **Work and tax** | In work or self-employed, paying tax and NI, for at least **three of the five years**, at or above about £10,600 a year (16 hours a week at the National Living Wage) |
+| **Good character** | No serious or repeated offending; no unpaid tax, NHS charges or other debts to the state |
+| **Knowledge** | Pass the Life in the UK test |
+
+**Faster, for people who put more in.** Settlement can come after **three years** with strong English
+(B2) plus either earnings at or above the higher-rate tax threshold, or working in a shortage,
+care or NHS role, which also supports the care workforce this framework depends on. **Four years** is
+possible for sustained, verified volunteering or community contribution on top of the standard
+milestones.
+
+**Fair to people who cannot simply work.** Time spent caring for a disabled relative, raising a child
+under school age while a partner works, studying, or unable to work because of disability or illness
+(assessed fairly, not by default refusal) counts towards the work milestone. Refugees and people
+granted humanitarian protection keep the five-year route with full access to support throughout, and
+existing protections for victims of domestic abuse stay.
+
+**No milking the system.** Until settlement, people on work, study and family routes have **no
+recourse to public funds**, as now, and pay the Immigration Health Surcharge. That means no
+[Essentials Guarantee](../welfare/welfare-and-wellbeing-reform.md) until settlement, except refugees.
+If someone does draw on public funds through a concession, that time **pauses the clock** rather than
+counting towards settlement. Deception, sham marriages or benefit fraud **reset the clock or end the
+application**. A settled person who later leaves for more than two years loses settlement unless
+they reapply. Every adult dependant meets their own English and character milestones.
+
+**What it costs and saves.** Settling people after five years rather than ten brings forward their
+entitlement to benefits, which is a cost; but the work milestone means most people settling are in
+work and paying tax, and faster settlement keeps skilled workers here. The net effect has **not yet
+been costed** and is scored at zero until it is (line C21 in the [cost register](../budget/cost-register.md)).
 
 ---
 
@@ -157,8 +194,10 @@ humanitarian capacity rather than simply banked. The detailed figures belong in 
 
 1. How should the points-based system be designed so numbers follow genuine need?
 2. What level of resettlement and which safe routes should we prioritise?
-3. How fast can the backlog realistically be cleared, and how?
-4. How do we enforce against bad employers without drifting toward a national digital ID?
+3. Are the settlement milestones (English level, three years of work above about £10,600, good
+   character) set at the right level, and should the fast track include other public-service roles?
+4. How fast can the backlog realistically be cleared, and how?
+5. How do we enforce against bad employers without drifting toward a national digital ID?
 
 ---
 

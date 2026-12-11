@@ -238,3 +238,9 @@ short to £4.7bn spare in 2031/32. Pessimistic case still £6–8bn short in 203
 2026 tax gap (£59.2bn, 6.4%), why most of it is not offshore, an offshore unit and published offshore gap,
 a legislated deadline for public ownership registers in the Overseas Territories and Crown Dependencies,
 and public country-by-country reporting. Scored at zero (R07) until certified.
+
+**Earned settlement milestones (C59, 11 December 2026).** The immigration chapter now sets out what
+"five years, shortened by milestones" means: English, three of five years in taxed work, good character
+and the Life in the UK test, with a three- or four-year fast track and fair treatment of carers, parents,
+students and disabled people. No recourse to public funds, including the Essentials Guarantee, until
+settlement; time on funds pauses the clock; fraud resets it. Fiscal effect not yet costed (C21).

@@ -107,7 +107,9 @@ existing tax and spending and rolled out region by region as the budget allows (
    toiletries and cleaning products, delivered or collected, built on the public food systems that
    already feed schools, hospitals, prisons and the armed forces, see
    [bulk food procurement](./bulk-food-procurement.md)), and phone and broadband (a social tariff).
-   Pensioners on Pension Credit can choose to join; the state pension stays cash.
+   Pensioners on Pension Credit can choose to join; the state pension stays cash. Like Universal
+   Credit, it is for citizens, settled people and refugees: people on work, study and family visas
+   have no recourse to public funds until they settle (see [earned settlement](../immigration/immigration.md), C59).
 3. **£200 a month of flexible money.** On top of the essentials, a single adult keeps £200 a month (scaled
    up for couples and children) to spend however they like. It is never reduced by sanctions or debt
    deductions. It is the out-of-work level: earnings replace it gradually at the normal 55% taper so work
