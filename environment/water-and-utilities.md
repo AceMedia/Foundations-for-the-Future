@@ -103,6 +103,37 @@ patchier to set up. *A possible route into the lead option.*
 
 ---
 
+## The transition cost, the debt and the drought (December 2026)
+
+**The debt.** The main water and sewerage companies in England and Wales owed between about £54bn and
+£64bn by 2023, depending on which companies are counted.[^water-debt] Thames Water alone had net debt of
+£19.8bn at 30 September 2026 and has said special administration is the most likely outcome if its
+creditor restructuring fails.[^thames]
+
+**What public ownership costs, using the decided route.** Under special administration the state does
+not buy shares: the company is run by an administrator in the public interest, the debt stays with the
+company, and creditors bear losses before taxpayers. The public cost is the funding needed to keep
+services running during administration and any agreed creditor settlement, not the face value of the
+debt. For companies that are not failing, public-interest ownership would be at regulated asset value
+less penalties for past failures. This framework does not put a single price on the whole sector until
+an independent valuation is done; it commits to the principle that **bill-payers should not pay twice
+for debt loaded on by previous owners**.
+
+**Scotland shows public ownership works in the UK.** Scottish Water is publicly owned, serves over 90%
+of Scotland, and is funded by customer charges, with bills that have generally been among the lowest in
+Great Britain.[^scotwater] Its lower cost of capital is the main reason. Academic views differ on
+whether ownership or regulation matters more, so the model here pairs public ownership with tough
+independent regulation.
+
+**Scarcity.** England faces a growing gap between water supply and demand as the population grows and
+summers get drier. The answer: new reservoirs and water transfers already planned, built on time;
+cutting leakage; universal smart metering with a protected essential allowance so metering does not
+penalise large or low-income households; and treating drought resilience as a condition of every
+company's licence.
+
+
+---
+
 ## Costs and benefits
 
 Public-interest ownership lowers the cost of capital and ends the leakage of bill income to
@@ -150,3 +181,6 @@ invested around 35% more per household than the English companies over 2002-2018
 bills, with financing costs about 8% of revenue against roughly 35% in England and Wales. https://blogs.gre.ac.uk/psiru/2025/03/25/leaking-money-the-finance-costs-of-privatised-water-and-regulation-in-england-and-wales-scottish-public-ownership-shows-potential-savings-by-david-hall-and-conor-gray/
 [^dev-water]: Defra (29 September 2026), *Pathway to stronger public control of the water industry revealed*. https://www.gov.uk/government/news/pathway-to-stronger-public-control-of-the-water-industry-revealed
 [^dev-water2]: Defra (5 November 2026), *Communities to get a stronger say over billions of pounds of water investment*. https://www.gov.uk/government/news/communities-to-get-a-stronger-say-over-billions-of-pounds-of-water-investment
+[^water-debt]: As reported from company accounts (Guardian analysis via Yahoo News), *Water firms' debts since privatisation hit £54bn*. https://uk.news.yahoo.com/water-firms-debts-since-privatisation-103043625.html
+[^thames]: Water Magazine (4 December 2026), *Thames Water debt rises to £19.8bn*; (30 November 2026) *Thames Water warns of special administration*. https://www.watermagazine.co.uk/2026/12/04/thames-water-debt-rises-to-19-8bn-despite-record-half-year-investment/
+[^scotwater]: Scottish Parliament Information Centre (28 October 2025), *Scotland's water sector*, SB 25-52. https://www.parliament.scot/chamber-and-committees/research-prepared-for-parliament/research-briefings/2025/10/28/sb-2552

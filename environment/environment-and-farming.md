@@ -99,6 +99,30 @@ squeezed out. **Recommended.**
 
 ---
 
+## One budget, two goals: making the land question explicit (December 2026)
+
+**The money.** Defra's Farming and Countryside Programme is about **£2.32bn in 2026/27**, with about
+£1.95bn for environmental land management schemes; spending on the Sustainable Farming Incentive was
+£738m in 2025/26, and the 2026 scheme opened with £290m after a mid-year top-up.[^farm-budget]
+Farmers have faced stop-start schemes and closed windows, which destroys trust.
+
+**Food and nature from one budget is a choice, not a free lunch.** Paying farmers for nature means
+some land produces less food. The framework resolves this with a **national land-use framework** that
+maps which land is best for food, nature, energy and housing, and pays accordingly: the most productive
+land kept in food production, supported for soil health and resilience; less productive and upland
+land paid mainly for nature, water and carbon; solar and housing steered onto lower-grade land.
+
+**A food security floor.** The UK produces roughly 60% of the food it eats.[^foodsec] The framework sets
+a published floor for domestic production of the foods we can grow well (no lower than today), monitored
+in the UK Food Security Report, and uses public food procurement (see
+[bulk food procurement](../welfare/bulk-food-procurement.md)) to give British farmers a stable market.
+
+**Stability for farmers.** Multi-year payment rates set five years ahead, schemes that stay open, and
+payment within a set number of days, so farmers can plan.
+
+
+---
+
 ## Costs and benefits
 
 Paying for nature and food together costs roughly what the old subsidies did, but buys more: secure
@@ -148,3 +172,5 @@ around one in six species is at risk of extinction in Great Britain, and species
 by about 19% on average since 1970. https://stateofnature.org.uk/
 [^dev-recyc]: *Separation of Waste (England) (Amendment) Regulations 2026*, SI 2026/1269. https://www.legislation.gov.uk/uksi/2026/1269/made
 [^dev-eu]: Cabinet Office (20 November 2026), *UK–EU summit 2026: joint statement*. https://www.gov.uk/government/publications/ukeu-summit-2026-key-documents/uk-eu-summit-2026-joint-statement-html
+[^farm-budget]: Defra (2026), *Farming annual report 2025 to 2026*; Defra Farming blog (June 2026), *The SFI26 budget*. https://www.gov.uk/government/publications/farming-annual-report-2025-to-2026/farming-annual-report-2025-to-2026-html-version
+[^foodsec]: Defra, *United Kingdom Food Security Report*. https://www.gov.uk/government/statistics/united-kingdom-food-security-report-2024

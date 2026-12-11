@@ -102,6 +102,46 @@ power. *Cons:* too slow and expensive to rely on alone for the next decade.
 
 ---
 
+## How the plan actually lowers bills, and what it costs (December 2026)
+
+**The bill argument.** Gas sets the wholesale electricity price most of the time, because the most
+expensive plant needed to meet demand sets the price for all of it. So bills fall when gas is needed
+less often, not because nuclear or wind is cheap in itself. Every hour that firm low-carbon power
+(nuclear, storage, interconnectors, flexible demand) replaces gas at the margin cuts the price paid on
+all power in that hour. That is the case for nuclear in this framework: reliable output that displaces
+gas in the hours wind cannot cover.
+
+**The cost, honestly.** Sizewell C reached a final investment decision on 22 July 2025 at about
+**£38bn** (2024 prices), financed through a regulated asset base that adds a charge to bills during
+construction, with the government holding 44.9%.[^szc] That is a real cost borne by bill-payers now for
+lower and steadier prices later. The [Energy Independence Bill](../implementation/legal-delta-register.md)
+would shift 75% of domestic Renewables Obligation costs from bills to taxes: lower bills, the same cost
+to the country.
+
+**Heat.** Homes are the hardest part. The Boiler Upgrade Scheme gives up to £7,500 towards a heat
+pump; about 183,000 subsidised heat pumps were installed between 2018 and September 2025, far below
+what is needed.[^hp] The proposals: rebalance levies so electricity is not taxed more heavily than gas,
+which makes heat pumps cheaper to run; area-based retrofit led by councils, insulation first; and heat
+networks in dense areas.
+
+**Market reform, storage and the grid.** Keep a single national price for households, but add
+locational signals for generators and storage so plant is built where the grid can take it; expand
+long-duration storage through a cap-and-floor scheme; build interconnectors to Europe in step with the
+UK–EU electricity cooperation; and plan the grid once, ahead of need, rather than project by project.
+Hydrogen belongs in heavy industry and storage, not home heating.
+
+**A just transition for North Sea workers.** The oil and gas workforce fell from about 120,000 in 2023
+to about 115,000 in 2024 and is forecast to fall to between 57,000 and 71,000 by the early 2030s.[^rgu]
+The proposals: a skills passport recognising offshore qualifications across wind, carbon capture and
+nuclear; new energy projects located where the jobs are being lost; and income support during
+retraining, so the transition is not paid for by Aberdeen and the Humber alone.
+
+**Links.** Electric vehicles add grid demand (see [transport](../transport/transport.md)); industrial
+electricity prices drive the regional growth plans in [economy](../economy/entrepreneurship-and-renewal.md).
+
+
+---
+
 ## Costs and benefits
 
 Up-front investment in the grid, nuclear, and renewables is large, but it buys lower, steadier
@@ -154,3 +194,6 @@ measures aim to reduce this. https://www.carbonbrief.org/qa-how-the-uk-governmen
 are installed each year against fewer than 100,000 heat pumps; about 1% of homes (roughly 260,000) use
 a heat pump, against a target of 600,000 installations a year by 2028. https://www.nao.org.uk/press-releases/low-heat-pump-uptake-slowing-progress-on-decarbonising-home-heating/
 [^dev-eib]: DESNZ (2026), *Energy Independence Bill: overview*; RPC (2026), *Opinion: Energy Independence Bill*. Commons committee stage, 11 December 2026. https://www.gov.uk/government/publications/energy-independence-bill-factsheets/energy-independence-bill-overview
+[^szc]: DESNZ (22 July 2025), *Sizewell C gets green light with final investment decision*. https://www.gov.uk/government/news/sizewell-c-gets-green-light-with-final-investment-decision
+[^hp]: DESNZ, *Heat pump deployment statistics*. https://www.gov.uk/government/collections/heat-pump-deployment-statistics
+[^rgu]: Robert Gordon University (2025), *UK offshore energy industry faces Grangemouth-scale redundancies every fortnight without intervention*. https://www.rgu.ac.uk/news/news-2025/uk-offshore-energy-industry-faces-grangemouth-scale-redundancies-every-fortnight-without-intervention-warns-new-rgu-report

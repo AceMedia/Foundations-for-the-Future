@@ -133,6 +133,34 @@ get more from the network, and megaprojects judged case by case rather than as t
 
 ---
 
+## Rail ownership, road pricing and the missing modes (December 2026)
+
+**Rail: back Great British Railways.** This framework supports public ownership of passenger rail
+through Great British Railways (the Railways Bill is at Lords third reading), consistent with
+public-interest ownership of water: natural monopolies that serve everyone should be run for service,
+not shareholders. The condition is northern priority: east-west rail across the North (Liverpool to
+Hull) comes before further London-centred schemes.
+
+**The fuel duty hole.** Fuel duty raised **£24.3bn** in 2025/26 and the OBR expects it to fall to around
+half that in real terms in the 2030s as cars go electric.[^fuel] Something must replace it, or roads go
+unfunded and electric drivers pay nothing for the roads they use. The framework's answer: a
+**distance-based road charge for all vehicles**, phased in as fuel duty is phased out, set so the
+typical driver pays no more than today, with lower rates in rural areas with no alternative. It must
+be **privacy-preserving**: charged on annual odometer readings at MOT or service, not GPS tracking of
+where people drive. The government's planned per-mile charge for electric cars from 2028 should be
+designed on the same principle.
+
+**Roads.** Fix the local road maintenance backlog with multi-year funding for councils, so potholes are
+repaired properly once rather than patched every winter.
+
+**Aviation, freight and ports.** Expand regional airports' rail links before runway capacity; move
+freight to rail and short-sea shipping where it saves carbon and road wear; and treat ports in the North
+and Wales as part of the industrial strategy (freeports, offshore wind assembly, UK–EU trade once SPS
+checks fall).
+
+
+---
+
 ## Costs and benefits
 
 Detailed costings live in the budget files, including a matching
@@ -194,3 +222,4 @@ Electric Vehicle Excise Duty (a per-mile charge) begins in April 2028. https://o
 [^northern-rail]: Rail Magazine / Transport for the North (2024), *Northern under fire by TfN on poor performance*. In 2024 Northern and TransPennine Express each cancelled more than one train in twenty, with Northern three-minute punctuality around 69% against a national average of 86%. https://www.railmagazine.com/news/2024/11/20/northern-under-fire-by-tfn-on-poor-performance
 [^dev-gbr]: DfT (2026), *Journey to Great British Railways: policy publication timetable*. Railways Bill at Lords 3rd reading, 11 December 2026. https://www.gov.uk/government/publications/journey-to-great-british-railways-policy-publication-timetable/journey-to-great-british-railways-policy-publication-timetable
 [^dev-hfb]: DfT (2026), *Highways Financing Bill: overview*. Commons report stage, 11 December 2026. https://www.gov.uk/government/publications/highways-financing-bill/overview-highways-financing-bill
+[^fuel]: OBR, *Fuel duties* (forecast in depth); HMRC receipts: £24.3bn in 2025/26. https://obr.uk/forecasts-in-depth/tax-by-tax-spend-by-spend/fuel-duties/
