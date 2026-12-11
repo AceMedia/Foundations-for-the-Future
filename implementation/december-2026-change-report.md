@@ -47,3 +47,13 @@ Regulation Bill is a private members' bill.
   thin chapter) is beyond a factual refresh and needs the decisions above first.
 - **Housing, welfare and tax costing models** (#28, #29, #30) need year-by-year modelling the existing
   files do not yet support.
+
+## Addendum: Shane's Priority B and C decisions integrated (11 December 2026)
+
+Position changes, all on Shane's answers in the decision log: an annual wealth tax of 1% above £10m
+(tax); support for assisted dying with safeguards (end-of-life); the Additional Member System as the
+preferred voting system (constitution); a five-year earned settlement route (immigration); restoring
+aid to 0.7% of GNI (foreign policy); a cash option alongside in-kind provision (welfare); pub smoking
+areas and recreational plus medical cannabis made explicit (vice); and explicit non-support for the
+under-16 social media regulations (civil liberties). Care funding, the earmark split, the Northern base,
+the Human Rights Act, the graduate tax, water and rail matched existing text and are recorded as settled.

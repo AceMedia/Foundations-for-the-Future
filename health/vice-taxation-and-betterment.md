@@ -174,7 +174,7 @@ The tax model should be based on six rules:
 2. **Taxes must not be so high that they preserve the black market.** The legal market must be safe and competitive enough to displace criminal supply.
 3. **Simple products can be taxed by unit or pack.** Beer and cigarettes fit this model.
 4. **Potency-sensitive products should be taxed by active content bands.** Cannabis and psychedelic products fit this better than flat taxes alone.
-5. **Social venues should get relief where they provide safer, regulated consumption.** Independent pubs should not be taxed like large chains or anonymous off-licence volume sellers.
+5. **Social venues should get relief where they provide safer, regulated consumption.** Independent pubs should not be taxed like large chains or anonymous off-licence volume sellers. Pubs already host one legal vice; they should be able to offer licensed, well-ventilated or outdoor smoking areas as another, rather than being pushed towards bans, with staff protected from smoke exposure. Cannabis should be available both as a regulated, taxed recreational product for adults and on prescription for patients who need it, with the medical route kept separate from the recreational market and its taxes.
 6. **A share of receipts should go back to the places that host the trade.** Town centres and local services should see visible benefit.
 
 ---

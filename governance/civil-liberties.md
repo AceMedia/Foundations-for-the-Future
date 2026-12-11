@@ -89,7 +89,11 @@ fixing the domestic problems. *Cons:* requires careful drafting to get the balan
 4. **Online safety through parents and devices.** Lead on protecting children through parental
    controls and the tools built into operating systems, as Apple's 2026 child-safety features
    show,[^apple] rather than mandatory age or identity verification that catalogues everyone. This
-   connects to [education and skills](../education/education-and-skills.md).
+   connects to [education and skills](../education/education-and-skills.md). The framework does
+   not support the regulations laid on 8 December 2026 raising the social media age to 16 from May
+   2027, because they rely on age assurance that pushes everyone towards identity checks. Until
+   Parliament decides, the response is to consult on the device- and parent-led alternative, not to
+   encourage anyone to break the law.
 5. **Clear, fair equalities law.** Apply equalities law plainly and even-handedly, so it protects
    people without becoming a source of confusion or resentment.
 

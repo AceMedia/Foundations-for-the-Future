@@ -92,7 +92,11 @@ landlord subsidy, improves health, and frees people's cash for things that impro
 3. **Provide food through bulk procurement.** Extend the state's existing bulk food systems to
    households, with tailored nutrition and dietician input, cutting cost, ill health, and waste, in
    step with [bulk food procurement](./bulk-food-procurement.md).
-4. **A well-being budget.** A dedicated allowance for community, recreation, and personal growth,
+4. **A cash option for anyone who wants it.** Housing, energy and food are guaranteed in kind by
+   default, but anyone can choose the cash equivalent instead. This protects autonomy for disabled
+   people, carers and anyone whose needs a standard package does not fit, and it stops direct
+   provision becoming control.
+5. **A well-being budget.** A dedicated allowance for community, recreation, and personal growth,
    because people need more than food and shelter, with light accountability rather than punishment.
 5. **Personal development, not sanctions.** Replace punitive assessments and sanctions with training,
    apprenticeships, volunteering, and coaching, and for those who cannot work, support focused on

@@ -115,7 +115,9 @@ public consent. *Cons:* requires patience and consistency rather than headline-c
    [defence and resilience](../defence/defence-and-aid-resilience.md), because upstream capacity is
    usually cheaper than years of inland churn.
 8. **Invest in integration.** Back English-language teaching, recognition of overseas qualifications,
-   and a clear settlement path, so people who come to stay can work, contribute, and belong, which is
+   and a clear settlement path: a **five-year standard route to settlement, shortened for people who
+   meet language, work and contribution milestones**, rather than the ten-year standard the government
+   has proposed. People who come to stay can then work, contribute, and belong, which is
    what makes migration work for the communities that receive it.
 
 ---

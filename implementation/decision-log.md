@@ -22,23 +22,26 @@ Owner decisions on open editorial and policy choices, with the chapters they aff
 ## Note for drafting
 - Funding shortfall is not a stop rule, but the batch 1 decision already gates every licence cut on audited net replacement income, so a shortfall halts the phase-out rather than the advertising.
 
-## Open decisions (Priority B and C), not yet put to Shane
+## Priority B and C decisions (Shane, 11 December 2026)
 
-Shane asked on 11 December 2026 for the rest of the handover to be completed without interruption. These
-choices need his answer and have **not** been assumed. Each chapter keeps its current lead option until
-he decides. Current position is what the text says now.
+| # | Decision | Integrated into |
+|---|---|---|
+| B7 | Care guarantee: social-insurance hybrid (dedicated care contribution plus general taxation). Matches the existing adult social care lead; now settled. | adult-social-care (unchanged), cost-register |
+| B7a | Betterment fund: keep 40/25/20/15; care receives £0.6–0.9bn from the earmark | betterment-revenue, cost-register |
+| B8 | Add an annual wealth tax: 1% on net wealth above £10m, with exit charge and deferral for illiquid assets. Reverses the previous "no annual wealth tax" position. Inheritance tax broadly unchanged. | tax-and-fiscal-reform, cost-register (R03) |
+| B9 | Direct provision: housing, energy and food in kind by default, with a cash option for anyone who wants it | welfare-and-wellbeing-reform |
+| B10 | Assisted dying: support for terminally ill adults with capacity, with strict safeguards, alongside guaranteed palliative care. Replaces the "no position, citizens' assembly" text. | end-of-life-and-dementia-care |
+| B11 | Vice: adult recreational use including cannabis legal, regulated and taxed; medical provision kept separate; pubs able to offer licensed smoking areas | vice-taxation-and-betterment |
+| C12a | Voting: Additional Member System as the preferred option, tested by a citizens' assembly then referendum | constitution-and-devolution |
+| C12b | Northern base: major departmental HQs plus some Commons sittings. Matches the existing settled lead. | constitution-and-devolution (unchanged) |
+| C12c | Keep the Human Rights Act, with targeted fixes, inside the ECHR. Consistent with the existing "reform the HRA" lead; no Bill of Rights replacement. | civil-liberties (unchanged wording) |
+| C13 | Under-16 social media: keep the parent- and device-led stance; do not support the age-16 regulations; consult on the alternative, lawfully | civil-liberties |
+| C14 | Settlement: five-year standard route, shortened by language, work and contribution milestones | immigration |
+| C15 | Aid: restore 0.7% of GNI over time, spent by strategy and results | foreign-policy, cost-register (C08) |
+| C16 | Higher education: graduate tax replacing loans. Matches the existing lead. | education-and-skills (unchanged) |
+| C17a | Water: special administration for failing firms; others at regulated value less penalties. Matches the existing lead. | water-and-utilities (unchanged) |
+| C17b | Rail and local: back Great British Railways with northern priority; needs-based local equalisation with retained local revenue. Matches existing leads. | transport, local-government (unchanged) |
 
-| # | Decision | Current position in the text | Options | Affects |
-|---|---|---|---|---|
-| B7 | Care guarantee funding | Hybrid; earmark plus general taxation; exact design unresolved (#34) | General taxation; social-insurance hybrid; progressive estate contribution; existing hybrid with set rates | adult-social-care, end-of-life, budget/social-care, cost-register |
-| B7a | Betterment fund split | 40/25/20/15; care gets £0.6–0.9bn | Keep; raise care share; raise earmark to 20% | betterment-revenue, cost-register |
-| B8 | Wealth, inheritance and capital gains | No new annual wealth tax; CGT toward income rates (#33) | Keep as written; specify IHT and CGT reforms; property tax safeguards and deferrals | tax-and-fiscal-reform |
-| B9 | Direct provision scope | Housing, food, utilities guaranteed in kind (#29) | Which essentials in kind vs cash; safeguards for disability, carers, autonomy | welfare, disability, bulk-food |
-| B10 | Assisted dying | No position (#32). Terminally Ill Adults (End of Life) Bill at Commons 2nd reading (E&W) | Support with safeguards; oppose; outside this framework | end-of-life |
-| B11 | Vice regulation split and pub smoking | Harm-led regulated markets (#38) | Allocation of revenue; response to Tobacco and Vapes Act; medical cannabis kept separate | vice-taxation |
-| C12 | Voting system, Northern base, HRA | Proportional reform with constituency link; HRA reform inside ECHR (#47) | Specific system; scale of Northern base; specific HRA changes | democracy, constitution, civil-liberties |
-| C13 | Under-16 social media | Parent- and device-led; no mandatory age/ID checks | Keep; hybrid; accept the age-16 regulations laid 8 Dec 2026 | culture, civil-liberties, technology |
-| C14 | Migration design | Points system to design; reciprocal seasonal leg (#40) | Route design; settlement principles vs 10-year earned settlement | immigration, seasonal-migration |
-| C15 | Aid and resilience level | Needs-based, not percentage target (#46) | Level and governance | defence, foreign-policy |
-| C16 | Education funding | Direct public childcare; graduate contribution (#44) | Contribution rate; childcare delivery model | education, childcare |
-| C17 | Water, rail, energy, local fiscal equalisation | Public-interest water ownership; nuclear plus renewables | Compensation basis; GBR structure; equalisation formula | water, transport, energy, local-government |
+## Still open
+- Wealth tax revenue estimate (issue #30) and aid restoration cost profile.
+- BBC trigger levels, local radio revenue share and live sport rules.

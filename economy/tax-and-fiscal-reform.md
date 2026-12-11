@@ -11,7 +11,8 @@
 >   wealth and property while simplifying.
 > - **Lead option:** **shift tax off work and onto wealth and property.** Lower the taxes on
 >   earnings, replace council tax with a proportional property tax, and move capital gains
->   closer to income-tax rates, with a simpler system overall.
+>   closer to income-tax rates, with a narrow 1% annual wealth tax above £10m and a simpler
+>   system overall.
 > - **Timeline:** legislate over a parliament, phase the transition to avoid cliff edges.
 >
 > *Costings are indicative; the detailed figures live in the budget files.*
@@ -95,12 +96,15 @@ creates winners and losers and must be phased carefully. **Recommended.**
 5. **Simplify.** Strip out reliefs and complexity that mostly benefit those who can afford
    advisers, making the whole system easier to understand and harder to game.
 
-**A deliberate choice on wealth taxes.** The shift onto wealth here runs through the proportional
-property tax and capital-gains alignment, not through an annual wealth tax or new inheritance taxes.
-A standing wealth tax is hard to value and administer, tends to drive capital and people abroad for a
-modest yield, and most countries that tried one have since abandoned it. Taxing property where it sits
-and treating gains like income achieves the same rebalancing more cleanly, and inheritance tax is left
-broadly as it is rather than expanded.
+**A narrow annual wealth tax at the very top.** Alongside the proportional property tax and
+capital-gains alignment, levy **1% a year on net wealth above £10 million**. The threshold keeps it to
+the very wealthiest households (an estimated 20,000 to 30,000, to be verified against HMRC and Wealth
+Tax Commission data) and away from ordinary homeowners, farmers and small-business owners. The known
+weaknesses of wealth taxes are real: valuation is hard, and several European countries abandoned theirs
+after capital and people moved abroad. So the design matters: a single register built on HMRC data,
+standard valuation rules for unlisted assets, payment by instalment or deferral for illiquid holdings,
+few reliefs, and an exit charge on those who emigrate to avoid it. Revenue is uncertain and is not
+banked in the budget files until modelled (issue #30). Inheritance tax is left broadly as it is.
 
 This is about fairness and a system that supports work, not about raising the overall take.
 

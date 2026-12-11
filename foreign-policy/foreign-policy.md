@@ -6,8 +6,9 @@
 > - **The problem:** Britain's global strategy is unsettled. Aid has been cut and reorganised, our
 >   role since leaving the EU is still being defined, and foreign policy, defence, trade, and
 >   migration are too often run in separate silos.
-> - **The options:** set aid by a fixed percentage, or by strategic goals and results.
-> - **Lead option:** **a joined-up strategy with strategic, results-based aid**, focused on
+> - **The options:** set aid by a fixed percentage, by strategic goals and results, or both.
+> - **Lead option:** **a joined-up strategy, restoring aid to 0.7% of national income over time and
+>   spending it by strategy and results**, focused on
 >   preventing crises upstream, working with allies, and tying foreign policy to defence, trade,
 >   and migration.
 > - **Timeline:** set the strategy early; build capability over a parliament and beyond.
@@ -69,17 +70,25 @@ fades.
 and predictable. *Cons:* focuses on the input rather than the result, and the headline figure
 becomes the argument instead of the impact.
 
-**Option 2: Strategic, results-based aid *(lead option)*.** Set aid by strategic goals and
-measurable results, concentrated on preventing crises upstream and tied to defence, trade, and
-migration. *Pros:* spending follows impact and strategy, and joins up the levers of national power.
-*Cons:* needs honest evaluation so "strategic" does not become an excuse to cut. **Recommended.**
+**Option 2: Strategic, results-based aid at the current level.** Set aid by strategic goals and
+measurable results without a percentage commitment. *Pros:* spending follows impact. *Cons:* without a
+floor, "strategic" too easily becomes an excuse to cut.
+
+**Option 3: Restore 0.7%, spent by strategy and results *(lead option)*.** Return to 0.7% of national
+income in phases as fiscal room allows, concentrated on preventing crises upstream and tied to
+defence, trade, and migration, with independent evaluation deciding where it goes. *Pros:* a credible
+floor plus spending that follows impact. *Cons:* restoring the 0.2 percentage points is a cost of
+several billion pounds a year that must be found. **Recommended.**
 
 ---
 
 ## The proposals (under the lead option)
 
-1. **Set aid by strategy and results.** Direct development spending to clear goals, above all
-   preventing crises upstream, and judge it by measurable outcomes rather than a fixed percentage.
+1. **Restore aid to 0.7% of national income over time, spent by strategy and results.** Return to
+   the 0.7% commitment in phases as fiscal room allows, and direct the money to clear goals, above all
+   preventing crises upstream, judged by measurable outcomes. The level is the commitment; results
+   decide where it goes. The cost of each step back towards 0.7% is shown in the
+   [cost register](../budget/cost-register.md).
 2. **Join up the levers.** Run foreign policy, defence, trade, and migration as one strategy, so
    diplomacy, aid, and capability reinforce each other.
 3. **Invest in prevention and capability.** Build the logistics, engineering, and field-medicine

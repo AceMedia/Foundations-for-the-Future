@@ -103,10 +103,11 @@ Commons. Patronage appointments end; size falls to something defensible.
 
 ### 2. A fairer voting system
 The 2024 result showed first past the post straining against a multi-party reality.[^election-2024]
-Rather than impose a particular system from the top, set the criteria, a more proportional result
-that keeps a strong constituency link, and let a **citizens' assembly** weigh the main options, such
-as the Single Transferable Vote and the Additional Member System, before the choice goes to a
-referendum. This is exactly the kind of contested, long-term question that deliberation handles well
+The framework's preferred system is the **Additional Member System**: constituency MPs elected as
+now, topped up by regional lists so seats track votes. It keeps the constituency link and is already
+used for the Scottish Parliament and was used for the Senedd until 2026. A **citizens' assembly**
+should test it against the alternatives, such as the Single Transferable Vote, before the choice goes
+to a referendum. This is exactly the kind of contested, long-term question that deliberation handles well
 (see [public participation](./public-participation.md)).
 
 ### 3. Deep devolution across England
