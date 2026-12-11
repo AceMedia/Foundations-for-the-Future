@@ -91,8 +91,9 @@ for them in bulk; people keep a larger amount of flexible money than they have l
 *Pros:* security (the home, heat, food and connection are never at risk), lower cost per household
 through bulk buying, an end to arrears and food-bank crises, and more money left over for enjoying
 life. *Cons:* less control over how essentials are bought, a major delivery programme, and a cost of
-about £9.7–10.7bn a year (on DWP 2026/27 rates and caseload, including rent shortfalls, pensioner opt-in and running costs), mostly paid
-for by the wealth tax. **Recommended** (decided 11 December 2026).
+about £9.7–10.7bn a year (on DWP 2026/27 rates and caseload, including rent shortfalls, pensioner opt-in and running costs), or £10.1–11.4bn with the protected disability and carer amounts. It is funded from
+existing tax and spending and rolled out region by region as the budget allows (C49, C53). **Recommended**
+(decided 11 December 2026).
 
 ---
 

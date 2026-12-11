@@ -89,6 +89,8 @@ Only the first row should be called *direct* or *cashable*. The headline in
 - HOUSING: S02 cannot arrive before C05 builds the homes; S01 and S04 share the same households.
 - SKILLS: S08 and S11 share employment outcomes for the same people.
 
+*Points 3 and 4 describe the vice earmark as it stood before decision C50 dropped it; kept as history.*
+
 **3. The vice earmark is a transfer, not new money.** R01 diverts receipts that already fund general
 spending. Unless an offset is named, ring-fencing £2.4–3.6bn creates a hole of the same size elsewhere.
 The current base is about £23.9bn (OBR 2025/26 forecast as used in the existing files); the OBR's
@@ -125,7 +127,7 @@ with care, the wealth tax is counted at its prudent low end, and lines that over
 | **Care block, England**: 1% care contribution, England share, against care costs (any surplus stays with care) | **−1.8** | **0** |
 | Housing: net cost of homes to end temporary accommodation (C05, 2031) | −1.9 | −1.9 |
 | Essentials Guarantee (C10, C10a), **phased: about half of households by 2031** (C49) | −5.35 | −4.85 |
-| Disability and carer amounts protected from the taper (C46), at full coverage | −0.6 | −0.3 |
+| Disability and carer amounts protected from the taper (C46), national from the start (C52) | −0.6 | −0.3 |
 | Wealth tax (R03), prudent low end only | +6.2 | +6.2 |
 | Tax-neutral offset for the wealth tax only (C48): income tax and NI cut to match | −6.2 | −6.2 |
 | NHS front line and capital additions (C11 to C16), phased | −4.3 | −2.2 |
@@ -135,6 +137,15 @@ with care, the wealth tax is counted at its prudent low end, and lines that over
 | Efficiency target (C51), 1% a year across departments, *only if delivered and audited* | +4.0 | +6.0 |
 | **Net position if the efficiency target is delivered** | **−9.65** | **+0.9** |
 
+**Full rollout sensitivity.** The 2031 lines include about half of the Essentials Guarantee. At full
+coverage the guarantee adds a further £4.85–5.35bn, so the firm position would be about **£19.0bn to
+£10.0bn short**, or **£15.0bn to £4.0bn short** with the efficiency target. That is why further regions join
+only when the register shows room (decision C53).
+
+**Efficiency overlap.** S14 shares overlap keys with S06 and S09 (admin and procurement). It counts only
+savings shown to be additional to existing government plans and to S06 and S09, against a defined
+departmental spending base, and does not compound unless audited each year.
+
 The vice earmark (R01) no longer appears: vice duties stay in general funds (decision C50).
 
 **Care block note.** By 2031 the care settlement rises to about £10–11bn and the cap and dementia
@@ -142,7 +153,7 @@ guarantee to about £5.6–8.0bn: £15.6–19.0bn in all. The 1% contribution ra
 UK-wide by then, of which England's share (about 84%, *est.*) is £17.2–17.6bn. With the vice earmark
 dropped (C50), England's care money is £17.2–17.6bn against £15.6–19.0bn of cost: from a £1.8bn gap to a
 £2.0bn surplus, which stays ring-fenced to care. The care contribution **adds** to the tax burden
-(C48), taking it to about 39.2% of GDP.
+(C48), taking it to about 39.1% of GDP (against the OBR forecast of 38.6% for 2031/32).
 
 | One-off, not in the annual totals | £bn |
 |---|---:|
@@ -159,7 +170,7 @@ dropped (C50), England's care money is £17.2–17.6bn against £15.6–19.0bn o
 
 **Reading it.** After decisions C48 to C51, the firm programme around 2031 runs from **about £14bn short
 to about £5bn short**, or from **about £10bn short to about £1bn spare** if the efficiency target is
-delivered. The care contribution adds to the tax burden (about 39.2% of GDP); the wealth tax is offset by
+delivered. The care contribution adds to the tax burden (about 39.1% of GDP (against the OBR forecast of 38.6% for 2031/32)); the wealth tax is offset by
 equal cuts to income tax and NI; the Essentials Guarantee reaches about half of households by 2031; and
 the vice earmark is dropped. Phased NHS steps, conditional aid, a BBC grant, more housing and student
 loan reform still wait for a positive balance. Still to cost: assisted dying oversight, legal aid, the

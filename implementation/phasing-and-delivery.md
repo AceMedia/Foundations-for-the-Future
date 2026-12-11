@@ -30,7 +30,7 @@ Set up four cross-department delivery boards:
 
 | Board | Lead departments | First task |
 |---|---|---|
-| Health and Care Betterment Fund | DHSC, Treasury, DWP, local government | Set vice-tax earmark scenarios and care priorities |
+| Care contribution and Betterment Report | DHSC, Treasury, DWP, local government | Legislate the 1% care contribution ring-fence and the annual vice Betterment Report |
 | End-of-Life Support Passport | DHSC, NHS England, DWP, councils | Design one trigger route for benefits, energy, care, equipment, and palliative support |
 | Public Service Rehabilitation Corps | MoJ, HMPPS, DWP, DfE, councils | Select pilot prisons/probation areas and define eligibility |
 | Bulk Food and Nutrition Procurement | DEFRA, DHSC, DfE, DWP, councils | Define segmented food packages and pilot logistics |
@@ -144,11 +144,11 @@ Scale only what passes tests.
 | Hospice-at-home | Evidence of reduced avoidable admissions or better preferred-place outcomes |
 | Food segmentation | Lower cost or better nutrition than retail/emergency provision |
 | Justice work pathways | Safe operation, better completion, employment gains, no worker displacement |
-| Vice-tax earmark | Published receipts, transparent allocation, public reporting |
+| Betterment Report | Published vice receipts against harm-service spending, no ring-fence (C50) |
 
 Legislation likely needed:
 
-- statutory basis for vice-tax earmarking;
+- statutory ring-fence for the 1% care contribution and a duty to publish the annual Betterment Report;
 - data-sharing powers for End-of-Life Support Passport;
 - social care charging/cap reform;
 - stronger funeral price transparency if not already sufficient;
@@ -160,7 +160,7 @@ Legislation likely needed:
 
 National rollout should include:
 
-- Health and Care Betterment Fund annual statement;
+- the annual care contribution statement and Betterment Report;
 - national End-of-Life Support Passport;
 - national dementia supplement and care-cap model;
 - bulk food procurement in every region;

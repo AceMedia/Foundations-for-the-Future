@@ -105,10 +105,10 @@ route; they still contribute through the means test above the cap and through ge
 | Care spending (C01 plus C02) | 13.4–15.6 |
 | **Surplus in 2028/29, kept ring-fenced to care** | **0.2–2.8** |
 
-Under decision C48 the care contribution **adds** to the tax burden (about 39.2% of GDP by 2031); it is
+Under decision C48 the care contribution **adds** to the tax burden (about 39.1% of GDP (against the OBR forecast of 38.6% for 2031/32) by 2031); it is
 the one tax rise the framework asks for.
 
-At the low end of the cost range the contribution and earmark could exceed the need by up to £2.8bn; that
+At the low end of the cost range the contribution could exceed the need by up to £2.8bn; that
 surplus stays ring-fenced to care (improving access towards the Health Foundation's higher scenario)
 or the rate is trimmed. General taxation covers any residual, and the new revenue from the wealth tax and capital gains reform
 is committed to the framework's commitments first (see [tax revenue](./tax-revenue.md)).

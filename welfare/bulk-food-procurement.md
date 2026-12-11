@@ -28,7 +28,8 @@ quality and economies of scale.[^gbs] The gap is obvious: extend that proven bul
 welfare households instead of leaving them to shop retail on impossible budgets.
 
 **Retail is far dearer.** Shopping retail costs roughly 40% more than institutional procurement, so a
-family spending £60 a week could get equivalent nutrition for £35 to £40 through bulk systems.[^retail]
+family spending £60 a week could get equivalent nutrition for about £43 through bulk systems
+(£60 ÷ 1.4).[^retail]
 
 **The do-nothing baseline.** Leave this and Britain keeps depending on charity to feed people while
 wasting billions, with worse nutrition and higher NHS costs than necessary.

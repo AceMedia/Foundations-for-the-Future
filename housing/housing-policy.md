@@ -4,7 +4,7 @@
 
 > **Summary for the reader**
 > - **The problem:** Britain spends almost **£30bn a year** propping up rents through
->   housing support[^hb-spend] and a further **£2.3bn a year** on temporary accommodation[^ta-cost],
+>   housing support[^hb-spend] and a further **£2.9bn a year** (2025/26, up from £2.3bn in 2023/24) on temporary accommodation[^ta-cost],
 >   while building far too few homes[^supply] and leaving 2.6 million households in poor-quality
 >   stock that costs the NHS **£1.4bn a year**[^bre-nhs]. The money treats the symptoms, not the cause.
 > - **The options:** (1) optimise the current rent-subsidy model; (2) expand demand-side
@@ -46,7 +46,7 @@ allowed to fail.
 
 **The taxpayer pays for the failure, not the fix.** Government spends almost **£30bn a year**
 on Housing Benefit and the Universal Credit housing element[^hb-spend], much of it flowing
-to private landlords for housing the state does not own, and a further **£2.3bn a year** on
+to private landlords for housing the state does not own, and a further **£2.9bn a year** (2025/26) on
 temporary accommodation, a bill that rose 29% in a single year and roughly doubled in five.[^ta-cost]
 
 **The do-nothing baseline.** On current trends, none of these costs falls. Housing support

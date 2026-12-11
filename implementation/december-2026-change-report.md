@@ -178,3 +178,16 @@ rolled out region by region (about half of households by 2031); the vice-duty ea
 annual Betterment Report instead; and a 1% a year departmental efficiency target is set, counted only once
 audited. The firm programme around 2031 now runs from about £14bn to £5bn short, or from about £10bn short
 to about £1bn spare if the efficiency target is delivered.
+
+## Addendum: fifth review, Codex and Claude (11 December 2026)
+
+Codex (on a retry) and Claude reviewed 2f9ebaf..a7aefc7 independently. All totals and DWP figures were
+confirmed. Both found the dropped vice earmark still written into a dozen places and the wealth tax
+described as funding the Essentials Guarantee although its receipts are matched by tax cuts. Fixed:
+earmark language removed or marked historical across the README, NHS, end-of-life, vice, democracy,
+phasing, map and budget files; the wealth tax described as adding no net money; the tax burden corrected
+to about 39.1% of GDP against the OBR's 38.6% forecast for 2031/32 (not today's level); the full
+guarantee cost stated as £10.1–11.4bn; a full-rollout sensitivity (£10–19bn short) and an efficiency
+overlap rule added; the taper's ordering described as a new mechanism; small slips fixed (lone parent
+£54, bulk food £43, temporary accommodation £2.9bn). Shane decided: disability and carer protection
+applies nationally from the start (C52); full rollout of the guarantee is gated on results (C53).

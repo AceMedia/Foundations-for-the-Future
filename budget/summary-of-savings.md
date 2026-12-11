@@ -14,12 +14,12 @@ This file consolidates **headline, order‑of‑magnitude savings** implied by p
 
 | Area                                   | Mechanism                                             | Baseline pressure (today / avoidable)                                              | Indicative annual saving (steady state)    | Linked detail                                  |
 |----------------------------------------|-------------------------------------------------------|------------------------------------------------------------------------------------|--------------------------------------------|------------------------------------------------|
-| **Temporary accommodation & homelessness** | Build/allocate more social housing; adopt Housing First; end costly B&B use | Local authorities spend **£2.3 billion/yr** on temporary housing (plus knock‑on health/emergency costs) | **£1.0–£1.65 billion/yr** *(gross; financing the homes sits in the cost side)*                   | See **[housing-savings.md](./housing-savings.md)** |
+| **Temporary accommodation & homelessness** | Build/allocate more social housing; adopt Housing First; end costly B&B use | Local authorities spend **£2.9 billion/yr** (2025/26; £2.3bn in 2023/24) on temporary housing (plus knock‑on health/emergency costs) | **£1.0–£1.65 billion/yr** *(gross; financing the homes sits in the cost side)*                   | See **[housing-savings.md](./housing-savings.md)** |
 | **Housing Benefit “leakage” to private landlords** | Shift spend from rent subsidies to new social housing stock; enforce decent standards in PRS | ~**£30 billion/yr** Housing Benefit outlay, much of it to private rentals | **£0.1–£0.5 billion/yr** *(recosted December 2026)*                   | See **[housing-savings.md](./housing-savings.md)** |
 | **Building safety failures** *(future liabilities)* | “Do it right first time”: non‑combustible materials; independent inspections; developer accountability | £5+ billion in cladding/remediation costs post-Grenfell            | **£0.3–£0.6 billion/yr** *(avoided)*       | See **[housing-savings.md](./housing-savings.md)** |
 | **Poor housing conditions → NHS costs** | Set minimum quality standards; retrofit insulation, ventilation, mould fixes | ~**£1.4 billion/yr** in health costs from cold, damp, unsafe homes     | **£0.3–£0.6 billion/yr**                   | See **[health-savings.md](./health-savings.md)** |
 | **Poor diet & obesity**               | Expand bulk healthy food programs; community nutrition initiatives          | Diet-related diseases (e.g. obesity, diabetes) cost the NHS **tens of £billions** annually | **£0.2–£0.4 billion/yr**                   | See **[health-savings.md](./health-savings.md)** |
-| **End-of-life care and dementia costs** | Dementia supplement, care cap, hospice-at-home, food/warmth/adaptations, support passport | Care home fees can exceed £60k/yr; dementia and end-of-life costs fall heavily on families and hospitals | **Net cost ~£5–7bn/yr** *(deliberate investment; funded by vice earmark + offsets)* | See **[social-care-and-end-of-life-savings.md](./social-care-and-end-of-life-savings.md)** |
+| **End-of-life care and dementia costs** | Dementia supplement, care cap, hospice-at-home, food/warmth/adaptations, support passport | Care home fees can exceed £60k/yr; dementia and end-of-life costs fall heavily on families and hospitals | **Net cost ~£5–7bn/yr** *(deliberate investment; funded by the 1% care contribution)* | See **[social-care-and-end-of-life-savings.md](./social-care-and-end-of-life-savings.md)** |
 | **Welfare admin & crisis churn**       | Simplify benefits; end sanction cycles; guarantee housing/food/utilities    | DWP admin & tribunals overhead; council emergency support costs for homelessness/food crises | **£0.2–£0.5 billion/yr**                   | See **[welfare-savings.md](./welfare-savings.md)** |
 | **Loneliness & social isolation**      | Fund well‑being activities; design communities for connection               | ~**£2.5 billion/yr** in lost economic productivity from loneliness (plus mental health impacts) | **£0.2–£0.4 billion/yr** *(economy‑wide)*  | See **[welfare-savings.md](./welfare-savings.md)** |
 | **Skills gap & NEET youth**           | Invest in lifelong skills and apprenticeships; early support to reduce NEETs | Lost tax revenue from low skills; welfare costs for ~800k NEET youths             | **£0.8–£1.5 billion/yr** *(direct + dynamic)* | See **[education-and-skills-savings.md](./education-and-skills-savings.md)** |
@@ -40,13 +40,13 @@ This framework is not a pure savings exercise, and the table above is only one s
 
 - **Savings:** around **£3–6bn/yr** in steady-state savings and avoided costs, of which about **£1.9–3.9bn/yr** is cashable (see [cost-register.md](./cost-register.md)).
 - **Deliberate new spending:** the dementia and end-of-life care guarantee is a **net cost of about £5.2–7.4bn/yr** (see [social-care-and-end-of-life-savings.md](./social-care-and-end-of-life-savings.md)). Other commitments (new nuclear, water in public ownership, defence capability, direct-provision welfare, public childcare, transport) are real costs still being modelled.
-- **Earmarked revenue:** regulated vice duties raise about **£23.9bn/yr**; ring-fencing 10–15% yields roughly **£2.4–3.6bn/yr** for health and care (see [health-and-care-betterment-revenue.md](./health-and-care-betterment-revenue.md)), separate from the savings. This moves existing receipts from other uses, so it needs a named offset.
+- **Revenue:** vice duties (about £25bn/yr) stay in general funds with an annual Betterment Report (no ring-fence, C50). Care is funded by the 1% care contribution.
 
 - **Potential procurement savings:** a further **£0.6–1bn/yr** could come from extending bulk food
   procurement and consolidating government and local buying, shown as potential rather than banked and
   applied toward the spending above (see [consolidated-position.md](./consolidated-position.md)).
 
-So the framework reallocates how Britain spends: savings and earmarked revenue help fund a larger programme of repair and renewal. It should not be read as self-funding overall. The whole picture, savings, earmarked revenue, and new spending set together, is in [consolidated-position.md](./consolidated-position.md).
+So the framework reallocates how Britain spends: savings and the care contribution help fund a larger programme of repair and renewal. It should not be read as self-funding overall. The whole picture, savings, revenue, and new spending set together, is in [consolidated-position.md](./consolidated-position.md).
 
 ---
 
@@ -62,7 +62,7 @@ The guiding principle is simple: if adults legally consume products or services 
 - regulated cannabis markets;
 - any future legal recreational drug markets brought under strict public-health regulation.
 
-This revenue should be ring-fenced into a **Health and Care Betterment Fund**, with published allocations for:
+This revenue was to be ring-fenced into a **Health and Care Betterment Fund** (superseded by C50: it now stays in general funds, reported annually), with published allocations for:
 
 - addiction treatment, public health, and recovery services;
 - welfare and well-being programmes;
@@ -82,7 +82,7 @@ For medical products such as prescribed cannabis, the tax system should be clear
 
 The same logic applies to older people's care. A visible share of betterment receipts could help fund a dedicated **Older People's Dignity Fund**, reducing dementia premiums and catastrophic care costs without folding the policy into opaque general spending.
 
-> **Budget treatment:** the existing duty base is about £23.9bn/yr, so a 5–20% earmark yields roughly £1.2–4.8bn/yr (about £2.4–3.6bn at 10–15%); see [health-and-care-betterment-revenue.md](./health-and-care-betterment-revenue.md). These are **earmarked receipts**, shown separately and NOT counted inside the core £3–6 billion savings range above.
+> **Budget treatment (historical, superseded by C50):** the existing duty base was about £23.9bn/yr, so a 5–20% earmark yields roughly £1.2–4.8bn/yr (about £2.4–3.6bn at 10–15%); see [health-and-care-betterment-revenue.md](./health-and-care-betterment-revenue.md). These are **earmarked receipts**, shown separately and NOT counted inside the core £3–6 billion savings range above.
 
 See the detailed policy outline in **[vice-taxation-and-betterment.md](../health/vice-taxation-and-betterment.md)**.
 See the detailed revenue appendix in **[health-and-care-betterment-revenue.md](./health-and-care-betterment-revenue.md)**.

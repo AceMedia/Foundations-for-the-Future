@@ -100,13 +100,14 @@ creates winners and losers and must be phased carefully. **Recommended.**
 5. **Simplify.** Strip out reliefs and complexity that mostly benefit those who can afford
    advisers, making the whole system easier to understand and harder to game.
 
-**A narrow wealth tax to fund the Essentials Guarantee.** A tax of 1% a year on net wealth above
+**A narrow wealth tax that shifts tax from work to the very wealthiest.** A tax of 1% a year on net wealth above
 £10 million (about 22,000 people) raises roughly **£6.2–8.8bn a year** on Wealth Tax Commission
 modelling. The Commission itself preferred reforming existing wealth-related taxes to a permanent
 annual wealth tax, because of repeated valuations, illiquid assets and the risk that people and capital
-leave, and this framework does not pretend otherwise. It is an explicit priority choice under the fiscal rule (decision C36): it pays
-for something specific that efficiency alone cannot, the Essentials Guarantee, which gives people on
-benefits secure essentials and £200 a month of flexible money (decided 11 December 2026). It falls only on
+leave, and this framework does not pretend otherwise. It is an explicit priority choice under the fiscal rule (decisions C36, C48), linked to the Essentials
+Guarantee. Because it is matched by equal cuts to income tax and National Insurance, it does not add net
+money: its purpose is fairness, moving tax from work to the very largest fortunes, while the guarantee
+itself is funded from existing tax and spending and rolled out as room allows. It falls only on
 the very wealthiest, never on ordinary homes, farms or small businesses, and the design safeguards in
 [wealth tax](../budget/wealth-tax.md) apply. Inheritance tax is left broadly as it is.
 
@@ -124,7 +125,7 @@ are in [tax revenue](../budget/tax-revenue.md).
 
 The care contribution is the one tax rise the framework asks for (decision C48): 1% on employees,
 employers and the self-employed (about £19bn a year, ring-fenced to care), taking the overall burden to
-about 39.2% of GDP by 2031, because care for older and disabled people is the clearest case there is.
+about 39.1% of GDP (against the OBR forecast of 38.6% for 2031/32) by 2031, because care for older and disabled people is the clearest case there is.
 The 1% wealth tax on fortunes over £10m (about £6–9bn, for the Essentials Guarantee) is matched by equal
 cuts to income tax and National Insurance, so it moves tax from work to the very wealthiest without
 raising the total. The rest of the package (the

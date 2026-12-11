@@ -404,7 +404,7 @@ Suggested headline line:
 
 | Area | Mechanism | Budget treatment |
 |---|---|---|
-| Social care and end-of-life dignity | Dementia supplement, care cap, dignity allowance, hospice-at-home, food/warmth/adaptations, support passport | Direct cost TBD; funding via 10-15% vice-duty earmark plus avoided-cost modelling |
+| Social care and end-of-life dignity | Dementia supplement, care cap, dignity allowance, hospice-at-home, food/warmth/adaptations, support passport | Direct cost about £5.2–7.4bn; funded by the 1% care contribution (vice earmark dropped, C50) plus avoided-cost modelling |
 
 ---
 

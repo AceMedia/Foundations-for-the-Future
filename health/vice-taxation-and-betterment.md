@@ -109,7 +109,7 @@ Reducing prejudice does not mean pretending every vice is harmless. It means rec
 > Report** showing what vice duties raised and what harm services cost. The fund design below is kept
 > as a reference for how that spending can be reported and, if fiscal room ever allows, re-introduced.
 
-Revenue from vice taxation should be ring-fenced into a **Health and Care Betterment Fund**, published annually with clear allocations. The purpose is to show the public that this is not a cynical cash grab. It is an offset model: if vice carries costs, vice should help pay for the health and care repair.
+*(Original design, kept for reference; superseded by C50.)* Revenue from vice taxation was to be ring-fenced into a **Health and Care Betterment Fund**, published annually with clear allocations. The purpose is to show the public that this is not a cynical cash grab. It is an offset model: if vice carries costs, vice should help pay for the health and care repair.
 
 Illustrative allocations:
 
@@ -391,7 +391,7 @@ Local authorities should therefore be able to:
 - approve or refuse premises based on local need and venue density;
 - attach conditions around ventilation, signage, training, and neighbourhood management;
 - see a local breakdown in the annual Betterment Report;
-- use those receipts to support treatment, youth provision, street cleaning, culture, and hospitality renewal;
+- see in the Betterment Report what local vice activity raises and what treatment, youth provision, street cleaning and hospitality renewal cost;
 - publish local outcome reports so residents can see what regulated vice has paid for.
 
 This is not just administration. It is democratic legitimacy. If vice is regulated locally, some of the repair should also happen locally.

@@ -5,7 +5,7 @@ This repo is strongest when each policy area reinforces the others. The core pat
 - **secure essentials first**: housing, food, warmth, care, safety;
 - **reduce crisis spending**: prevent avoidable NHS, prison, homelessness, and asylum costs;
 - **build productive capacity**: skills, procurement, defence logistics, regional enterprise;
-- **fund repair visibly**: betterment funds, vice-tax receipts, and published savings;
+- **fund repair visibly**: a ring-fenced care contribution, an annual Betterment Report on vice duties, and published savings;
 - **protect dignity**: welfare, end-of-life care, rehabilitation, and local community life.
 
 This file maps the current documents, shows the strongest cross-links, and suggests the next best additions.
@@ -57,7 +57,7 @@ This file maps the current documents, shows the strongest cross-links, and sugge
 | Housing savings | [budget/housing-savings.md](./budget/housing-savings.md) | Housing Benefit, temporary accommodation, poor housing health costs | Housing, health |
 | Health savings | [budget/health-savings.md](./budget/health-savings.md) | Prevention savings from housing, food, loneliness, recovery, end-of-life care | Health, food, welfare, end-of-life |
 | Social care/end-of-life costings | [budget/social-care-and-end-of-life-savings.md](./budget/social-care-and-end-of-life-savings.md) | Dementia premium, care cap, dignity allowance, support passport, vice-duty funding scenarios | End-of-life care, health, welfare, housing, vice taxation |
-| Betterment fund revenue | [budget/health-and-care-betterment-revenue.md](./budget/health-and-care-betterment-revenue.md) | Existing vice-duty baselines, earmark scenarios, allocation rules, medical carve-outs, future-market treatment | Vice taxation, end-of-life care, budget summary, governance |
+| Betterment fund revenue | [budget/health-and-care-betterment-revenue.md](./budget/health-and-care-betterment-revenue.md) | Vice-duty baselines and the annual Betterment Report (earmark dropped, C50); historical earmark scenarios kept for reference | Vice taxation, end-of-life care, budget summary, governance |
 | Welfare savings | [budget/welfare-savings.md](./budget/welfare-savings.md) | Admin churn, crisis interventions, loneliness, recovery access | Welfare, food, vice |
 | Skills savings | [budget/education-and-skills-savings.md](./budget/education-and-skills-savings.md) | Skills uplift, NEET reduction, prison leaver employment | Education, economy, justice |
 | Justice savings | [budget/justice-savings.md](./budget/justice-savings.md) | Prison work pathways, wage levies, reoffending, custody days avoided, employment outcomes | Justice, education, food, end-of-life care |
@@ -74,7 +74,7 @@ This file maps the current documents, shows the strongest cross-links, and sugge
 | Point-of-use verification | [governance/point-of-use-verification.md](./governance/point-of-use-verification.md) | How services work without a national ID: attribute credentials, One Login rules, hard cases, offline guarantees (#35) | Civil liberties, democracy, technology, NHS, welfare, immigration |
 | Legal delta register | [implementation/legal-delta-register.md](./implementation/legal-delta-register.md) | Bills, Acts, SIs and policy since June 2026 with status, extent and affected chapters | All chapters |
 | Decision log | [implementation/decision-log.md](./implementation/decision-log.md) | Shane's decisions on open choices, and what is still open | All chapters |
-| Consolidated position | [budget/consolidated-position.md](./budget/consolidated-position.md) | Savings, earmarked revenue, and new spending netted together; the honest whole-of-framework position | All budget files, README |
+| Consolidated position | [budget/consolidated-position.md](./budget/consolidated-position.md) | Savings, revenue, and new spending netted together; the honest whole-of-framework position | All budget files, README |
 
 ---
 
@@ -104,7 +104,7 @@ Next improvement: create a food procurement operating model with suppliers, kitc
 
 ### Vice Taxation -> Health and Care Betterment
 
-Regulated vice revenue is treated as earmarked repair money rather than hidden Treasury intake.
+Regulated vice revenue stays in general funds, reported each year against what the harms cost (the Betterment Report), rather than ring-fenced (decision C50).
 
 - [health/vice-taxation-and-betterment.md](./health/vice-taxation-and-betterment.md)
 - [budget/summary-of-savings.md](./budget/summary-of-savings.md)
@@ -154,9 +154,9 @@ The framework is now a complete first-draft Green Paper: every policy area has a
 
 The highest-leverage items:
 
-1. **Close the remaining gap.** The [cost register](./budget/cost-register.md) and [consolidated position](./budget/consolidated-position.md) now cost every major line; the firm programme is short by about £5–14bn a year around 2031, or near balance with the efficiency target. Closing it is the top priority under the fiscal rule.
+1. **Close the remaining gap.** The [cost register](./budget/cost-register.md) and [consolidated position](./budget/consolidated-position.md) now cost every major line; the firm programme is short by about £5–14bn a year around 2031, or about £10bn short to £1bn spare with the efficiency target. Closing it is the top priority under the fiscal rule.
 2. **Model the Essentials Guarantee with real DWP data.** Household types, earnings taper, rent shortfalls, disability additions and Northern Ireland (see [welfare savings](./budget/welfare-savings.md)).
-3. **Cost the remaining gaps:** assisted dying oversight, legal aid restoration, the northern relocation, recurring SEND reform, care providers' reimbursement and London housing risk. The betterment fund split (40/25/20/15) is settled.
+3. **Cost the remaining gaps:** assisted dying oversight, legal aid restoration, the northern relocation, recurring SEND reform, care providers' reimbursement and London housing risk. The vice earmark and its 40/25/20/15 split have been dropped (C50).
 4. **Deliver and audit the efficiency target** (C51) and phase the Essentials Guarantee region by region (C49).
 5. **Decisions for consultation** that unblock several chapters: assisted dying, wealth and inheritance tax, the social-care funding model, the aid level, and the voting system.
 

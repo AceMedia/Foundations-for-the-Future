@@ -229,7 +229,7 @@ The answer is not one workforce policy. It is a pipeline:
 - non-personal care support roles for suitable prison leavers and community-sentence participants;
 - bulk procurement and public kitchens to reduce pressure on care staff;
 - housing repair teams to prevent avoidable admissions and discharge delays;
-- local betterment funding for volunteer coordination and community support.
+- local funding for volunteer coordination and community support, from the care settlement.
 
 End-of-life care should be treated as a national workforce priority, not charity overflow.
 
@@ -350,13 +350,13 @@ The aim is continuity. People should not be passed between disconnected services
 
 ## How to fund it
 
-This repo already argues that vice taxation should fund repair, not disappear into Treasury opacity. Older people's dignity should be one of the visible uses of the Health and Care Betterment Fund.
+Older people's dignity is funded by the 1% care contribution, ring-fenced by law to care (the vice earmark was dropped, decision C50).
 
 *[Read the vice taxation and betterment framework](./vice-taxation-and-betterment.md)*
 
 ### A dedicated Older People's Dignity Fund
 
-Create an **Older People's Dignity Fund** within the wider Health and Care Betterment Fund. It should have published receipts and allocations, so people can see that taxes on activities with social costs are paying for care, recovery, community life, and dignity.
+Create an **Older People's Dignity Fund** within the ring-fenced care contribution. It should publish its receipts and allocations each year, so people can see what pays for care, community life and dignity. (Its earlier design drew on vice duties; that route was dropped in decision C50, so the sources below are now reference only.)
 
 The fund could draw from four sources.
 
@@ -435,7 +435,7 @@ leaves the dementia-versus-NHS unfairness and the gaps in palliative care.
 
 **Option 3: A Dementia and End-of-Life Care Guarantee *(lead option)*.** Protect ordinary savings,
 fund the dementia premium, improve hospice-at-home and palliative care, and provide a dignity
-allowance, part-funded by the betterment fund. *Pros:* fairness, dignity, and fewer avoidable hospital
+allowance, funded by the 1% care contribution. *Pros:* fairness, dignity, and fewer avoidable hospital
 costs. *Cons:* needs a serious funding settlement. **Recommended.**
 
 ---
@@ -468,7 +468,7 @@ never made out of neglect.
 1. What savings-protection floor and care cap are fair and affordable?
 2. How should the dementia premium be defined and funded?
 3. How do we shift end-of-life care from hospital to home where people prefer it?
-4. How should a dignity allowance work alongside the betterment fund?
+4. How should a dignity allowance work within the ring-fenced care contribution?
 5. Which safeguards are essential for assisted dying, and how should palliative care be guaranteed alongside it?
 
 ---

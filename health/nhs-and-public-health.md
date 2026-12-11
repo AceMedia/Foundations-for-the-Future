@@ -99,9 +99,9 @@ demand, shorter waits, healthier population. *Cons:* needs investment now for re
    [adult social care](./adult-social-care.md).
 5. **Treat drugs as a health issue.** Follow the Portugal model: health-led, with cannabis regulated
    and taxed, freeing police and NHS resources for care rather than policing lifestyle.[^portugal]
-6. **Fund repair through regulated vice.** Ring-fence vice-tax receipts into a betterment fund for
-   treatment, mental health, social care, end-of-life dignity, and community health, in step with
-   [vice taxation](./vice-taxation-and-betterment.md).
+6. **Report vice honestly.** Fund treatment, mental health and recovery from NHS and public health budgets,
+   and publish an annual Betterment Report of what vice duties raise against what the harms cost, in step
+   with [vice taxation](./vice-taxation-and-betterment.md) (no ring-fence, decision C50).
 7. **Well-being, not over-control.** Keep public health educating rather than controlling: strong
    advice, but fun and freedom are part of life, and moderate adult choices are not the government's
    business.
@@ -179,8 +179,8 @@ the budget files and the [health-savings file](../budget/health-savings.md).
 ## Delivery and timeline
 
 - **Years 1-3:** invest to cut waits and rebuild the workforce; begin the prevention shift; legislate
-  the health-led drugs approach and the betterment fund.
-- **Years 3-7:** scale prevention and social-care integration; embed regulated vice funding.
+  the health-led drugs approach and the annual Betterment Report.
+- **Years 3-7:** scale prevention and social-care integration; embed the Betterment Report.
 - **Years 7-10:** shorter waits, a stable workforce, and a healthier population with lower avoidable
   demand.
 

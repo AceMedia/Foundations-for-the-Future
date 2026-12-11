@@ -82,7 +82,7 @@ figure marked *est.* is an estimate to replace with DWP household data.*
 | Single, 25 or over (44%, *est.*) | £425 | £339 | **£86** | **£200** | £114 | £117 |
 | Single, under 25 (6%, *est.*) | £339 | £339 | **£0** | **£200** | £200 | £203 |
 | Couple, no children (6%, *est.*) | £667 | £543 | £124 | £300 | £176 | £181 |
-| Lone parent, two children (32%, *est.*) | £1,033 | £660 | £373 | £427 | £55 | £61 |
+| Lone parent, two children (32%, *est.*) | £1,033 | £660 | £373 | £427 | £54 | £61 |
 | Couple, two children (12%, *est.*) | £1,275 | £806 | £469 | £533 | £64 | £74 |
 
 **Official inputs.**[^ucstats][^rates] 7.2 million households were on Universal Credit in August 2026, 6.7
@@ -123,7 +123,8 @@ scaled up).
 paying. The household amounts (£200 for a single adult and so on) are the **out-of-work level**.
 Earnings above any work allowance (£427 or £710 a month for households with children or limited
 capability for work; none for others) reduce the award at the normal **55% UC taper**: first the
-flexible money, then as a contribution towards the essentials, exactly as UC reduces today. So a single
+flexible money, then as a contribution towards the essentials. The 55% rate and work allowances are
+UC's; the order (flexible money first) is a new mechanism for the guarantee. So a single
 adult with no work allowance keeps 45p of every £1 earned, and their £200 is fully replaced by earnings
 at about £364 a month; above that their earnings keep raising their income while they start paying
 towards essentials. Disability and carer amounts are never tapered (C46).
@@ -174,7 +175,9 @@ shared commercially. Nobody's support depends on taking part in any optional dat
 ### Scoring in the cost register
 
 Rolled out region by region (decision C49), about half of households are covered by 2031, so the 2031
-cost in the register is about half of the full figure: **£4.85–5.35bn**.
+cost in the register is about half of the full figure: **£4.85–5.35bn**, plus the disability and carer
+protection at full national cost from the start (£0.3–0.6bn, decision C52). Further regions join only
+when the cost register shows room (C53). At full coverage the guarantee costs about **£10.1–11.4bn**.
 
 Line **C10**: about **£8.5bn a year** core, and **C10a** £1.2–2.2bn for rent shortfalls, pensioner
 opt-in and running costs: **£9.7–10.7bn** in all. Confidence **medium** on rates and caseload, **low** on costs until piloted.

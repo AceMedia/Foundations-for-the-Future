@@ -7,10 +7,10 @@
 >   opaque about where money goes. Overlapping bodies and duplicated administration waste both
 >   money and trust.
 > - **The options:** carry on as now, salami-slice budgets, or run a deliberate
->   digitise-and-simplify programme with transparent, earmarked funds.
+>   digitise-and-simplify programme with transparent spending.
 > - **Lead option:** digitise services **without a national digital ID**, merge overlapping
 >   bodies, set a clear national licensing framework with room for local judgement, and publish
->   where earmarked money is spent.
+>   where money raised for a purpose is spent.
 > - **Related chapters:** the constitution, devolution, and the northern base for government
 >   are covered in [constitution and devolution](./constitution-and-devolution.md); how the
 >   public shapes policy in [public participation](./public-participation.md); national
@@ -80,7 +80,7 @@ works. *Pros:* quick savings on paper. *Cons:* cuts service quality and resilien
 leaving the duplication and analogue processes that cause the waste.
 
 **Option 3: Digitise and simplify *(lead option)*.** Invest in digital services without a
-national ID, merge overlapping bodies, clarify responsibilities, and make earmarked spending
+national ID, merge overlapping bodies, clarify responsibilities, and make spending
 transparent. *Pros:* lower running costs, better service, higher trust, no surveillance creep.
 *Cons:* upfront investment and careful change management, with strong protections for people
 who are not online. **Recommended.**
@@ -103,11 +103,10 @@ who are not online. **Recommended.**
    placed than Whitehall to judge whether a high street needs another premises or tighter
    conditions. This is a move from muddled criminalisation to transparent regulation, not a
    free-for-all.
-4. **Transparent earmarked funds.** Money raised for a purpose should be seen to serve it.
-   The proposed Health and Care Betterment Fund should be governed by a published formula
-   that directs vice-tax receipts into national health, recovery, social care, end-of-life
-   dignity, and local community health, rather than disappearing into general spending and
-   being redistributed by whim. That strengthens accountability and lets communities see that
+4. **Transparent purpose-raised money.** Money raised for a purpose should be seen to serve it.
+   The 1% care contribution is ring-fenced by law to adult social care and reported each year;
+   vice duties stay in general funds, with an annual Betterment Report showing what they raise
+   against what the harms cost (decision C50). That strengthens accountability and lets communities see that
    regulation produces real civic benefit.
 5. **Online safety led by parents and devices, not a digital nanny state.** Keep parents in
    charge of children's online lives, supported by the strong controls now built into phones
@@ -123,7 +122,7 @@ who are not online. **Recommended.**
 ## Costs and benefits
 
 Digital government and simpler administration reduce running costs over time, while better
-services and visible, earmarked spending rebuild trust. Doing it without a national ID also
+services and visible, reported spending rebuild trust. Doing it without a national ID also
 avoids the large cost and risk of building and securing a central identity system. Detailed
 savings are set out in
 [budget/governance-and-admin-savings.md](../budget/governance-and-admin-savings.md), to be
@@ -150,8 +149,8 @@ firmed up in the budget files.
   data minimised, and verification only at the point of use.
 - **Reorganisation for its own sake.** *Mitigation:* merge bodies only where it clarifies
   responsibility and cuts duplication, with savings tracked openly.
-- **Earmarked funds raided over time.** *Mitigation:* a published formula and transparent
-  reporting so diversions are visible.
+- **Ring-fenced care money raided over time.** *Mitigation:* the ring-fence in law and annual
+  published reporting so diversions are visible.
 
 ---
 
