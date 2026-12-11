@@ -97,6 +97,48 @@ and workforce. **Recommended.**
 
 ---
 
+## The figures, the law and the risks (December 2026)
+
+**The scale.** Mental ill health was estimated to cost England **£300 billion** in 2022: £110bn in
+economic costs, £130bn in human costs and £60bn in health and care costs, double the NHS budget.[^cmh]
+**6,162 people** died by suicide in England and Wales in 2025, a rate of 11.3 per 100,000; England's
+rate has been flat at 11.1 for three years.[^ons-suicide]
+
+**The Mental Health Act 2025 is law, but mostly not yet in force.** It received Royal Assent on 18
+December 2025 and amends the 1983 Act: tighter detention criteria, statutory care and treatment plans,
+a nominated person chosen by the patient, police cells removed as places of safety, and autistic people
+and people with learning disabilities taken out of long-term detention for treatment under section 3.
+Commencement is phased over years and depends on community services existing to replace detention.[^mha]
+This framework's position: **commence the safeguards on a published timetable, fund the community
+alternatives first, and report progress each year.** Black people are detained at around 3.5 times the
+rate of white people.[^mha] The Act's advance choice documents and independent advocacy should be
+rolled out first where that disparity is greatest, with detention rates by ethnicity published by
+every trust.
+
+**Severe mental illness, not only talking therapies.** Adults with severe mental illness are
+about five times as likely to die before 75 as other adults, mostly from preventable physical
+illness.[^smi] Community mental health teams, early intervention in psychosis within two weeks, annual
+physical health checks, supported housing and enough inpatient beds that people are not sent hundreds
+of miles away are the priorities.
+
+**Right Care, Right Person.** Police forces are withdrawing from mental-health calls that are not about
+crime or immediate risk to life. The principle is right: police are the wrong first responders. The risk
+is that police leave before health services arrive. The framework's line: **no force withdraws from a
+category of call until the local health service has a funded 24-hour crisis response for it**, with a
+joint agreement, published data on response times, and a duty to review any death or serious harm.
+
+**Dual diagnosis.** Many people with severe mental illness also use drugs or alcohol, and are bounced
+between services that each insist the other problem is treated first. Under the health-led drugs
+approach in [vice taxation](../health/vice-taxation-and-betterment.md) and
+[NHS and public health](./nhs-and-public-health.md), mental health and addiction services should be
+commissioned together, with "no wrong door".
+
+**Perinatal and eating disorders** need specialist community teams in every area and waiting-time
+standards that are measured and met.
+
+
+---
+
 ## Costs and benefits
 
 Prevention and early help are cheaper than the crises they avoid, and proper crisis services cost
@@ -145,3 +187,7 @@ of thousands waiting more than a year. https://www.england.nhs.uk/mental-health/
 people were detained about four times as often as white people (262.4 versus 65.8 per 100,000) and
 placed on community treatment orders about eight times as often. https://www.ethnicity-facts-figures.service.gov.uk/health/mental-health/detentions-under-the-mental-health-act/latest/
 [^dev-hb]: DHSC (2026), *Health Bill: summary fact sheet*. Lords committee stage, 10 December 2026. https://www.gov.uk/government/publications/health-bill-summary-fact-sheet/health-bill-summary-fact-sheet
+[^cmh]: Centre for Mental Health (March 2024), *The economic and social costs of mental ill health*. https://www.centreformentalhealth.org.uk/publications/the-economic-and-social-costs-of-mental-ill-health/
+[^ons-suicide]: ONS (2026), *Suicides in the UK: 1981 to 2025 registrations*. https://www.ons.gov.uk/peoplepopulationandcommunity/birthsdeathsandmarriages/deaths/bulletins/suicidesintheunitedkingdom/1981to2025
+[^mha]: DHSC (December 2025), *Mental Health Bill receives Royal Assent*. https://www.gov.uk/government/news/mental-health-bill-receives-royal-assent-revolutionising-care
+[^smi]: OHID, *Premature mortality in adults with severe mental illness (SMI)*. https://www.gov.uk/government/publications/premature-mortality-in-adults-with-severe-mental-illness

@@ -76,15 +76,50 @@ the backlog, restore workable legal aid, and improve civil and family justice wi
    protecting for serious cases. Where the Leveson review's intermediate court (a judge with
    magistrates) helps, keep it to the least serious either-way offences, rather than the broad
    curtailment of juries the government has floated.[^leveson]
-2. **Restore workable legal aid.** Rebuild legal aid so people can get representation, with a
+3. **Restore workable legal aid.** Rebuild legal aid so people can get representation, with a
    settlement that keeps the professions viable.
-3. **Improve civil and family justice.** Speed up civil and family cases, with more mediation where
+4. **Improve civil and family justice.** Speed up civil and family cases, with more mediation where
    it resolves disputes fairly and faster.
-4. **Join up with policing and rehabilitation.** Make sure court reform supports, rather than
+5. **Join up with policing and rehabilitation.** Make sure court reform supports, rather than
    undercuts, the [policing](./policing-and-crime.md) and
    [rehabilitation](./rehabilitation-through-public-service.md) reforms.
-5. **Support victims and witnesses.** Reduce the waits and stresses that currently drive victims and
+6. **Support victims and witnesses.** Reduce the waits and stresses that currently drive victims and
    witnesses to drop out.
+
+---
+
+## The numbers behind the backlog (December 2026)
+
+**The Crown Court backlog stood at 80,829 cases at the end of June 2026**, a record, more than double
+its 2019 level, with almost 24,000 cases waiting a year or more.[^ccs] Some trials are being listed for
+2029 and beyond. Victims withdraw, witnesses forget and defendants on remand wait in prison without
+conviction.
+
+**Remand is filling the prisons.** On 30 November 2026 the prison population was 86,753 against usable
+capacity of 89,030, about 2,300 places of headroom, and it is projected to reach about 94,400 by March
+2031.[^ppp] Around 16,000 people (18%) were on remand in March 2026.[^omsq] Every month cut from
+court waits for remanded defendants frees prison places, so court capacity and prison capacity are one
+problem, not two.
+
+**Jury trial: the line this framework draws.** The Courts and Tribunals Bill would remove the right to
+elect Crown Court trial for all either-way offences and create judge-only trials for either-way cases
+likely to attract three years or less, and for complex fraud.[^ctb-fs] Sir Brian Leveson recommended
+removing the right to elect only for low-level either-way offences with a maximum of two years. This
+framework's position: **keep jury trial for any offence that can carry more than two years**, accept
+Leveson's narrower change, allow judge-only trials for long technical fraud cases only with the
+defendant's consent, and put the money into sitting days, judges, recorders and the court estate
+first, which is what actually clears trials. The Bar Council's evidence that the jury restrictions will
+consume resources without reducing the backlog should be tested in a published impact assessment
+before any wider change.
+
+**Legal aid.** Since the 2012 cuts (LASPO), early advice in housing, debt, welfare and family has
+largely disappeared, so problems arrive at court bigger and later. Restoring early legal help for
+housing and benefits disputes is a prevention measure in the sense of the
+[prevention exhibit](../budget/prevention-exhibit.md), and its cost and return should be scored there.
+
+**Cross-links.** Faster asylum decisions will move work to the immigration tribunals; the tribunal
+judiciary has to grow in step (see [immigration](../immigration/immigration.md)). Longer employment
+tribunal time limits from October 2026 add to tribunal demand.
 
 ---
 
@@ -137,3 +172,7 @@ government's December 2025 response proposed curtailing jury trials for offences
 sentence under three years. https://www.barcouncil.org.uk/policy-representation/work-in-parliament/leveson-criminal-courts-review.html
 [^dev-ctb]: UK Parliament, *Courts and Tribunals Bill*, Commons consideration of Lords amendments, 9 December 2026. https://bills.parliament.uk/
 [^dev-era]: DBT (25 November 2026), *Implementing the Plan to Make Work Pay*; SI 2026/1065. https://www.gov.uk/government/publications/implementing-the-plan-to-make-work-pay-and-employment-rights-act
+[^ccs]: Ministry of Justice (24 September 2026), *Criminal court statistics quarterly: April to June 2026*. https://www.gov.uk/government/statistics/criminal-court-statistics-quarterly-april-to-june-2026/criminal-court-statistics-quarterly-april-to-june-2026
+[^ppp]: Ministry of Justice (December 2026), *Prison population projections 2026 to 2031*. https://www.gov.uk/government/statistics/prison-population-projections-2026-2031/prison-population-projections-2026-to-2031
+[^omsq]: Ministry of Justice, *Offender management statistics quarterly: April to June 2026*. https://www.gov.uk/government/statistics/offender-management-statistics-quarterly-april-to-june-2026/offender-management-statistics-quarterly-april-to-june-2026
+[^ctb-fs]: Ministry of Justice (2026), *Courts and Tribunals Bill: factsheet*. https://www.gov.uk/government/publications/courts-and-tribunals-bill/courts-and-tribunals-bill-factsheet

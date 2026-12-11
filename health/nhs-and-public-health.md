@@ -109,6 +109,59 @@ demand, shorter waits, healthier population. *Cons:* needs investment now for re
    not forced to exhaust their savings, in step with
    [end-of-life and dementia care](./end-of-life-and-dementia-care.md).
 
+**Option 4: Social insurance (considered and rejected).** Fund health through compulsory insurance,
+as in Germany or the Netherlands. *Pros:* a visible, ring-fenced contribution and some patient choice
+between funds. *Cons:* higher administrative costs, a disruptive transition for little proven gain in
+outcomes, and the UK already gets a broadly comparable result for less. Not recommended; the dedicated
+contribution belongs in social care, where the gap is.
+
+---
+
+## Primary care, dentistry and the path to 18 weeks
+
+**The waiting list needs a trajectory, not a slogan.** At the end of September 2026, 7.4 million
+treatment pathways were waiting, and 65.8% had waited under 18 weeks, against the 92% constitutional
+standard.[^rtt] About 1.7 million new pathways start every month. To reach 92% the NHS must treat
+more than it receives, every month, for several years. An illustrative path, to be tested against NHS
+England's own planning: about 70% within 18 weeks by March 2027, 80% by March 2028 and 92% by March
+2029, with the list falling towards 5.5 million. That needs elective capacity growing faster than
+demand: protected surgical hubs that are not raided by winter emergency pressure, community
+diagnostic centres running seven days, and getting people out of hospital beds on time through the
+social care reforms.
+
+**General practice is where most people meet the NHS.** The proposals are: protect continuity of
+care for people who need it most (older people, long-term conditions, mental illness) through named
+clinicians; let practices hire the full team (pharmacists, physiotherapists, mental-health
+practitioners) under one budget; fix the GP training-to-employment gap so newly qualified GPs are not
+left unemployed while patients cannot get appointments; and fund primary care by need, not historic
+list size.
+
+**NHS dentistry has collapsed for most adults.** Only 18.8 million adults, 40% of adults in England,
+were seen by an NHS dentist in the 24 months to March 2026; three in five were not, and access ranges
+from 56% in South Yorkshire to 23% in Somerset.[^dental] The proposals are: replace the units of dental
+activity contract, which pays the same for one filling as for several, with a capitation and prevention
+contract; create a **salaried public dental service** in the worst-served areas, so access no longer
+depends on whether private dentists choose to take NHS work; tie dental training places to service in
+those areas for some years; and extend community water fluoridation where evidence and local consent
+support it.
+
+**Workforce numbers, not adjectives.** The baseline is the NHS Long Term Workforce Plan (2023): doubling
+medical school places to about 15,000 a year and expanding GP training places to 6,000 by 2031/32.[^ltwp]
+This framework keeps those targets, adds a matching rise in specialty training posts so graduates have
+somewhere to go, and links nursing and care roles to the care-led workforce ladder in
+[education and skills](../education/education-and-skills.md). Pay should be set by the independent pay
+review bodies and honoured on time; retention (flexible working, pensions that do not punish extra
+sessions, safe staffing) is cheaper than replacement.
+
+**The NHS App and patient data, squared with no digital ID.** The NHS App and NHS login verify a person
+once, for health only, against NHS records. That is a service account, not a national identity:
+it does not create a cross-government register, is not required to receive care, and cannot be used by
+other departments. This framework keeps it on those terms: in-person, phone and paper routes remain
+equal; patient data is used for care and for research only through trusted research environments with
+opt-out; and no data is sold or linked to immigration or benefit enforcement. See
+[civil liberties](../governance/civil-liberties.md).
+
+
 ---
 
 ## Costs and benefits
@@ -172,3 +225,6 @@ reduced harm, crime, and cost.
 reduces delayed discharge. https://www.longtermplan.nhs.uk/
 [^dev-hb]: DHSC (2026), *Health Bill: summary fact sheet*. Lords committee stage, 10 December 2026. https://www.gov.uk/government/publications/health-bill-summary-fact-sheet/health-bill-summary-fact-sheet
 [^dev-tva]: *Tobacco and Vapes Act 2026*, s175 (commencement). https://www.legislation.gov.uk/ukpga/2026/18/section/175
+[^rtt]: NHS England (12 November 2026), *Referral to Treatment waiting times statistical press notice, September 2026*. https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/11/Sep26-RTT-SPN-publication-PDF-391K-ojyW5x.pdf
+[^dental]: NHS Business Services Authority (27 August 2026), *NHS Dental Statistics for England 2025/26*. https://www.nhsbsa.nhs.uk/statistical-collections/dental-england/dental-statistics-england-202526
+[^ltwp]: NHS England (2023), *NHS Long Term Workforce Plan*. https://www.england.nhs.uk/publication/nhs-long-term-workforce-plan/

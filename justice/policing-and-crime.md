@@ -100,6 +100,40 @@ investigation capacity, and patience. **Recommended.**
 
 ---
 
+## Crime as it is now, and where to draw the technology line (December 2026)
+
+**Fraud is now the most common crime.** The Crime Survey estimated 9.7 million incidents of headline
+crime in the year to June 2026, and fraud alone reached a record of about 4.5 million incidents, up 11%
+in a year.[^csew] Yet fraud receives a small fraction of police investigative resource, most of it is
+committed from abroad, and most victims never see anyone charged. The proposals: a national fraud
+and cyber crime service with its own detectives and data analysts; a legal duty on banks, telecoms and
+online platforms to share fraud signals and reimburse victims fairly, so the companies that can stop
+fraud have reason to; and fraud counted in every force's performance reporting.
+
+**Raising charge rates needs a mechanism.** Low charge rates come from a shortage of trained
+detectives, backlogs in digital forensics (phones and computers now feature in most serious cases)
+and friction between police and the Crown Prosecution Service. The mechanism is: a funded detective
+pipeline with direct entry and retention pay; regional digital forensic hubs with turnaround
+standards; early investigative advice from prosecutors on serious cases; and publishing charge rates
+by crime type and force so progress can be seen.
+
+**Standards after Casey.** Re-vet all serving officers on a rolling basis, dismiss those who fail,
+make misconduct outcomes public, and give chief constables clear powers to remove officers who cannot
+hold vetting.
+
+**Stop and search.** Use it on intelligence, record every stop with body-worn video, publish
+disproportionality by force, and review any force where searches find little.
+
+**The technology line: targeted and retrospective, not mass and live.** The framework wants more
+crimes solved and rejects mass surveillance. The line that reconciles them: police may use technology
+to investigate a specific crime or locate a specific person (retrospective CCTV review, forensic
+analysis of seized devices, number-plate checks against a named vehicle, retrospective facial
+comparison with a warrant-like authorisation). Police should not run live facial recognition across
+crowds, build general databases of the innocent, or scan whole populations. Every use is logged,
+audited and reported. See [civil liberties](../governance/civil-liberties.md).
+
+---
+
 ## Costs and benefits
 
 Neighbourhood policing and better investigation cost money, but they cut crime, rebuild trust, and
@@ -147,3 +181,4 @@ around 2.5%. https://www.gov.uk/government/statistics/crime-outcomes-in-england-
 of all crime against individuals (the largest single category) in the year ending September 2024, and
 rose by about a third to roughly 4.1 million incidents. https://www.ons.gov.uk/peoplepopulationandcommunity/crimeandjustice/bulletins/crimeinenglandandwales/yearendingdecember2024
 [^dev-sent]: *The Sentencing Act 2026 (Commencement) Regulations*, SI 2026/772 and SI 2026/953. https://www.legislation.gov.uk/uksi/2026/772/regulation/3
+[^csew]: ONS (2026), *Crime in England and Wales: year ending June 2026*. https://www.ons.gov.uk/peoplepopulationandcommunity/crimeandjustice/bulletins/crimeinenglandandwales/yearendingjune2026 ; fraud figure as reported by Which? from the same release: https://www.which.co.uk/news/article/fraud-levels-hit-record-high-how-to-stay-safe-from-scams-alwjH5m0kSpi
