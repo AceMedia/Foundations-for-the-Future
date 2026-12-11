@@ -66,6 +66,7 @@ bills persist, criminal networks profit, and confidence in the whole system keep
 
 *Checked 11 December 2026. These update the evidence; they do not change the lead option. See the [legal delta register](../implementation/legal-delta-register.md).*
 
+- Eligibility and right-to-work checks in this chapter work without a national ID, as set out in the [point-of-use verification annex](../governance/point-of-use-verification.md).
 - The **Immigration and Asylum Bill** passed the Commons and awaits Lords 2nd reading. It proposes changes to appeals, modern slavery protections and Article 8. None of it is law yet; this chapter's commitment to due process and non-refoulement stands.[^dev-iab]
 - The earned-settlement consultation response (12 November 2026) proposes a 10-year standard route to settlement with exceptions.[^dev-settle]
 

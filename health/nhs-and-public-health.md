@@ -159,7 +159,8 @@ it does not create a cross-government register, is not required to receive care,
 other departments. This framework keeps it on those terms: in-person, phone and paper routes remain
 equal; patient data is used for care and for research only through trusted research environments with
 opt-out; and no data is sold or linked to immigration or benefit enforcement. See
-[civil liberties](../governance/civil-liberties.md).
+[civil liberties](../governance/civil-liberties.md) and the
+[point-of-use verification annex](../governance/point-of-use-verification.md).
 
 
 ---

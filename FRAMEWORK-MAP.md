@@ -69,6 +69,7 @@ This file maps the current documents, shows the strongest cross-links, and sugge
 | Wealth tax | [budget/wealth-tax.md](./budget/wealth-tax.md) | 1% above £10m: about 22,000 payers, £6–8bn/yr after avoidance and flight stress test | Tax and fiscal reform |
 | Aid restoration | [budget/aid-restoration.md](./budget/aid-restoration.md) | 0.3% to 0.7% of GNI by 2031: £3.3bn rising to £14.6bn/yr extra | Foreign policy, defence |
 | Prevention exhibit | [budget/prevention-exhibit.md](./budget/prevention-exhibit.md) | Upstream versus downstream, worked break-even examples and negative cases (#48) | Defence, foreign policy, immigration, justice, housing, health |
+| Point-of-use verification | [governance/point-of-use-verification.md](./governance/point-of-use-verification.md) | How services work without a national ID: attribute credentials, One Login rules, hard cases, offline guarantees (#35) | Civil liberties, democracy, technology, NHS, welfare, immigration |
 | Legal delta register | [implementation/legal-delta-register.md](./implementation/legal-delta-register.md) | Bills, Acts, SIs and policy since June 2026 with status, extent and affected chapters | All chapters |
 | Decision log | [implementation/decision-log.md](./implementation/decision-log.md) | Shane's decisions on open choices, and what is still open | All chapters |
 | Consolidated position | [budget/consolidated-position.md](./budget/consolidated-position.md) | Savings, earmarked revenue, and new spending netted together; the honest whole-of-framework position | All budget files, README |

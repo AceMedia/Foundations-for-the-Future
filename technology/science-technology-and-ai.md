@@ -119,8 +119,8 @@ infrastructure for universities and smaller firms, not only large labs.
 **Digital government without a national ID.** The national Digital ID programme has been cancelled;
 GOV.UK One Login and Wallet continue. Services can be digital without a single identity: each service
 checks only what it needs (age, entitlement, address), using documents people already hold, with
-offline routes kept equal. The detailed design belongs in the point-of-use verification annex (issue
-#35).
+offline routes kept equal. The detailed design is in the
+[point-of-use verification annex](../governance/point-of-use-verification.md).
 
 
 ---

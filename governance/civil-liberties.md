@@ -103,7 +103,8 @@ fixing the domestic problems. *Cons:* requires careful drafting to get the balan
 
 The objection to ruling out a digital ID is always: how do people prove who they are, that they are
 eligible, or that they are old enough? The answer is **verification at the point of use**, which is how
-most of life already works.
+most of life already works. The full design, including One Login rules, hard cases and offline
+guarantees, is in the [point-of-use verification annex](./point-of-use-verification.md).
 
 - **Attribute, not identity.** A service usually needs one fact, that you are over 18, entitled to a
   benefit, or a registered patient, not a complete cradle-to-grave identity. Systems can confirm a

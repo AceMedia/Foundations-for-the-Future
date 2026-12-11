@@ -90,7 +90,7 @@ who are not online. **Recommended.**
 ## The proposals (under the lead option)
 
 1. **Digitise services, without a digital ID.** Make government services simple and online
-   where people want them, using verification at the point of use rather than a single national
+   where people want them, using [verification at the point of use](./point-of-use-verification.md) rather than a single national
    identity that follows people across government. No mandatory digital ID, privacy protected by
    design, data minimised, and guaranteed offline routes so no one is shut out.
 2. **Merge overlapping bodies.** Simplify the map of departments and arm's length bodies so
