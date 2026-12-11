@@ -8,9 +8,9 @@
 > - **The options:** prohibition, laissez-faire legalisation, or regulate, tax by harm, and ring-fence
 >   the revenue.
 > - **Lead option:** **legalise where regulation beats prohibition** (cannabis legal and taxed, other
->   drugs health-led on the Portugal model), **tax by harm**, and **ring-fence receipts into a
->   health-and-care betterment fund.**
-> - **Timeline:** phase regulation and the betterment fund over a parliament.
+>   drugs health-led on the Portugal model), **tax by harm**, with an annual **Betterment Report** that shows
+>   what vice duties raise against what harm services cost (no ring-fence, decision C50).**
+> - **Timeline:** phase regulation and the Betterment Report over a parliament.
 
 Britain's vice policy is stuck between two failed instincts: moral panic and quiet hypocrisy. People drink, smoke, gamble, and use recreational drugs whether politicians approve or not. In hard times especially, many people seek comfort, relief, stimulation, ritual, or escape. Pretending this can be abolished by disapproval does not remove demand. It merely changes who profits and where the harms land.
 
@@ -27,7 +27,8 @@ Vice should be:
 - legal where regulation is possible and prohibition clearly fails;
 - taxed according to likely social harm;
 - sold under strict rules on age, quality, packaging, venue licensing, and advertising;
-- tied to published reinvestment into betterment, not quietly absorbed into general Treasury opacity.
+- reported openly each year against what the harms cost, not quietly absorbed into general Treasury
+  opacity.
 
 The goal is to replace three bad outcomes at once:
 
@@ -53,9 +54,9 @@ to criminals, and captures no tax or standards. The do-nothing baseline.
 **Option 2: Laissez-faire legalisation.** Legalise with light rules. *Pros:* ends criminalisation.
 *Cons:* risks harm and aggressive marketing without standards or dedicated funding.
 
-**Option 3: Regulate, tax by harm, ring-fence *(lead option)*.** Legalise where regulation beats
+**Option 3: Regulate, tax by harm, report openly *(lead option)*.** Legalise where regulation beats
 prohibition, tax according to harm, apply strict rules on age, quality, potency, and advertising, and
-ring-fence receipts into a betterment fund. Cannabis legal and taxed; other drugs health-led on the
+publish an annual Betterment Report of receipts against harm-service spending. Cannabis legal and taxed; other drugs health-led on the
 Portugal model. *Pros:* safer markets, honest funding, and adult freedom. *Cons:* needs careful design
 and public reassurance. **Recommended.**
 
@@ -100,7 +101,13 @@ Reducing prejudice does not mean pretending every vice is harmless. It means rec
 
 ---
 
-## A betterment fund, not a blank cheque
+## A Betterment Report, not a ring-fence
+
+> **Decision C50 (11 December 2026):** the 10–15% earmark is dropped. Vice duties stay in general funds,
+> so no other service loses money to a ring-fence; addiction treatment, mental health and recovery are
+> funded through NHS and public health budgets. What remains is transparency: an annual **Betterment
+> Report** showing what vice duties raised and what harm services cost. The fund design below is kept
+> as a reference for how that spending can be reported and, if fiscal room ever allows, re-introduced.
 
 Revenue from vice taxation should be ring-fenced into a **Health and Care Betterment Fund**, published annually with clear allocations. The purpose is to show the public that this is not a cynical cash grab. It is an offset model: if vice carries costs, vice should help pay for the health and care repair.
 
@@ -118,7 +125,7 @@ Detailed revenue scenarios sit in [../budget/health-and-care-betterment-revenue.
 
 ---
 
-## How the fund should be split
+## How the fund should be split (reference only, superseded by C50)
 
 Ring-fencing only works if the public can see the formula. The fund should therefore be allocated by published rules rather than annual horse-trading inside Whitehall.
 
@@ -383,7 +390,7 @@ Local authorities should therefore be able to:
 
 - approve or refuse premises based on local need and venue density;
 - attach conditions around ventilation, signage, training, and neighbourhood management;
-- receive a predictable local share of Betterment Fund receipts;
+- see a local breakdown in the annual Betterment Report;
 - use those receipts to support treatment, youth provision, street cleaning, culture, and hospitality renewal;
 - publish local outcome reports so residents can see what regulated vice has paid for.
 
@@ -399,7 +406,7 @@ Vice reform should be rolled out in phases. That reduces political panic, gives 
 
 In year one, government should:
 
-- pass the enabling legislation for the Health and Care Betterment Fund;
+- legislate for the annual Betterment Report;
 - create the national licensing rulebook and testing standards;
 - set local authority powers on density, conditions, and venue approval;
 - establish the medical-cannabis access framework with low or zero vice duty for prescribed patients;
@@ -413,7 +420,7 @@ In years two to three, government should:
 
 - implement reformed beer, tobacco, and hospitality rules, including pub relief and local fund allocations;
 - open licensed domestic cultivation and processing routes for cannabis and related medical products;
-- begin local Betterment Fund disbursement with published annual reporting;
+- publish the first Betterment Report, with local breakdowns;
 - pilot tightly regulated adult-use cannabis markets in selected areas before national scale-up;
 - use outcome data to adjust tax rates, potency bands, and licensing conditions.
 
@@ -467,7 +474,7 @@ That is the right balance for a serious country. Freedom without denial. Regulat
 
 1. Which markets should be regulated and taxed, and in what order?
 2. How should tax rates track the social harm of each product?
-3. How should the betterment fund's allocation formula be set and published to keep it honest?
+3. What should the annual Betterment Report show to keep vice taxation honest?
 4. What limits on potency, marketing, and venues best reduce harm while respecting adult freedom?
 
 ---

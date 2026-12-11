@@ -1,5 +1,10 @@
 # Health and Care Betterment Fund Revenue
 
+> **Status (11 December 2026): the earmark is dropped (decision C50).** Vice duties stay in general funds
+> and no ring-fence is counted in the cost register. This file is kept as a reference for the annual
+> Betterment Report and for any future re-introduction if fiscal room allows. The OBR's October 2026
+> forecast puts the 2026/27 receipt base at about £25.2bn.
+
 This appendix separates **earmarked vice-tax receipts** from **service reform savings**.
 
 That distinction matters. If the state chooses to tax regulated vice more honestly and recycle part of the proceeds into health and care, that is a funding decision, not an efficiency saving. It should therefore sit alongside the savings files, not inside them.

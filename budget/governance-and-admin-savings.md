@@ -38,3 +38,10 @@ The £0.6–1.2bn range rests on two levers:
 - **Digital transformation:** moving transactional services online lowers the unit cost of each interaction. Estonia's digital government saves about 2% of GDP a year (see [international-comparisons.md](./international-comparisons.md)); the figure here is a small fraction of that, reflecting partial rollout, strong non-digital fallbacks, and no national digital ID.
 
 Naming specific mergers and a per-transaction cost base is the next refinement.
+
+## Efficiency target (decision C51, 11 December 2026)
+
+Every department is set a target of **1% a year extra efficiency** on top of existing plans, worth
+roughly £4–6bn a year by 2031 (*est.*). Savings count only once audited by the National Audit Office and
+are never banked in advance. Line **S14** in the [cost register](./cost-register.md) shows it separately as
+"if delivered".

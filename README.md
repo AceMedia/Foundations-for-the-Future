@@ -165,15 +165,16 @@ This framework is honest about both sides of the ledger. It generates **savings*
 makes **investments** those savings help fund. It is a reallocation of how Britain spends,
 not a free lunch.
 
-**Taxes, stated plainly.** The overall tax burden is held near today's level, about 38.6% of GDP
-(decision C47). The framework introduces a **1% care contribution** on employees, employers and the
-self-employed (about £19bn a year, ring-fenced to care) and a **1% wealth tax on fortunes over £10m**
-(about £6–9bn, for the Essentials Guarantee), but cuts income tax and National Insurance by the same
-amount, so most people pay no more in total. The property tax replaces council tax and stamp duty,
-capital gains reform closes loopholes rather than raising rates, a road charge replaces fuel duty as it
-falls, and harm-based vice duties are reformed rather than simply raised. Because the total does not
-rise, the commitments have to be paid for by redirecting existing tax and spending: the cost register
-shows a gap of about £30–39bn a year around 2031, so commitments must be scaled or phased to fit.
+**Taxes, stated plainly.** The framework introduces a **1% care contribution** on employees, employers
+and the self-employed (about £19bn a year, ring-fenced to care). That is the one tax rise it asks for,
+taking the overall tax burden to about 39.2% of GDP by 2031, because care is the clearest case for it.
+The **1% wealth tax on fortunes over £10m** (about £6–9bn, for the Essentials Guarantee) is matched by
+equal cuts to income tax and National Insurance, so it shifts tax from work to the very wealthiest
+rather than adding to the total. The property tax replaces council tax and stamp duty, capital gains
+reform closes loopholes rather than raising rates, a road charge replaces fuel duty as it falls, and
+vice duties are reformed by harm, with no ring-fence. The Essentials Guarantee is rolled out region by
+region. Around 2031 the cost register shows the programme from about £14bn to £5bn a year short, or
+close to balance if a 1% a year efficiency target is delivered.
 
 **The fiscal rule.** Every new tax has to show why spending better, cutting waste or a lighter
 alternative cannot do the same job, except that a narrowly targeted tax may fund an essential social
@@ -199,17 +200,16 @@ dementia and end-of-life care guarantee alone is a net cost of around **£5–7b
 (see [social care costings](budget/social-care-and-end-of-life-savings.md)), alongside
 nuclear, water, defence, childcare, and transport commitments still being costed.
 
-**On the revenue side**, regulated vice duties already raise about **£23.9bn a year**.
-Ring-fencing 10–15% of that into a Health and Care Betterment Fund would yield roughly
-**£2.4–3.6bn a year** for health and care, separate from the savings above. That is money moved from
-other uses, not new money, so it needs an offset elsewhere.
+**On the revenue side**, regulated vice duties already raise about **£25bn a year**. They stay in
+general funds (no ring-fence, decision C50), with an annual Betterment Report showing what they raise
+against what the harms cost. The new money comes from the **1% care contribution**, ring-fenced to care,
+and the wealth tax, which is matched by lower taxes on work.
 
-So the honest headline is **£3–6bn of savings plus ~£2.4–3.6bn of earmarked revenue,
-deliberately reinvested** into a larger programme of repair and renewal, with potential bulk and
-local procurement savings on top. It is not self-funding on day one. But looking ahead, as savings
-compound, procurement gains scale, the public asset base builds, and growth widens the tax base, the
-aim is that the investment increasingly pays for itself (an aim, not yet a demonstrated result), and builds a country that costs less to run because less of
-it is broken. Refining all of this is part of the consultation.
+So the honest headline is **£3–6bn of savings** (about £1.9–3.9bn of it cash), a care contribution that
+pays for care, and a programme that is not self-funding today: the cost register shows it about £5–14bn
+a year short around 2031, or near balance if a 1% a year efficiency target is delivered. The aim, not a
+demonstrated result, is that it increasingly pays for itself as prevention works and the economy grows.
+Refining all of this is part of the consultation.
 → *[Full budget analysis](budget/summary-of-savings.md)* ·
 *[The consolidated position](budget/consolidated-position.md)*
 

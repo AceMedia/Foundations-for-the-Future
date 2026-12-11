@@ -65,7 +65,7 @@ This file maps the current documents, shows the strongest cross-links, and sugge
 | Immigration & asylum savings | [budget/immigration-savings.md](./budget/immigration-savings.md) | Asylum-hotel and backlog costs, processing savings, upstream reinvestment | Immigration, defence, courts |
 | International comparisons | [budget/international-comparisons.md](./budget/international-comparisons.md) | Evidence from other countries | Housing, welfare, health, vice, governance |
 | Cost register | [budget/cost-register.md](./budget/cost-register.md) | One ledger: every saving, revenue and cost line with ID, nature (cash, avoided, GVA, transfer), overlaps and confidence | All budget files, README |
-| Adult social care costs | [budget/adult-social-care-costs.md](./budget/adult-social-care-costs.md) | Settlement £8.2bn/yr by 2028/29, about £10–11bn by 2031; 1% care contribution about £18.8–19.3bn (UK-wide), offset by equal cuts to income tax and NI (C47); total care funding table | Adult social care, end-of-life, tax |
+| Adult social care costs | [budget/adult-social-care-costs.md](./budget/adult-social-care-costs.md) | Settlement £8.2bn/yr by 2028/29, about £10–11bn by 2031; 1% care contribution about £18.8–19.3bn (UK-wide), adding to the tax burden (C48); total care funding table | Adult social care, end-of-life, tax |
 | Tax revenue | [budget/tax-revenue.md](./budget/tax-revenue.md) | Property tax at 0.71% replacing council tax and stamp duty; CGT base reform (real gains, no uplift at death), not rate alignment | Tax and fiscal reform, local government |
 | NHS and capital programmes | [budget/nhs-and-capital-programmes.md](./budget/nhs-and-capital-programmes.md) | Government baseline vs Foundations additions: dental service, hospital backlog, roads, crisis cover, courts, disability employment (£3.3–6.5bn) | NHS, transport, energy, courts, disability |
 | Wealth tax | [budget/wealth-tax.md](./budget/wealth-tax.md) | 1% above £10m funding the Essentials Guarantee: about 22,000 payers, £6–8bn/yr after avoidance and flight stress test | Tax and fiscal reform |
@@ -154,10 +154,10 @@ The framework is now a complete first-draft Green Paper: every policy area has a
 
 The highest-leverage items:
 
-1. **Close the remaining gap.** The [cost register](./budget/cost-register.md) and [consolidated position](./budget/consolidated-position.md) now cost every major line; the firm programme is short by about £30–39bn a year around 2031 with the tax burden held flat. Closing it is the top priority under the fiscal rule.
+1. **Close the remaining gap.** The [cost register](./budget/cost-register.md) and [consolidated position](./budget/consolidated-position.md) now cost every major line; the firm programme is short by about £5–14bn a year around 2031, or near balance with the efficiency target. Closing it is the top priority under the fiscal rule.
 2. **Model the Essentials Guarantee with real DWP data.** Household types, earnings taper, rent shortfalls, disability additions and Northern Ireland (see [welfare savings](./budget/welfare-savings.md)).
 3. **Cost the remaining gaps:** assisted dying oversight, legal aid restoration, the northern relocation, recurring SEND reform, care providers' reimbursement and London housing risk. The betterment fund split (40/25/20/15) is settled.
-4. **Phase commitments to fit a flat tax burden** (decision C47): decide which commitments wait.
+4. **Deliver and audit the efficiency target** (C51) and phase the Essentials Guarantee region by region (C49).
 5. **Decisions for consultation** that unblock several chapters: assisted dying, wealth and inheritance tax, the social-care funding model, the aid level, and the voting system.
 
 The strongest budget files (justice, social care, betterment revenue) are the template the thinner ones should reach.

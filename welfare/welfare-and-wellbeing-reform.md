@@ -15,7 +15,8 @@
 >   People keep **£200 a month of flexible money** (single adult, more for families) for whatever makes
 >   life worth living: a streaming subscription, the cinema, treats, a hobby. Today a single adult has
 >   about £86 left once the essentials are paid, and families never end up worse off. PIP stays cash on top.
-> - **Timeline:** pilot in a few areas from year 2, national over a parliament.
+> - **Timeline:** pilot from year 2, then roll out region by region: about half of households by 2031
+>   and full coverage by the mid-2030s, each region's results published before the next (decision C49).
 >
 > *Costings are indicative; the detailed figures live in the budget files.*
 
@@ -158,7 +159,7 @@ as avoided costs, not cash. The working is in [welfare savings](../budget/welfar
 
 - **Years 1-3:** begin redirecting housing support into council housing; pilot direct food provision
   and the well-being budget; replace sanctions with development support.
-- **Years 2-7:** pilot the Essentials Guarantee in a few areas, then roll it out nationally alongside the social housing supply; embed recovery support.
+- **Years 2-7:** pilot the Essentials Guarantee, then roll it out region by region (about half of households by 2031, full by the mid-2030s), alongside the social housing supply; embed recovery support.
 - **Years 7-10:** a welfare system that secures essentials directly and invests in people.
 
 ---

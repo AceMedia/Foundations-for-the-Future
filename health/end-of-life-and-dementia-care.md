@@ -368,6 +368,9 @@ The fund could draw from four sources.
 | Lower delivery costs through public-service rehabilitation | Carefully supervised, non-sensitive work can support food packing, equipment repair, gardens, laundry, logistics, and maintenance | Not a main funding source; should reduce some support costs while building skills |
 | Mature savings from wider repo reforms | Housing, welfare, nutrition, and admin reform reduce downstream pressure | Existing repo estimate: £3-6bn annual steady-state savings |
 
+> **Update (11 December 2026):** the vice-duty earmark is dropped (decision C50). The guarantee is funded
+> by the 1% care contribution; the earmark figures below are kept for reference only.
+
 A modest earmark is meaningful. Ten percent of alcohol, tobacco, and betting/gaming duties would be about **£2.4 billion** on 2025/26 OBR estimates. Fifteen percent would be about **£3.6 billion**, close to the government's previous estimate for restoring the adult social care charging reforms. That does not solve every social care problem, but it shows the scale is not fantasy. *Under the Betterment Fund's 40/25/20/15 rule (settled 11 December 2026), care actually receives 25% of the earmark, about £0.6–0.9bn; the rest of the guarantee is funded by the care contribution (see [adult social care costs](../budget/adult-social-care-costs.md)).*
 
 The funding split could be:
@@ -394,7 +397,7 @@ The direct cost should be shown separately from the repo's existing **£3-6 bill
 The honest fiscal treatment is:
 
 - core reform cost: **TBD**, using the previous £3.7bn charging reform estimate as a scale marker;
-- earmarked vice-tax contribution: about **£0.6–0.9bn**, care's 25% share of a 10–15% earmark under the Betterment Fund rule; the care contribution funds the rest;
+- earmarked vice-tax contribution: **none** (earmark dropped, C50); previously about £0.6–0.9bn, care's 25% share of a 10–15% earmark under the Betterment Fund rule; the care contribution funds the rest;
 - additional future revenue: **TBD** from regulated adult-use markets;
 - wider-system savings: **TBD**, with conservative modelling through the health and welfare savings files.
 

@@ -169,3 +169,12 @@ held near today's 38.6% of GDP, with the care contribution and wealth tax matche
 tax and National Insurance (C47). Because care and the Essentials Guarantee are now funded by redirecting
 existing tax, the firm programme is short by about £30–39bn a year around 2031, and commitments must be
 scaled or phased to fit.
+
+## Addendum: closing the gap (11 December 2026)
+
+Shane chose four levers (C48 to C51): the 1% care contribution adds to the tax burden (about 39.2% of GDP
+by 2031) while only the wealth tax is offset by cuts to income tax and NI; the Essentials Guarantee is
+rolled out region by region (about half of households by 2031); the vice-duty earmark is dropped, with an
+annual Betterment Report instead; and a 1% a year departmental efficiency target is set, counted only once
+audited. The firm programme around 2031 now runs from about £14bn to £5bn short, or from about £10bn short
+to about £1bn spare if the efficiency target is delivered.

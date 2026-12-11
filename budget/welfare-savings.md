@@ -173,6 +173,9 @@ shared commercially. Nobody's support depends on taking part in any optional dat
 
 ### Scoring in the cost register
 
+Rolled out region by region (decision C49), about half of households are covered by 2031, so the 2031
+cost in the register is about half of the full figure: **£4.85–5.35bn**.
+
 Line **C10**: about **£8.5bn a year** core, and **C10a** £1.2–2.2bn for rent shortfalls, pensioner
 opt-in and running costs: **£9.7–10.7bn** in all. Confidence **medium** on rates and caseload, **low** on costs until piloted.
 

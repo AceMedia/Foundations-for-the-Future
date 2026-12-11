@@ -35,6 +35,9 @@ to care, not general spending, and sits outside the savings above. It is a **tra
 fund other services today, so the earmark needs an offset. Under the Fund's 40/25/20/15 allocation
 rule, social care and end-of-life dignity receive 25%, about **£0.6–0.9bn**, not the whole earmark.
 
+> **Superseded (11 December 2026):** the earmark is dropped (decision C50); vice duties stay in general
+> funds and care is funded by its own 1% contribution.
+
 ## 3. Potential procurement savings (indicative, not banked)
 
 Beyond the headline savings, the framework's shift to **bulk and local procurement** could free further
@@ -70,7 +73,7 @@ These are deliberate commitments. Figures are indicative and several overlap.
 
 | Commitment | Type | Indicative cost | Notes |
 |---|---|---|---|
-| Dementia and end-of-life care guarantee | Recurring | **~£5–7bn/yr** net | Part-funded by the vice earmark; the residual falls on taxation (see [social care costings](./social-care-and-end-of-life-savings.md)) |
+| Dementia and end-of-life care guarantee | Recurring | **~£5–7bn/yr** net | Funded by the 1% care contribution (the vice earmark is dropped, C50) |
 | Adult social care settlement (hybrid) | Recurring | **£8.2bn/yr** by 2028/29, about £10–11bn by 2031 (demand, fair fees, Band 3 pay) | With the cap and dementia guarantee, £13.4–15.6bn in all, funded by a 1% care contribution (about £18.8–19.3bn UK-wide, England's share about £15.8–16.2bn, protecting the smallest employers) and the vice earmark, which roughly covers England's care in 2031 (see [adult social care costs](./adult-social-care-costs.md)) |
 | Defence | Recurring | Government baseline: about £54bn rising to almost £80bn a year by 2029 (Defence Investment Plan); the NATO 3.5% pledge by 2035 needs about £25bn a year more | This is government policy, not a Foundations addition; the framework's capability plan works within it (see [defence](../defence/defence-and-aid-resilience.md)) |
 | NHS front line and waits | Recurring + capital | Government baseline £212.3bn day-to-day and £13.9bn capital (2026/27); Foundations adds £2.1–4.2bn at full cost (dental service, hospital backlog, crisis cover), phased with a balance gate | Waiting-list path to 92% held within the baseline; see [NHS and capital programmes](./nhs-and-capital-programmes.md) |
@@ -84,10 +87,11 @@ These are deliberate commitments. Figures are indicative and several overlap.
 
 The full line-by-line table is in the [cost register](./cost-register.md); this is the summary.
 
-- **Firm programme, around 2031: a shortfall of about £30bn to £39bn a year**, because the overall tax
-  burden is held near today's 38.6% of GDP (decision C47): the care contribution and the wealth tax are
-  matched by equal cuts to income tax and National Insurance, so care and the Essentials Guarantee are
-  funded by redirecting existing tax rather than adding to it. Only money genuinely
+- **Firm programme, around 2031:** from about **£14bn short to about £5bn short**, or from about **£10bn
+  short to about £1bn spare** if the 1% a year efficiency target is delivered (decisions C48 to C51). The
+  care contribution adds to the tax burden (about 39.2% of GDP); the wealth tax is offset by equal cuts
+  to income tax and NI; the Essentials Guarantee is phased in region by region; the vice earmark is
+  dropped. Only money genuinely
   available to spend is counted: ring-fenced care money stays with care, the wealth tax is counted at
   its prudent low end (£6.2bn), and overlapping savings are counted once.
 - **The drivers:** the Essentials Guarantee (about £9.7–10.7bn a year, modelled on DWP data with

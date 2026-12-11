@@ -13,11 +13,11 @@
 > - **Funding (decided 11 December 2026, raised to 1% the same day):** a **1% care contribution each on
 >   employees, employers and the self-employed**, with the smallest employers protected, raising about
 >   **£18.8–19.3bn** UK-wide in 2028/29 on HMRC's figures, of which England's share (about 84%, *est.*)
->   is £15.8–16.2bn, plus £0.6–0.9bn from the vice earmark. That covers England's care in 2028/29 and
->   roughly covers it in 2031 (from a £1.2bn gap to a £2.9bn surplus). A full net Exchequer costing is still
+>   is £15.8–16.2bn. That covers England's care in 2028/29 and roughly covers it in 2031 (from a £1.8bn
+>   gap to a £2.0bn surplus). It adds to the tax burden (decision C48). A full net Exchequer costing is still
 >   needed.
-> - **By 2031 it roughly covers care:** England's share of the 1% contribution plus the earmark gives
->   £17.8–18.5bn against £15.6–19.0bn of cost (section 5a).
+> - **By 2031 it roughly covers care:** England's share of the 1% contribution gives
+>   £17.2–17.6bn against £15.6–19.0bn of cost (section 5a).
 > - **Ownership:** the cap is policy in the adult social care chapter and costed once, in the
 >   social care and end-of-life file. This annex does not count it again.
 
@@ -100,15 +100,15 @@ route; they still contribute through the means test above the cap and through ge
 | Source | 2028/29, £bn/yr |
 |---|---:|
 | 1% care contribution (R06), after small-employer protection, before knock-on effects: UK-wide 18.8–19.3, **England share (84%, est.)** | 15.8–16.2 |
-| Vice earmark, care share under 40/25/20/15 (R01) | 0.6–0.9 |
-| **Total available for England's care** | **16.4–17.1** |
+| Vice earmark (dropped, decision C50) | 0 |
+| **Total available for England's care** | **15.8–16.2** |
 | Care spending (C01 plus C02) | 13.4–15.6 |
-| **Surplus in 2028/29, kept ring-fenced to care** | **0.8–3.7** |
+| **Surplus in 2028/29, kept ring-fenced to care** | **0.2–2.8** |
 
-Under decision C47 the contribution is matched by equal cuts to income tax and National Insurance, so
-this money is redirected from existing taxes rather than added to the overall burden.
+Under decision C48 the care contribution **adds** to the tax burden (about 39.2% of GDP by 2031); it is
+the one tax rise the framework asks for.
 
-At the low end of the cost range the contribution and earmark could exceed the need by up to £3.7bn; that
+At the low end of the cost range the contribution and earmark could exceed the need by up to £2.8bn; that
 surplus stays ring-fenced to care (improving access towards the Health Foundation's higher scenario)
 or the rate is trimmed. General taxation covers any residual, and the new revenue from the wealth tax and capital gains reform
 is committed to the framework's commitments first (see [tax revenue](./tax-revenue.md)).
@@ -118,9 +118,9 @@ is committed to the framework's commitments first (see [tax revenue](./tax-reven
 By about 2031 the settlement grows to about **£10–11bn** and the cap and dementia guarantee to about
 **£5.6–8.0bn**. The 1% contribution grows with earnings to about £20.5–21.0bn UK-wide. It is a UK-wide
 tax while this model is England's care, so England's share is about 84% (*est.*), **£17.2–17.6bn**, with
-the rest going to the devolved governments for their own care. With care's £0.6–0.9bn share of the vice
-earmark, England's care money is **£17.8–18.5bn against £15.6–19.0bn of cost**: between a £1.2bn gap and
-a £2.9bn surplus. Still to cost: reimbursing care providers' own contributions through fees, and the
+the rest going to the devolved governments for their own care. With the vice earmark dropped (C50),
+England's care money is **£17.2–17.6bn against £15.6–19.0bn of cost**: between a £1.8bn gap and a
+£2.0bn surplus. Still to cost: reimbursing care providers' own contributions through fees, and the
 knock-on fall in other tax receipts that HMRC warns of. Any surplus stays ring-fenced to care.
 
 ## 6. Offsets, counted cautiously

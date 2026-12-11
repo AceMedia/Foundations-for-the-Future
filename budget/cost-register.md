@@ -37,7 +37,8 @@ checked independently.
 | S11 | Reoffending and prison churn | S | Avoided (prison places) | New | TBD | TBD | SKILLS | L | [justice-savings](./justice-savings.md) |
 | S12 | Bulk food procurement | S | Cash, if delivered | New | 0.5 | 0.7 | FOOD, PROCURE | L | [consolidated-position](./consolidated-position.md) |
 | S13 | Public procurement consolidation | S | Cash, if delivered | New | 0.1 | 0.3 | PROCURE | L | [governance-and-admin-savings](./governance-and-admin-savings.md) |
-| R01 | Vice duty earmark (10–15% of existing receipts) | R | **Transfer** | Govt receipts | 2.4 | 3.6 | VICE | M | [health-and-care-betterment-revenue](./health-and-care-betterment-revenue.md) |
+| R01 | ~~Vice duty earmark~~ dropped (C50): vice duties stay in general funds | R | n/a | Govt receipts | 0 | 0 | VICE | M | [health-and-care-betterment-revenue](./health-and-care-betterment-revenue.md) |
+| S14 | Efficiency target, 1% a year across departments (C51), counted only once audited | S | Cash, if delivered | New | 4.0 | 6.0 | PROCURE, WELFARE-ADMIN | L | [governance-and-admin-savings](./governance-and-admin-savings.md) |
 | R03 | Annual wealth tax, 1% above £10m, **funding the Essentials Guarantee** (decided 11 Dec 2026) | R | Cash, uncertain (avoidance, valuation, flight) | New | 6.2 | 8.8 | WELFARE | L | [wealth-tax](./wealth-tax.md) |
 | R04 | CGT base reform: real gains only, end uplift at death, cut reliefs | R | Not yet costed | New | 0 | 0 | – | L | [tax-revenue](./tax-revenue.md) |
 | R05 | Proportional property tax replacing council tax and residential SDLT | R | Neutral by design (0.71%) | New | 0 | 0 | – | M | [tax-revenue](./tax-revenue.md) |
@@ -119,28 +120,29 @@ with care, the wealth tax is counted at its prudent low end, and lines that over
 | Firm lines | Low | High |
 |---|---:|---:|
 | Cashable savings (S01, S06, S09); S02 excluded because private renters are not rehoused by 2031 | +1.8 | +3.35 |
-| Immigration (S10), net of the part that only shifts the aid budget | +0.5 | +1.5 |
+| Immigration (S10), net of dynamic tax; aid overlap not yet separately modelled | +0.5 | +1.5 |
 | Procurement (S12, S13): counted inside the Essentials Guarantee's bulk prices, not again here | 0 | 0 |
-| **Care block, England** (see note; any surplus stays with care; worst case aligned with the higher earmark) | **−0.9** | **0** |
-| Vice earmark (R01): the whole £2.4–3.6bn leaves existing general funds, including care's share | −3.6 | −2.4 |
+| **Care block, England**: 1% care contribution, England share, against care costs (any surplus stays with care) | **−1.8** | **0** |
 | Housing: net cost of homes to end temporary accommodation (C05, 2031) | −1.9 | −1.9 |
-| Essentials Guarantee (C10, C10a) | −10.7 | −9.7 |
-| Wealth tax (R03), prudent low end only (upside of up to £2.6bn not spent until receipts are known) | +6.2 | +6.2 |
-| **Tax-neutral offset (C47): income tax and NI cut to match the wealth tax** | **−6.2** | **−6.2** |
-| **Tax-neutral offset (C47): income tax and NI cut to match England's share of the care contribution** (devolved share funds devolved care, outside this ledger) | **−17.6** | **−17.2** |
-| Disability and carer amounts protected from the taper (C46) | −0.6 | −0.3 |
+| Essentials Guarantee (C10, C10a), **phased: about half of households by 2031** (C49) | −5.35 | −4.85 |
+| Disability and carer amounts protected from the taper (C46), at full coverage | −0.6 | −0.3 |
+| Wealth tax (R03), prudent low end only | +6.2 | +6.2 |
+| Tax-neutral offset for the wealth tax only (C48): income tax and NI cut to match | −6.2 | −6.2 |
 | NHS front line and capital additions (C11 to C16), phased | −4.3 | −2.2 |
 | Education for the age of AI (C18) | −0.5 | −0.2 |
 | Childcare choice (C19) | −1.5 | −0.5 |
-| **Net additional cash available (firm lines)** | **−39.3** | **−29.55** |
+| **Net additional cash available (firm lines)** | **−13.65** | **−5.1** |
+| Efficiency target (C51), 1% a year across departments, *only if delivered and audited* | +4.0 | +6.0 |
+| **Net position if the efficiency target is delivered** | **−9.65** | **+0.9** |
+
+The vice earmark (R01) no longer appears: vice duties stay in general funds (decision C50).
 
 **Care block note.** By 2031 the care settlement rises to about £10–11bn and the cap and dementia
-guarantee to about £5.6–8.0bn. The 1% contribution raises about £18.8–19.3bn UK-wide in 2028/29 after the
-small-employer allowance (HMRC components £19.765bn less £0.5–1bn), growing to about £20.5–21.0bn by 2031,
-of which England's share (about 84%, *est.*) is £17.2–17.6bn. With care's £0.6–0.9bn earmark share,
-England's care money is £17.8–18.5bn against £15.6–19.0bn of cost: from a £1.2bn gap to a £2.9bn surplus,
-which stays ring-fenced to care. Reimbursing care providers' own contributions through fees is still to
-be costed, and HMRC warns employer contributions also reduce other tax receipts.
+guarantee to about £5.6–8.0bn: £15.6–19.0bn in all. The 1% contribution raises about £20.5–21.0bn
+UK-wide by then, of which England's share (about 84%, *est.*) is £17.2–17.6bn. With the vice earmark
+dropped (C50), England's care money is £17.2–17.6bn against £15.6–19.0bn of cost: from a £1.8bn gap to a
+£2.0bn surplus, which stays ring-fenced to care. The care contribution **adds** to the tax burden
+(C48), taking it to about 39.2% of GDP.
 
 | One-off, not in the annual totals | £bn |
 |---|---:|
@@ -155,15 +157,13 @@ be costed, and HMRC warns employer contributions also reduce other tax receipts.
 | CGT base reform (R04) | not yet costed (revenue) |
 | Student loan reform (C17), gated by decision C42 | −1.0 to −2.0 |
 
-**Reading it.** Shane decided (C47) to hold the overall tax burden near today's level, about 38.6% of GDP.
-The care contribution and wealth tax still go ahead, but income tax and National Insurance are cut by
-the same amount, so their money is in effect redirected from existing taxes. On that basis the firm
-programme is **short by about £30bn to £39bn a year around 2031**. Care and the Essentials Guarantee are
-the framework's priorities, but at this size the commitments must be scaled or phased to fit: the
-largest are the Essentials Guarantee (£9.7–10.7bn), care (£15.6–19.0bn by 2031, now funded from existing
-taxes), the NHS and capital additions (£2.2–4.3bn) and the vice earmark (£2.4–3.6bn). Which commitments
-wait is the next decision for Shane. Still to cost: assisted dying oversight, legal aid, the northern
-relocation, recurring SEND reform, care providers' reimbursement and London housing risk.
+**Reading it.** After decisions C48 to C51, the firm programme around 2031 runs from **about £14bn short
+to about £5bn short**, or from **about £10bn short to about £1bn spare** if the efficiency target is
+delivered. The care contribution adds to the tax burden (about 39.2% of GDP); the wealth tax is offset by
+equal cuts to income tax and NI; the Essentials Guarantee reaches about half of households by 2031; and
+the vice earmark is dropped. Phased NHS steps, conditional aid, a BBC grant, more housing and student
+loan reform still wait for a positive balance. Still to cost: assisted dying oversight, legal aid, the
+northern relocation, recurring SEND reform, care providers' reimbursement and London housing risk.
 
 ## Still to do
 

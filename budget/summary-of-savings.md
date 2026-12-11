@@ -31,7 +31,10 @@ This file consolidates **headline, order‑of‑magnitude savings** implied by p
 
 ---
 
-## The net position: savings, spending, and earmarked revenue
+## The net position: savings, spending, and revenue
+
+> **Update (11 December 2026):** the vice-duty earmark has been dropped (decision C50); vice duties stay
+> in general funds. The current net position is in the [cost register](./cost-register.md).
 
 This framework is not a pure savings exercise, and the table above is only one side of the ledger. To be honest about the whole picture:
 

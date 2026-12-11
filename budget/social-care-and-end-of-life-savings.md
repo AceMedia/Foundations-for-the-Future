@@ -256,6 +256,10 @@ Illustrative annual costings:
 
 ## Funding scenarios
 
+> **Update (11 December 2026):** the vice-duty earmark is dropped (decision C50). The guarantee is funded
+> by the 1% care contribution (see [adult social care costs](./adult-social-care-costs.md)); the earmark
+> scenarios below are kept for reference only.
+
 Existing vice duties provide a plausible partial funding stream if a share is visibly earmarked for health and care. In this framework, vice-tax receipts should go first to a **Health and Care Betterment Fund** rather than being split with defence or general resilience.
 
 OBR 2025/26 forecasts used in the policy chapter:

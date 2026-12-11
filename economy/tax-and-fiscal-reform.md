@@ -122,11 +122,12 @@ are in [tax revenue](../budget/tax-revenue.md).
 
 ## Costs and benefits
 
-The total tax take does not rise (decision C47): the 1% care contribution (about £19bn a year,
-ring-fenced to care) and the 1% wealth tax on fortunes over £10m (about £6–9bn, for the Essentials
-Guarantee) are matched by equal cuts to income tax and National Insurance. That makes the system fairer
-and more visible (people can see what pays for care) without raising the overall burden, but it means
-the commitments are funded by redirecting existing tax, not new money. The rest of the package (the
+The care contribution is the one tax rise the framework asks for (decision C48): 1% on employees,
+employers and the self-employed (about £19bn a year, ring-fenced to care), taking the overall burden to
+about 39.2% of GDP by 2031, because care for older and disabled people is the clearest case there is.
+The 1% wealth tax on fortunes over £10m (about £6–9bn, for the Essentials Guarantee) is matched by equal
+cuts to income tax and National Insurance, so it moves tax from work to the very wealthiest without
+raising the total. The rest of the package (the
 property tax, capital gains base reform, the road charge) rebalances rather than raises. The gains are a
 system that rewards work, treats property honestly, supports the high street, and is simpler to
 comply with. Detailed revenue and distributional modelling belongs in the budget files
