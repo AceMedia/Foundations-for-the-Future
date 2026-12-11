@@ -14,6 +14,8 @@
 >   and the self-employed**, with the smallest employers protected, raising about **£14.8bn** before
 >   that protection and before knock-on effects on wages and profits (HMRC's 2028/29 figures), plus
 >   £0.6–0.9bn from the vice earmark. A full net Exchequer costing is still needed.
+> - **By 2031 it falls short:** as care costs grow, the 0.75% contribution (England's share) leaves a
+>   gap of about £1.6–5.8bn a year (section 5a).
 > - **Ownership:** the cap is policy in the adult social care chapter and costed once, in the
 >   social care and end-of-life file. This annex does not count it again.
 
@@ -93,15 +95,25 @@ route; they still contribute through the means test above the cap and through ge
 
 | Source | 2028/29, £bn/yr |
 |---|---:|
-| 0.75% care contribution (R06), after small-employer protection, before knock-on effects | 13.8–14.8 |
+| 0.75% care contribution (R06), after small-employer protection, before knock-on effects | 13.8–14.3 |
 | Vice earmark, care share under 40/25/20/15 (R01) | 0.6–0.9 |
-| General taxation (residual; negative means a surplus), before knock-on effects | −2.3 to +1.2 |
+| General taxation (residual; negative means a surplus), before knock-on effects | −1.8 to +1.2 |
 | **Total** | **13.4–15.6** |
 
 At the low end of the cost range the contribution and earmark could exceed the need by up to £2.3bn; that
 surplus stays ring-fenced to care (improving access towards the Health Foundation's higher scenario)
 or the rate is trimmed. General taxation covers any residual, and the new revenue from the wealth tax and capital gains reform
 is committed to the framework's commitments first (see [tax revenue](./tax-revenue.md)).
+
+## 5a. By 2031 the contribution falls short (second review, 11 December 2026)
+
+The table above is for 2028/29. By about 2031 the settlement grows to about **£10–11bn** as demand rises
+and the cap and dementia guarantee to about **£5.6–8.0bn**. The contribution grows with earnings to about
+£15.0–15.6bn UK-wide, but it is a UK-wide tax while this model is England's care: England's share is
+about 84% (*est.*), **£12.6–13.1bn**, with the rest going to the devolved governments for their own care.
+With care's £0.6–0.9bn share of the vice earmark, England's care money is £13.2–14.0bn against
+£15.6–19.0bn of cost: a **shortfall of £1.6–5.8bn a year**. At 0.75% the contribution covers care in
+2028/29 but not by the early 2030s. Any surplus in early years stays ring-fenced to care.
 
 ## 6. Offsets, counted cautiously
 

@@ -135,7 +135,8 @@ delivery, and building on the tenant security already delivered by the Renters' 
 
 1. **Rent paid direct under the Essentials Guarantee.** For households on working-age benefits, rent
    and council tax are paid straight to the landlord and council, so arrears and evictions for unpaid
-   rent end (see [welfare](../welfare/welfare-and-wellbeing-reform.md)).
+   rent become rare (disputes, rents above the housing element and payment failures still need a quick
+   fix route) (see [welfare](../welfare/welfare-and-wellbeing-reform.md)).
 2. **Build the right homes, beautifully.** Fund councils and housing associations to deliver
    mixed-tenure, mixed-income communities on the Vienna model, avoiding concentrated
    deprivation. Require high standards of safety, insulation, and design: attractive,

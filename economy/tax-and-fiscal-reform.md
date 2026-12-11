@@ -75,8 +75,8 @@ pro-growth, simple. *Cons:* hard to fund without deep spending cuts, and does no
 work-versus-wealth imbalance.
 
 **Option 3: Rebalance off work, onto wealth and property *(lead option)*.** Lower the taxes on
-earnings, replace council tax with a proportional property tax, reform business rates, and move
-capital gains closer to income-tax rates, all within a simpler system. *Pros:* fairer, more
+earnings, replace council tax with a proportional property tax, reform business rates, and reform the
+capital gains base (real gains only, no tax-free uplift at death), all within a simpler system. *Pros:* fairer, more
 pro-work, less distorting, and it modernises a frozen system. *Cons:* property tax reform
 creates winners and losers and must be phased carefully. **Recommended.**
 
@@ -104,8 +104,8 @@ creates winners and losers and must be phased carefully. **Recommended.**
 £10 million (about 22,000 people) raises roughly **£6.2–8.8bn a year** on Wealth Tax Commission
 modelling. The Commission itself preferred reforming existing wealth-related taxes to a permanent
 annual wealth tax, because of repeated valuations, illiquid assets and the risk that people and capital
-leave, and this framework does not pretend otherwise. It passes the fiscal rule here because it pays
-for something specific that efficiency alone cannot: the Essentials Guarantee, which gives people on
+leave, and this framework does not pretend otherwise. It is an explicit priority choice under the fiscal rule (decision C36): it pays
+for something specific that efficiency alone cannot, the Essentials Guarantee, which gives people on
 benefits secure essentials and £200 a month of free money (decided 11 December 2026). It falls only on
 the very wealthiest, never on ordinary homes, farms or small businesses, and the design safeguards in
 [wealth tax](../budget/wealth-tax.md) apply. Inheritance tax is left broadly as it is.

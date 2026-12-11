@@ -417,7 +417,7 @@ The end of life should be a chapter of dignity, not a financial extraction proce
 
 *Checked 11 December 2026. These update the evidence; they do not change the lead option. See the [legal delta register](../implementation/legal-delta-register.md).*
 
-- A new assisted dying bill, the **Terminally Ill Adults (End of Life) Bill**, is a ballot private members' bill at Commons 2nd reading in the 2026–27 session (England and Wales). It is not law. This framework has not yet taken a position (see issue #32); Scotland and Wales positions are to verify.[^dev-tiab]
+- A new assisted dying bill, the **Terminally Ill Adults (End of Life) Bill**, is a ballot private members' bill at Commons 2nd reading in the 2026–27 session (England and Wales). It is not law. This framework supports assisted dying with safeguards (see the section below and issue #32); Scotland and Wales positions are to verify.[^dev-tiab]
 - Care worker pay talks (from 2027, pay from April 2028) and the Casey commission (2027) bear on the workforce proposals here.[^dev-carepay]
 
 ---

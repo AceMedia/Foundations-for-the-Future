@@ -60,55 +60,74 @@ The cost of the direct-provision model itself (procuring homes, food and energy 
 
 ---
 
-## The Essentials Guarantee: cost model (December 2026)
+## The Essentials Guarantee: cost model (December 2026, rebuilt after review)
 
-*Built for issue #29 and revised 11 December 2026 to Shane's design: the state handles the essentials
-in bulk; people keep £200 a month of free money (single adult). Indicative; test inputs are marked.*
+*Built for issue #29 to Shane's design (decisions C33, C36, C37): the state handles the essentials,
+bought in bulk, and people keep more genuinely free money than they have left today. Indicative; every
+figure marked *est.* is an estimate to replace with DWP household data.*
 
-### A single adult on Universal Credit, per month
+### The rule
 
-| | Today | Essentials Guarantee |
-|---|---:|---:|
-| Standard allowance | £425 | |
-| Rent (example) | paid by housing element (about £400) | paid direct |
-| Food and drink at home | £146 from the allowance | provided |
-| Energy (typical single home, *estimate*) | £108 | provided, metered social tariff |
-| Water | £40 | provided |
-| Household basics (*estimate*) | £20 | provided |
-| Phone and broadband (*estimate*) | £25 | provided, social tariff |
-| **Free money left** | **about £86** (£425 − £339) | **£200** |
+- Rent, council tax, energy, water, food and household basics, phone and broadband are handled.
+- Free money is **£200 a month for a single adult, £100 for a second adult and £50 per child**, and
+  **never less than what the household has left today plus the bulk-buying saving**, so no household
+  is worse off.
+- A further 10% of the essentials' value is allowed for **adequacy**: households that under-heat or
+  under-eat today get enough.
 
-Sources: allowance £424.90 (DWP rates 2026/27),[^uc] food £33.63 a person a week (Defra Family
-Food).[^food] Energy, basics and phone are estimates to replace with Ofgem and ONS data.
+### By household type, per month
 
-### What it costs the state
+| Household (share of UC caseload, *est.*) | UC allowance and child elements | Essentials at shop prices | Left today | Free money under the guarantee | Better off by | Extra cost to the state |
+|---|---:|---:|---:|---:|---:|---:|
+| Single adult (55%) | £425 | £339 | **£86** | **£200** | £114 | £117 |
+| Couple, no children (5%) | £667 *est.* | £543 | £124 | £300 | £176 | £181 |
+| Lone parent, two children (25%) | £1,025 *est.* | £660 | £365 | £419 | £55 | £61 |
+| Couple, two children (15%) | £1,267 *est.* | £806 | £461 | £525 | £64 | £74 |
 
-| Per single adult per month | £ |
-|---|---:|
-| Essentials at shop prices (excluding rent) | 339 |
-| Bought in bulk: food 15% cheaper plus 10% logistics, energy 10% cheaper, basics 15% cheaper, social tariffs *(test inputs)* | about 311 |
-| Free money | 200 |
-| **Total paid out** (excluding rent) | **about 511** |
-| Today's standard allowance | 425 |
-| **Extra cost** | **about 86** |
+Inputs: single allowance £424.90 (DWP 2026/27);[^uc] food £33.63 a person a week (Defra), children at
+70% *est.*;[^food] energy £1,300 (single), £1,700 (couple) *est.*, £2,166 (family, Ofgem typical);[^cap]
+water £40–50, basics £20–40, phone and broadband £25–40 *est.*; child element about £300 a month *est.*;
+couple allowance £667 *est.* Bulk prices: food 15% below retail plus 10% logistics, energy 10% below,
+basics 15% below, phone and broadband 20% below on social tariffs (*test inputs*).
 
-Across about **6.6 million** Universal Credit households, the extra cost is roughly **£6.8bn a year**.
-This scales a single-adult example to every household, so it is a rough order of magnitude; families,
-couples and the self-employed need their own rows. Each £10 a month of free money is about £0.8bn a
-year; at £114 a month (the bulk saving passed back with no extra free money) the guarantee is roughly
-cost-neutral.
+### National cost
 
-### Stopping consumption from rising without limit
+Weighted across about **6.6 million** Universal Credit households, the guarantee costs about **£7.9bn a
+year** more than today (up from the £6.8bn first estimated, which scaled a single adult to everyone and
+left out the adequacy allowance).
 
-- **Energy:** a metered annual allowance sized to the household and home, with use above it billed
-  normally from free money.
-- **Food and basics:** a weekly allowance chosen from a range, not unlimited supply.
-- **Housing:** rent covered for a suitable home, not any home.
-- **Protection:** tailored provision for disability, medical needs, carers and cold homes, with appeal.
+What this still leaves out, to be modelled:
+- **Working households** (around a third of the caseload) get less UC; their essentials are covered and
+  withdrawn gradually as earnings rise, so work always pays. The net cost depends on that taper.
+- **Housing shortfalls** where rent is above the housing element.
+- **Pension Credit households** that opt in: at about 30% take-up of roughly 1.4 million households and
+  a similar gain, roughly **£0.4–0.6bn** a year *est.*
+- **Set-up and running costs** of the delivery system: *est.* £0.3–0.6bn a year once running.
+
+### Delivery: the hybrid model (decided 11 December 2026)
+
+The government buys in bulk, but people **collect from ordinary shops and supermarkets using a credit
+on a normal-looking card**, choosing from a wide range, with **home delivery** for remote, disabled and
+housebound households. There is no separate "benefits shop". Energy and phone run through social
+tariffs on people's existing accounts; rent and council tax are paid direct.
+
+### Safeguards
+
+| Risk | Safeguard |
+|---|---|
+| Dignity and choice | Ordinary shops, wide range, card that looks like any other, private eligibility checks |
+| Rural access | Delivery or a retail credit usable locally |
+| Supplier capture | Competitive regional contracts, published prices benchmarked independently, more than one supplier per area |
+| Fraud and error | Supplier claims reconciled, proportionate checks, independent audit, accessible appeals |
+| Work incentives | Guarantee withdrawn gradually as earnings rise; nobody loses it all on starting work |
+| Domestic abuse | Each adult gets their own free money; confidential alternative arrangements |
+| Delivery failure | Immediate cash replacement if an essential cannot be supplied |
+| What "free money" has to cover | Clothing, travel and personal items still come from free money, so the amounts are set with that in mind and reviewed yearly |
 
 ### Scoring in the cost register
 
-Line **C10**: about £6.8bn/yr at £200 a month, confidence **low** until piloted.
+Line **C10**: about **£7.9bn a year**, plus about £0.4–0.6bn for pensioners who opt in and £0.3–0.6bn
+running costs. Confidence **low** until piloted.
 
 [^cap]: Ofgem (November 2026), *Energy price cap to rise by 26% from January 2027*. https://www.ofgem.gov.uk/press-release/energy-price-cap-rise-26-january-2027
 [^food]: Defra (2026), *Family Food FYE 2025*. https://www.gov.uk/government/statistics/family-food-fye-2025/family-food-fye-2025

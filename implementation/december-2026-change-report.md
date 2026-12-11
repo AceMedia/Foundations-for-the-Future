@@ -119,3 +119,17 @@ A single adult goes from about £111 a month left after essentials to £200. Cos
 (roughly cost-neutral at about £114). Carried through welfare, disability, pensions, bulk food, energy,
 housing, README, map, cost register and consolidated position; the firm programme now shows a
 £3–11bn a year shortfall to be closed under the fiscal rule.
+
+## Addendum: second Codex review (11 December 2026)
+
+Codex re-reviewed 748ab08..7547ee6. Its arithmetic checks passed; it found that several figures
+overstated affordability. Fixed: the "left today" figure is £86, not £111 (phone and broadband were
+omitted); the Essentials Guarantee is now modelled by household type with no household worse off and
+an adequacy allowance (about £7.9bn, £8.6–9.1bn with pensioner opt-in and running costs); care costs use
+2031 levels and England's share of the UK-wide contribution, showing a £1.6–5.8bn shortfall by then;
+ring-fenced care money, the immigration and aid overlap, procurement inside the guarantee, private-renter
+housing savings and the wealth tax upside are no longer counted as spendable; student loan reform,
+childcare choice, AI education and the SEND write-off are now costed. Contradictions fixed in the tax,
+end-of-life, welfare, housing chapters and the map. The README now states the new taxes plainly.
+Result: the firm programme is short by about £7–19bn a year around 2031. Decisions C36 (Essentials
+Guarantee as a priority funded by the wealth tax) and C37 (hybrid delivery) recorded.

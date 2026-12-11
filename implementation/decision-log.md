@@ -69,6 +69,11 @@ Owner decisions on open editorial and policy choices, with the chapters they aff
 
 | C35 | **Phase the NHS and capital additions**: dental service from 2028 to full coverage by about 2035; hospital repair backlog over 15 years, high-risk first; roads at half pace until 2031; each step only when the cost register shows the firm programme in balance. Crisis cover, courts and the Disability Employment Guarantee are not phased | nhs-and-capital-programmes, cost-register, consolidated-position |
 
+| C36 | **The Essentials Guarantee is a core priority**, and the 1% wealth tax on fortunes over £10m is the chosen way to fund it. Recorded as an explicit choice under the fiscal rule (C24), with alternatives to be shown in consultation | tax-and-fiscal-reform, wealth-tax, welfare |
+| C37 | **Hybrid delivery** for the Essentials Guarantee: government buys in bulk; people collect from ordinary shops with a credit on a normal-looking card, with home delivery for remote, disabled and housebound households; no separate benefits shop | welfare, welfare-savings, bulk-food-procurement |
+| C33a | Essentials Guarantee free money set as £200 first adult, £100 second adult, £50 per child, **never less than what the household has left today plus the bulk saving**, so no household is worse off (from modelling by household type after the second review) | welfare, welfare-savings |
+
 ## Still open
+- **The gap after the second review:** the firm programme is short by about £7–19bn a year around 2031 (cost register). Needs Shane's choice of how to close it.
 - Pace of aid restoration against other spending (modelled at 0.1 points a year from 2028; about £14.6bn/yr extra by 2031).
 - BBC trigger levels, local radio revenue share and live sport rules.

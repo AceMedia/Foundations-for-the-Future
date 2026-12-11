@@ -14,7 +14,7 @@
 >   broadband), buying them in bulk more cheaply than any household can, and passes the saving back.
 >   People keep **£200 a month of free money** (single adult, more for families) for whatever makes
 >   life worth living: a streaming subscription, the cinema, treats, a hobby. Today a single adult has
->   about £111 left once the essentials are paid. PIP stays cash on top.
+>   about £86 left once the essentials are paid, and families never end up worse off. PIP stays cash on top.
 > - **Timeline:** pilot in a few areas from year 2, national over a parliament.
 >
 > *Costings are indicative; the detailed figures live in the budget files.*
@@ -38,8 +38,9 @@ and cold homes cost lives and around £1.3 billion a year in NHS treatment.[^col
 **Hunger has become normal.** The Trussell Trust handed out 2.99 million emergency food parcels in
 2022/23, more than double 2015/16, in a wealthy country.[^food]
 
-**Sanctions cost more than they save.** Punitive work-capability assessments and sanction regimes
-have been found to cost more to administer than they save, while harming mental health.[^sanctions]
+**Sanctions are not shown to work.** The National Audit Office found that the government did not know
+whether benefit sanctions achieved their aims or what their overall fiscal effect was, while there is
+evidence they harm mental health.[^sanctions]
 
 **The do-nothing baseline.** Leave this and the money keeps subsidising landlords and crisis
 services, people stay insecure, and the state pays repeatedly for failure it could have prevented.
@@ -106,8 +107,9 @@ about £6.8bn a year at £200 of free money. **Recommended** (decided 11 Decembe
    Pensioners on Pension Credit can choose to join; the state pension stays cash.
 3. **£200 a month of free money.** On top of the essentials, a single adult keeps £200 a month (scaled
    up for couples and children) to spend however they like. It is never reduced by sanctions or debt
-   deductions. Today a single adult on Universal Credit has about £111 a month left once the essentials
-   are paid; under the guarantee they have £200 and the essentials are secure. Disability extra-cost
+   deductions. Today a single adult on Universal Credit has about £86 a month left once the essentials
+   are paid; under the guarantee they have £200, and no household ends up with less than it has left
+   today plus the bulk-buying saving and the essentials are secure. Disability extra-cost
    payments (PIP) stay as cash on top, so disabled people control their own adjustments. See
    [welfare savings](../budget/welfare-savings.md).
 4. **Fit the model to the person.** Where bulk provision does not fit (medical or religious diets,
@@ -127,10 +129,10 @@ about £6.8bn a year at £200 of free money. **Recommended** (decided 11 Decembe
 
 Securing essentials directly cuts the money wasted on landlord subsidies, preventable NHS costs, and
 emergency food aid, and shifts welfare from crisis management to building public assets and human
-capacity. People are left with more free money, not less: a single adult goes from about £111 a month left after
-the essentials to £200, with the essentials secure. The cost is honest: about **£6.8bn a year** at £200
-a month, because bulk buying saves less than the extra free money adds; at about £114 a month the
-guarantee would be roughly cost-neutral, and each £10 a month is about £0.8bn. Against that sit fewer
+capacity. People are left with more free money, not less: a single adult goes from about £86 a month left after
+the essentials to £200, a couple from about £124 to £300, and families gain too. The cost is honest:
+about **£7.9bn a year**, plus pensioner opt-in and running costs (together about £8.6–9.1bn), because
+bulk buying saves less than the extra free money adds. Against that sit fewer
 evictions and rent arrears, less food-bank and crisis spending, and warmer, healthier homes, counted
 as avoided costs, not cash. The working is in [welfare savings](../budget/welfare-savings.md).
 
@@ -181,8 +183,7 @@ homes sold since 1980, only a fraction replaced.
 cost the NHS an estimated £1.3 billion a year. (indicative)
 [^food]: Trussell Trust (2023), *End of Year Statistics 2022/23*. 2.99 million emergency food parcels
 distributed, more than double 2015/16.
-[^sanctions]: National Audit Office (2016), *Benefit Sanctions*. Sanctions cost more to administer than
-they save.
+[^sanctions]: National Audit Office (2016), *Benefit Sanctions*. The overall fiscal effect of sanctions was unknown. https://www.nao.org.uk/insights/benefit-sanctions/
 [^finland]: Simola, H. (2015), *The Finnish Education Model and School Meals*. Free school meals since
 1948.
 [^denmark]: OECD (2018), *Good Jobs for All in a Changing World of Work*. Personalised coaching beats

@@ -71,38 +71,33 @@ These are deliberate commitments. Figures are indicative and several overlap.
 | Commitment | Type | Indicative cost | Notes |
 |---|---|---|---|
 | Dementia and end-of-life care guarantee | Recurring | **~£5–7bn/yr** net | Part-funded by the vice earmark; the residual falls on taxation (see [social care costings](./social-care-and-end-of-life-savings.md)) |
-| Adult social care settlement (hybrid) | Recurring | **£8.2bn/yr** by 2028/29 (demand, fair fees, Band 3 pay) | With the cap and dementia guarantee, £13.4–15.6bn in all, funded by a 0.75% care contribution (about £13.8–14.8bn on HMRC figures, protecting the smallest employers) and the vice earmark, with general taxation covering any residual (see [adult social care costs](./adult-social-care-costs.md)) |
+| Adult social care settlement (hybrid) | Recurring | **£8.2bn/yr** by 2028/29, about £10–11bn by 2031 (demand, fair fees, Band 3 pay) | With the cap and dementia guarantee, £13.4–15.6bn in all, funded by a 0.75% care contribution (about £13.8–14.8bn on HMRC figures, protecting the smallest employers) and the vice earmark, with general taxation covering any residual (see [adult social care costs](./adult-social-care-costs.md)) |
 | Defence | Recurring | Government baseline: about £54bn rising to almost £80bn a year by 2029 (Defence Investment Plan); the NATO 3.5% pledge by 2035 needs about £25bn a year more | This is government policy, not a Foundations addition; the framework's capability plan works within it (see [defence](../defence/defence-and-aid-resilience.md)) |
 | NHS front line and waits | Recurring + capital | Government baseline £212.3bn day-to-day and £13.9bn capital (2026/27); Foundations adds £2.1–4.2bn at full cost (dental service, hospital backlog, crisis cover), phased with a balance gate | Waiting-list path to 92% held within the baseline; see [NHS and capital programmes](./nhs-and-capital-programmes.md) |
-| Essentials Guarantee and childcare | Recurring | About £6.8bn/yr at £200 a month free money, funded by the wealth tax | See [welfare savings](./welfare-savings.md) |
+| Essentials Guarantee | Recurring | About £8.6–9.1bn/yr (by household type, with pensioner opt-in and running costs); the wealth tax (£6.2bn prudent) funds most of it | See [welfare savings](./welfare-savings.md) |
 | Energy: grid, new nuclear, retrofit | Capital, financed | Government baseline: Sizewell C about £38bn on bills; Warm Homes Plan about £13.2–15bn to 2030 | Bill-financed, not counted as a tax cost; see [NHS and capital programmes](./nhs-and-capital-programmes.md) |
 | Water in public-interest ownership | Contingent | Funding during special administration, capped case by case | Not counted until a company enters administration; see [water](../environment/water-and-utilities.md) |
 | Housing build-out | Capital, financed | £4.8–12.1bn/yr capital; net running cost £0.27bn (2028) rising to £4.3bn (2037), net of savings £2.5bn, if 30,000 homes a year continued after ending temporary accommodation by 2031; further building is now conditional on cost-effectiveness | Homes for temporary-accommodation households come close to paying for themselves (about £1.4k net a year each outside London); homes for private renters cost about £12–13.5k each a year (see [housing savings](./housing-savings.md)) |
 | Transport, mental health, courts, policing | Recurring + capital | Foundations adds £0.9–1.7bn (roads backlog, courts) plus the Disability Employment Guarantee (£0.3–0.6bn) on top of government baseline (NPR cap £45bn, roads £7.3bn over four years) | See [NHS and capital programmes](./nhs-and-capital-programmes.md) |
 
-## 5. The honest net position (rebuilt 11 December 2026)
+## 5. The honest net position (rebuilt after the second review, 11 December 2026)
 
 The full line-by-line table is in the [cost register](./cost-register.md); this is the summary.
 
-- **Firm programme, around 2031:** between a shortfall of about **£9.3bn** and a surplus of about
-  **£3.7bn** a year, including the NHS front-line and capital additions, phased to about £2.2–4.3bn
-  around 2031 and gated on the budget balance (full cost £3.3–6.5bn; see
-  [NHS and capital programmes](./nhs-and-capital-programmes.md)). Government baseline spending, such as
-  the DHSC budget, Warm Homes Plan, Northern Powerhouse Rail and Sizewell C, is not counted.
-- **Care is self-funding** through the 0.75% care contribution (about £13.8–14.8bn), within about
-  £2bn either way of the £13.4–15.6bn it pays for.
-- **The biggest swing factors** are the Essentials Guarantee's free-money level (about £6.8bn a year at
-  £200 a month; roughly cost-neutral at about £114; each £10 a month is about £0.8bn) and the vice
-  earmark (a transfer of £2.4–3.6bn from other uses).
-- **Closing the gap (decided 11 December 2026):** the wealth tax (about £6.2–8.8bn a year) funds the
-  Essentials Guarantee. If it lands at the low end, efficiency, phasing or a lower free-money level
-  close what is left.
+- **Firm programme, around 2031: a shortfall of about £7bn to £19bn a year.** Only money genuinely
+  available to spend is counted: ring-fenced care money stays with care, the wealth tax is counted at
+  its prudent low end (£6.2bn), and overlapping savings are counted once.
+- **The drivers:** the Essentials Guarantee (about £8.6–9.1bn a year, modelled by household type with
+  no household worse off), care outgrowing the 0.75% contribution by the early 2030s (England short by
+  £1.6–5.8bn), newly costed commitments (student loan reform £1–2bn, childcare choice £0.5–1.5bn, AI in
+  education £0.2–0.5bn), and the NHS and capital additions (£2.2–4.3bn, phased).
 - **Conditional commitments** (aid towards 0.7%, a BBC grant after the licence ends, housing beyond
-  temporary accommodation, the Disability Employment Guarantee) go ahead only from a positive balance.
+  temporary accommodation) go ahead only from a positive balance, so none of them can happen until the
+  gap is closed.
+- **Closing the gap** is a set of choices under the fiscal rule, recorded in the
+  [decision log](../implementation/decision-log.md).
 
-So the framework is not self-funding today, and it says so. It funds care properly with its own
-contribution, protects the vulnerable first, and makes everything else earn its place under the
-fiscal rule.
+So the framework is not self-funding, and it says so plainly.
 
 ### Looking to the future
 
