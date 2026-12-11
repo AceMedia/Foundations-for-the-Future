@@ -106,7 +106,18 @@ Official rates also include £528.34 for couples both under 25, £351.88 for a f
 April 2017 and £429.80 for protected, severely disabled or terminally ill claimants; the two-child limit
 ended in April 2026, so larger families must be modelled.
 
-### National cost
+### Household model (December 2026)
+
+A rerunnable model, [`models/essentials_household_model.py`](../models/essentials_household_model.py),
+now replaces the five-row table above for costing. It covers ten household types (including one-child
+and three-plus-child families and young couples), four earnings bands with the 55% taper applied to both
+current UC and the guarantee, and households with and without a disability element, whose disability and
+carer amounts are protected (C46). Its core cost is about **£8.1bn a year**, including taper effects and the
+protection; with newly entitled households, rent shortfalls, Pension Credit opt-in and running costs the
+full guarantee is about **£9.5–10.7bn** in 2026/27 prices. Results and the ten-year profile are in the
+[ten-year budget](./ten-year-budget.md).
+
+### National cost (earlier five-type estimate)
 
 | Part | £bn a year |
 |---|---:|

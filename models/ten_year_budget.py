@@ -1,0 +1,112 @@
+"""Ten-year budget profile, 2027/28 to 2036/37 (nominal £bn a year).
+
+Brings together the cost register's firm lines year by year. Each line has a pessimistic (low)
+and optimistic (high) path; positive numbers are money available, negative are costs.
+Assumptions are stated beside each line; sources are in budget/cost-register.md.
+Run: python3 models/ten_year_budget.py
+"""
+import importlib.util, pathlib
+
+YEARS = list(range(2027, 2037))           # 2027 means 2027/28
+INFL = 0.025                              # EST nominal growth of costs
+EARN = 0.035                              # EST nominal earnings growth (care contribution base)
+
+# Planned Essentials Guarantee coverage (gated each year on balance, decision C53)
+ROLLOUT = {2027: 0.0, 2028: 0.05, 2029: 0.15, 2030: 0.30, 2031: 0.50,
+           2032: 0.65, 2033: 0.80, 2034: 0.90, 2035: 1.0, 2036: 1.0}
+
+def ramp(year, start, full_year, low, high):
+    """Linear ramp from 0 in `start` to full value in `full_year`."""
+    if year < start:
+        return 0.0, 0.0
+    f = min(1.0, (year - start + 1) / (full_year - start + 1))
+    return low * f, high * f
+
+def household_core():
+    p = pathlib.Path(__file__).with_name("essentials_household_model.py")
+    spec = importlib.util.spec_from_file_location("hm", p); m = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(m)
+    return m.run(verbose=False)
+
+def lines(year, core):
+    g = (1 + INFL) ** (year - 2026)
+    L = {}
+    L["Cashable savings (S01, S06, S09)"] = ramp(year, 2028, 2031, 1.8, 3.35)
+    s02 = ramp(year, 2032, 2036, 0.1, 0.5)
+    L["Housing Benefit saving, private renters (S02)"] = s02
+    L["Immigration, net (S10)"] = ramp(year, 2028, 2030, 0.5, 1.5)
+    # Care: England share of 1% contribution vs settlement + cap/dementia guarantee; surplus ring-fenced
+    if year >= 2028:
+        e = (1 + EARN) ** (year - 2028)
+        rev_lo, rev_hi = 15.8 * e, 16.2 * e
+        c = (1.045) ** (year - 2028)                       # EST care cost growth incl. demand
+        cost_lo, cost_hi = 15.6 * c, 13.4 * c
+        L["Care block, England (surplus ring-fenced)"] = (min(0.0, rev_lo - cost_lo), min(0.0, rev_hi - cost_hi))
+    else:
+        L["Care block, England (surplus ring-fenced)"] = (0.0, 0.0)
+    full_lo = (core + 0.2 + 0.5 + 0.4 + 0.3)            # core + new entrants + rent + pensioners + running
+    full_hi = (core + 0.4 + 1.0 + 0.6 + 0.6)
+    share = ROLLOUT[year]
+    L["Essentials Guarantee (planned rollout share %.0f%%)" % (share * 100)] = (-full_hi * share * g, -full_lo * share * g)
+    # C46 nationally from the start for households not yet covered by the guarantee
+    L["Disability and carer protection outside rolled-out areas (C52)"] = ((-0.6 * (1 - share) * g, -0.3 * (1 - share) * g) if year >= 2028 else (0.0, 0.0))
+    L["Wealth tax less matching cuts to income tax and NI"] = (0.0, 0.0)
+    housing = {2027: 0.0, 2028: 0.27, 2029: 0.67, 2030: 1.21}
+    h = housing.get(year, 1.89)
+    L["Housing to end temporary accommodation (C05)"] = (-h, -h)
+    nlo, nhi = ramp(year, 2028, 2035, 3.3, 6.5)
+    L["NHS front line and capital additions (C11 to C16), gated"] = (-nhi, -nlo)
+    a = ramp(year, 2028, 2029, 0.2, 0.5); L["AI in education (C18)"] = (-a[1], -a[0])
+    ch = ramp(year, 2028, 2030, 0.5, 1.5); L["Childcare choice (C19)"] = (-ch[1], -ch[0])
+    return L
+
+EFF = lambda y: ramp(y, 2027, 2030, 4.0, 6.0) if y <= 2031 else (min(4.0 + 1.0 * (y - 2031), 8.0), min(6.0 + 1.2 * (y - 2031), 10.0))
+
+def main():
+    core = household_core()
+    print(f"Essentials Guarantee core from household model: £{core:.2f}bn (2026/27 prices)\n")
+    print("| Year | Firm lines, low | Firm lines, high | Efficiency target (if audited) | With efficiency, low | With efficiency, high | Guarantee coverage |")
+    print("|---|---:|---:|---:|---:|---:|---:|")
+    for y in YEARS:
+        L = lines(y, core)
+        lo = sum(v[0] for v in L.values()); hi = sum(v[1] for v in L.values())
+        e = EFF(y)
+        print(f"| {y}/{str(y+1)[2:]} | {lo:+.1f} | {hi:+.1f} | {e[0]:.1f}–{e[1]:.1f} | {lo+e[0]:+.1f} | {hi+e[1]:+.1f} | {ROLLOUT[y]*100:.0f}% |")
+    print("\nDetail for 2031/32 and 2036/37:")
+    for y in (2031, 2036):
+        print(f"\n{y}/{str(y+1)[2:]}")
+        for k, v in lines(y, core).items():
+            print(f"  {k}: {v[0]:+.2f} to {v[1]:+.2f}")
+
+def gated_path(core):
+    """Coverage each year limited so the central case, with audited efficiency, does not go into
+    deficit (decision C53). Coverage never falls once reached."""
+    out = {}; prev = 0.0
+    for y in YEARS:
+        best = prev
+        for step in range(0, 101):
+            sh = step / 100
+            if sh < prev or sh > ROLLOUT[y] + 1e-9 and sh > prev:
+                continue
+            ROLLOUT_SAVE = ROLLOUT[y]; ROLLOUT[y] = sh
+            L = lines(y, core); ROLLOUT[y] = ROLLOUT_SAVE
+            central = sum((a + b) / 2 for a, b in L.values()) + sum(EFF(y)) / 2
+            if central >= 0:
+                best = max(best, sh)
+        out[y] = best; prev = best
+    return out
+
+def print_gated(core):
+    g = gated_path(core)
+    print("\nGated path (central case with audited efficiency kept at or above zero):")
+    print("| Year | Affordable guarantee coverage | Central balance with efficiency |")
+    print("|---|---:|---:|")
+    for y in YEARS:
+        save = ROLLOUT[y]; ROLLOUT[y] = g[y]
+        L = lines(y, core); ROLLOUT[y] = save
+        c = sum((a + b) / 2 for a, b in L.values()) + sum(EFF(y)) / 2
+        print(f"| {y}/{str(y+1)[2:]} | {g[y]*100:.0f}% | {c:+.1f} |")
+
+if __name__ == "__main__":
+    main()
+    print_gated(household_core())

@@ -176,6 +176,11 @@ the vice earmark is dropped. Phased NHS steps, conditional aid, a BBC grant, mor
 loan reform still wait for a positive balance. Still to cost: assisted dying oversight, legal aid, the
 northern relocation, recurring SEND reform, care providers' reimbursement and London housing risk.
 
+**Ten-year view.** The year-by-year profile to 2036/37, including the household model and a gated
+rollout path, is in the [ten-year budget](./ten-year-budget.md). On a fixed timetable to full coverage the
+programme is £3–15bn a year short by 2036/37 even with the efficiency target; within budget, the
+guarantee reaches only about 27–29% of households.
+
 ## Still to do
 
 - Year-by-year (years 1–5 and 10) profiles with lags, capital/resource split and financing.

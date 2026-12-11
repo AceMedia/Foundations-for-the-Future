@@ -191,3 +191,13 @@ guarantee cost stated as £10.1–11.4bn; a full-rollout sensitivity (£10–19b
 overlap rule added; the taper's ordering described as a new mechanism; small slips fixed (lone parent
 £54, bulk food £43, temporary accommodation £2.9bn). Shane decided: disability and carer protection
 applies nationally from the start (C52); full rollout of the guarantee is gated on results (C53).
+
+## Addendum: household model and ten-year budget (11 December 2026)
+
+Added `models/essentials_household_model.py` (ten household types, four earnings bands, disability
+status, 55% taper on both systems, protected disability and carer amounts) and
+`models/ten_year_budget.py` (2027/28 to 2036/37, planned and gated rollout). Results: the guarantee's
+core cost is about £8.1bn (full guarantee £9.5–10.7bn, 2026/27 prices). On a fixed timetable to full
+coverage the programme is £3–15bn a year short by 2036/37 even with the efficiency target; on the gated
+path the guarantee reaches only about 27–29% of households by the mid-2030s, because NHS additions,
+childcare and AI education also grow. Written up in budget/ten-year-budget.md.

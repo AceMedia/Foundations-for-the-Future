@@ -174,7 +174,9 @@ rather than adding to the total. The property tax replaces council tax and stamp
 reform closes loopholes rather than raising rates, a road charge replaces fuel duty as it falls, and
 vice duties are reformed by harm, with no ring-fence. The Essentials Guarantee is rolled out region by
 region. Around 2031 the cost register shows the programme from about £14bn to £5bn a year short, or
-close to balance if a 1% a year efficiency target is delivered.
+close to balance if a 1% a year efficiency target is delivered. Over ten years the
+[ten-year budget](budget/ten-year-budget.md) shows that reaching every household with the Essentials
+Guarantee needs more room than the current plan leaves.
 
 **The fiscal rule.** Every new tax has to show why spending better, cutting waste or a lighter
 alternative cannot do the same job, except that a narrowly targeted tax may fund an essential social
