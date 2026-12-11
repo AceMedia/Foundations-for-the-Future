@@ -43,5 +43,5 @@ Owner decisions on open editorial and policy choices, with the chapters they aff
 | C17b | Rail and local: back Great British Railways with northern priority; needs-based local equalisation with retained local revenue. Matches existing leads. | transport, local-government (unchanged) |
 
 ## Still open
-- Wealth tax revenue estimate (issue #30) and aid restoration cost profile.
+- Pace of aid restoration against other spending (modelled at 0.1 points a year from 2028; about £14.6bn/yr extra by 2031).
 - BBC trigger levels, local radio revenue share and live sport rules.

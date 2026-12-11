@@ -98,13 +98,13 @@ creates winners and losers and must be phased carefully. **Recommended.**
 
 **A narrow annual wealth tax at the very top.** Alongside the proportional property tax and
 capital-gains alignment, levy **1% a year on net wealth above £10 million**. The threshold keeps it to
-the very wealthiest households (an estimated 20,000 to 30,000, to be verified against HMRC and Wealth
-Tax Commission data) and away from ordinary homeowners, farmers and small-business owners. The known
+the very wealthiest, about 22,000 individuals on Wealth Tax Commission modelling, and away from ordinary homeowners, farmers and small-business owners. The known
 weaknesses of wealth taxes are real: valuation is hard, and several European countries abandoned theirs
 after capital and people moved abroad. So the design matters: a single register built on HMRC data,
 standard valuation rules for unlisted assets, payment by instalment or deferral for illiquid holdings,
-few reliefs, and an exit charge on those who emigrate to avoid it. Revenue is uncertain and is not
-banked in the budget files until modelled (issue #30). Inheritance tax is left broadly as it is.
+few reliefs, and an exit charge on those who emigrate to avoid it. It would raise about **£6–8bn a year**
+after avoidance and a stress test for emigration; the working is in [wealth tax](../budget/wealth-tax.md),
+and the framework scores only the low end until real receipts are known. Inheritance tax is left broadly as it is.
 
 This is about fairness and a system that supports work, not about raising the overall take.
 

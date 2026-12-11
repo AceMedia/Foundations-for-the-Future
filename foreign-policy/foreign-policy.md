@@ -22,8 +22,8 @@
 A coherent global strategy underpins both our security and our prosperity, and right now it is
 hard to point to one.
 
-**Aid has been cut and churned.** Spending was reduced from 0.7% to 0.5% of national income and
-the development department was merged into the Foreign Office,[^aid] leaving programmes disrupted
+**Aid has been cut and churned.** Spending was cut from 0.7% to 0.5% of national income in 2021, fell to
+0.44% (£13.1bn) in 2025, and is being cut to 0.3% by 2027 to fund defence. The development department was merged into the Foreign Office,[^aid] leaving programmes disrupted
 and our influence diminished, without a clear account of what the money is now for.
 
 **Our role is undefined.** Since leaving the EU, Britain's place in the world is still being worked
@@ -77,8 +77,8 @@ floor, "strategic" too easily becomes an excuse to cut.
 **Option 3: Restore 0.7%, spent by strategy and results *(lead option)*.** Return to 0.7% of national
 income in phases as fiscal room allows, concentrated on preventing crises upstream and tied to
 defence, trade, and migration, with independent evaluation deciding where it goes. *Pros:* a credible
-floor plus spending that follows impact. *Cons:* restoring the 0.2 percentage points is a cost of
-several billion pounds a year that must be found. **Recommended.**
+floor plus spending that follows impact. *Cons:* restoring 0.4 points from the government's 0.3% costs
+about £14.6bn a year by 2031 (see [aid restoration](../budget/aid-restoration.md)), which must be found. **Recommended.**
 
 ---
 
@@ -87,8 +87,8 @@ several billion pounds a year that must be found. **Recommended.**
 1. **Restore aid to 0.7% of national income over time, spent by strategy and results.** Return to
    the 0.7% commitment in phases as fiscal room allows, and direct the money to clear goals, above all
    preventing crises upstream, judged by measurable outcomes. The level is the commitment; results
-   decide where it goes. The cost of each step back towards 0.7% is shown in the
-   [cost register](../budget/cost-register.md).
+   decide where it goes. Each 0.1-point step costs roughly £3.3–3.7bn a year; the profile is in
+   [aid restoration](../budget/aid-restoration.md).
 2. **Join up the levers.** Run foreign policy, defence, trade, and migration as one strategy, so
    diplomacy, aid, and capability reinforce each other.
 3. **Invest in prevention and capability.** Build the logistics, engineering, and field-medicine
@@ -147,7 +147,7 @@ defence, and diplomacy belong in the budget files.
 
 ## References
 
-[^aid]: UK official development assistance was reduced from 0.7% to 0.5% of gross national income,
+[^aid]: FCDO (November 2026), *Statistics on International Development: final UK ODA spend 2025*: £13,095m, 0.44% of GNI, with a government decision to reach 0.3% by 2027. https://www.gov.uk/government/statistics/statistics-on-international-development-final-uk-oda-spend-2025 Earlier: ODA was reduced from 0.7% to 0.5% of gross national income in 2021,
 and the Department for International Development was merged into the Foreign, Commonwealth and
 Development Office. https://www.gov.uk/government/organisations/foreign-commonwealth-development-office
 [^dev-eu]: Cabinet Office (20 November 2026), *UK–EU summit 2026: joint statement*. https://www.gov.uk/government/publications/ukeu-summit-2026-key-documents/uk-eu-summit-2026-joint-statement-html

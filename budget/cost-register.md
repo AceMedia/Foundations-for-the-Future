@@ -38,7 +38,7 @@ checked independently.
 | S12 | Bulk food procurement | S | Cash, if delivered | New | 0.5 | 0.7 | FOOD, PROCURE | L | [consolidated-position](./consolidated-position.md) |
 | S13 | Public procurement consolidation | S | Cash, if delivered | New | 0.1 | 0.3 | PROCURE | L | [governance-and-admin-savings](./governance-and-admin-savings.md) |
 | R01 | Vice duty earmark (10–15% of existing receipts) | R | **Transfer** | Govt receipts | 2.4 | 3.6 | VICE | M | [health-and-care-betterment-revenue](./health-and-care-betterment-revenue.md) |
-| R03 | Annual wealth tax, 1% above £10m | R | Cash, uncertain (avoidance, valuation) | New | TBD | TBD | – | L | [tax-and-fiscal-reform](../economy/tax-and-fiscal-reform.md) |
+| R03 | Annual wealth tax, 1% above £10m | R | Cash, uncertain (avoidance, valuation, flight) | New | 6.2 | 8.8 | – | L | [wealth-tax](./wealth-tax.md) |
 | R02 | BBC net new commercial income | R | Cash (BBC, not Exchequer) | New | 0.35 | 2.0 | BBC | L | [bbc-funding](./bbc-funding.md) |
 | C01 | Dementia and end-of-life care guarantee | C | Recurring | New | 5.2 | 7.4 | CARE, VICE | M | [social-care-and-end-of-life-savings](./social-care-and-end-of-life-savings.md) |
 | C02 | Adult social care settlement | C | Recurring | New | TBD | ~8 gap | CARE | L | [adult-social-care](../health/adult-social-care.md) |
@@ -46,7 +46,7 @@ checked independently.
 | C04 | Direct-provision welfare | C | Recurring, offsets cash benefits | New | TBD | TBD | WELFARE-ADMIN, FOOD | L | [welfare-savings](./welfare-savings.md) |
 | C05 | Housing build-out | C | Capital, financed | New, on top of Govt £1.5bn | TBD | TBD | HOUSING | L | [housing-savings](./housing-savings.md) |
 | C06 | BBC protected-core grant | C | Recurring, replaces licence | New | 1.9 | 3.5 | BBC | L | [bbc-funding](./bbc-funding.md) |
-| C08 | Restore aid from 0.5% to 0.7% of GNI, phased | C | Recurring | New | TBD | 0.2% of GNI | – | M | [foreign-policy](../foreign-policy/foreign-policy.md) |
+| C08 | Restore aid from the government's 0.3% to 0.7% of GNI, 0.1 points a year from 2028 | C | Recurring | New | 3.3 (2028) | 14.6 (2031) | ASYLUM-ODA | M | [aid-restoration](./aid-restoration.md) |
 | C07 | Water, energy, transport, NHS front line, childcare | C | Capital and recurring | Mixed | TBD | TBD | – | L | chapter files |
 
 ## What the register changes
