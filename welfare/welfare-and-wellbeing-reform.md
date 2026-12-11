@@ -108,7 +108,9 @@ for by the wealth tax. **Recommended** (decided 11 December 2026).
    Pensioners on Pension Credit can choose to join; the state pension stays cash.
 3. **£200 a month of flexible money.** On top of the essentials, a single adult keeps £200 a month (scaled
    up for couples and children) to spend however they like. It is never reduced by sanctions or debt
-   deductions. Today a single adult on Universal Credit has about £86 a month left once the essentials
+   deductions. It is the out-of-work level: earnings replace it gradually at the normal 55% taper so work
+   always pays (C45), while disability and carer amounts are never tapered (C46). Today a single adult on
+   Universal Credit has about £86 a month left once the essentials
    are paid; under the guarantee they have £200, and no household ends up with less than it has left
    today plus the bulk-buying saving and the essentials are secure. Disability extra-cost
    payments (PIP) stay as cash on top, so disabled people control their own adjustments. See

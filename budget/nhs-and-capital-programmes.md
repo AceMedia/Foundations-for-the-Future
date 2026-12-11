@@ -75,7 +75,7 @@ the firm programme in balance** (the fiscal rule). Full cost is reached later ra
 
 With phasing, the additions cost about £2.2–4.3bn around 2031 rather than £3.3–6.5bn. They are included
 in the [cost register](./cost-register.md)'s firm position, which after the third review is short by
-about £6bn to £15bn a year around 2031. Pausing the gated steps (dental service, hospital backlog,
+about £30bn to £39bn a year around 2031 with the tax burden held flat (decision C47). Pausing the gated steps (dental service, hospital backlog,
 roads) would reduce that by £1.3–2.7bn but would not balance the programme on its own. See the [cost register](./cost-register.md).
 
 ## 5. What is still estimated

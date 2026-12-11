@@ -93,7 +93,7 @@ If ministers choose to reinvest a portion of the savings (say **~£3 billion/y
 
 - **First‑time buyer relief** – e.g. raising stamp duty thresholds outside London – paired with continued investment in new housebuilding.  
 - **Lower business rates** for SMEs in new enterprise zones to spur regional growth.  
-- **Council tax offsets** in areas where homelessness pressures drop sharply as the temporary accommodation burden disappears.
+- **Local authority savings** in areas where homelessness pressures drop sharply as the temporary accommodation burden disappears (council tax itself is replaced by the proportional property tax).
 
 Savings in other areas, especially immigration-system churn, could also justify selective reinvestment rather than tax cuts alone. One candidate is **defence, engineering, and humanitarian-response capacity**: capabilities that help Britain abroad, strengthen resilience at home, and reduce the need to absorb every migration failure only after it reaches UK territory.
 

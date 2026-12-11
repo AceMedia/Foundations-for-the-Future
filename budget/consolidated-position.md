@@ -77,21 +77,22 @@ These are deliberate commitments. Figures are indicative and several overlap.
 | Essentials Guarantee | Recurring | About £9.7–10.7bn/yr (DWP 2026/27 rates and caseload, including rent shortfalls, pensioner opt-in and running costs); the wealth tax (£6.2bn prudent) funds most of it | See [welfare savings](./welfare-savings.md) |
 | Energy: grid, new nuclear, retrofit | Capital, financed | Government baseline: Sizewell C about £38bn on bills; Warm Homes Plan about £13.2–15bn to 2030 | Bill-financed, not counted as a tax cost; see [NHS and capital programmes](./nhs-and-capital-programmes.md) |
 | Water in public-interest ownership | Contingent | Funding during special administration, capped case by case | Not counted until a company enters administration; see [water](../environment/water-and-utilities.md) |
-| Housing build-out | Capital, financed | £4.8–12.1bn/yr capital; net running cost £0.27bn (2028) rising to £4.3bn (2037), net of savings £2.5bn, if 30,000 homes a year continued after ending temporary accommodation by 2031; further building is now conditional on cost-effectiveness | Homes for temporary-accommodation households come close to paying for themselves (about £1.4k net a year each outside London); homes for private renters cost about £12–13.5k each a year (see [housing savings](./housing-savings.md)) |
+| Housing build-out | Capital, financed | £4.8–12.1bn/yr capital; net running cost £0.27bn (2028) rising to £4.3bn (2037), a net cost of about £2.5bn after savings of £1.83bn, if 30,000 homes a year continued after ending temporary accommodation by 2031; further building is now conditional on cost-effectiveness | Homes for temporary-accommodation households come close to paying for themselves (about £1.4k net a year each outside London); homes for private renters cost about £12–13.5k each a year (see [housing savings](./housing-savings.md)) |
 | Transport, mental health, courts, policing | Recurring + capital | Foundations adds £0.9–1.7bn (roads backlog, courts) plus the Disability Employment Guarantee (£0.3–0.6bn) on top of government baseline (NPR cap £45bn, roads £7.3bn over four years) | See [NHS and capital programmes](./nhs-and-capital-programmes.md) |
 
 ## 5. The honest net position (rebuilt after the second review, 11 December 2026)
 
 The full line-by-line table is in the [cost register](./cost-register.md); this is the summary.
 
-- **Firm programme, around 2031: a shortfall of about £6bn to £15bn a year**, with the care contribution
-  at 1% (care roughly covered, from a small gap to a small surplus) and student loan reform waiting for
-  balance. Only money genuinely
+- **Firm programme, around 2031: a shortfall of about £30bn to £39bn a year**, because the overall tax
+  burden is held near today's 38.6% of GDP (decision C47): the care contribution and the wealth tax are
+  matched by equal cuts to income tax and National Insurance, so care and the Essentials Guarantee are
+  funded by redirecting existing tax rather than adding to it. Only money genuinely
   available to spend is counted: ring-fenced care money stays with care, the wealth tax is counted at
   its prudent low end (£6.2bn), and overlapping savings are counted once.
 - **The drivers:** the Essentials Guarantee (about £9.7–10.7bn a year, modelled on DWP data with
-  no household worse off),  newly costed commitments (student loan reform £1–2bn, childcare choice £0.5–1.5bn, AI in
-  education £0.2–0.5bn), and the NHS and capital additions (£2.2–4.3bn, phased).
+  no household worse off),  newly costed commitments (childcare choice £0.5–1.5bn, AI in education £0.2–0.5bn; student loan
+  reform waits for balance), and the NHS and capital additions (£2.2–4.3bn, phased).
 - **Conditional commitments** (aid towards 0.7%, a BBC grant after the licence ends, housing beyond
   temporary accommodation) go ahead only from a positive balance, so none of them can happen until the
   gap is closed.

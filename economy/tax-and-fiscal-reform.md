@@ -122,10 +122,12 @@ are in [tax revenue](../budget/tax-revenue.md).
 
 ## Costs and benefits
 
-This is a bigger tax take, and the framework says so: the 1% care contribution (about £19bn a year,
-ring-fenced to care) and the 1% wealth tax on fortunes over £10m (about £6–9bn, funding the Essentials
-Guarantee) are new, justified under the fiscal rule because they pay for essentials. The rest of the
-package (the property tax, capital gains base reform, the road charge) rebalances rather than raises. The gains are a
+The total tax take does not rise (decision C47): the 1% care contribution (about £19bn a year,
+ring-fenced to care) and the 1% wealth tax on fortunes over £10m (about £6–9bn, for the Essentials
+Guarantee) are matched by equal cuts to income tax and National Insurance. That makes the system fairer
+and more visible (people can see what pays for care) without raising the overall burden, but it means
+the commitments are funded by redirecting existing tax, not new money. The rest of the package (the
+property tax, capital gains base reform, the road charge) rebalances rather than raises. The gains are a
 system that rewards work, treats property honestly, supports the high street, and is simpler to
 comply with. Detailed revenue and distributional modelling belongs in the budget files
  and a matching budget file, since property and capital reforms create clear winners and

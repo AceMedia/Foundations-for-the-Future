@@ -47,6 +47,7 @@ checked independently.
 | C02 | Adult social care settlement (demand, fair fees, Band 3 pay), net of govt £0.5bn, 2028/29 | C | Recurring | New | 8.2 | 8.2 | CARE | M | [adult-social-care-costs](./adult-social-care-costs.md) |
 | C03 | Defence: government baseline (about £80bn by 2029); 3.5% by 2035 needs about £25bn more | C | Recurring | Govt baseline, not counted as new | 0 | 0 | – | M | [defence](../defence/defence-and-aid-resilience.md) |
 | C10 | Essentials Guarantee core, DWP 2026/27 rates and August 2026 caseload (6.9m households incl. NI est.), no household worse off, adequacy allowance | C | Recurring, net of UC replaced | New | 8.5 | 8.5 | WELFARE, FOOD | M | [welfare-savings](./welfare-savings.md) |
+| C10b | Disability and carer amounts protected from the earnings taper (C46) | C | Recurring | New | 0.3 | 0.6 | WELFARE | L | [welfare-savings](./welfare-savings.md) |
 | C10a | Essentials Guarantee: rent shortfalls, Pension Credit opt-in and running costs | C | Recurring | New | 1.2 | 2.2 | WELFARE | L | [welfare-savings](./welfare-savings.md) |
 | C17 | Student loan reform (inflation-only interest, earlier write-off) | C | Recurring (higher unrepaid share) | New | 1.0 | 2.0 | – | L | [education](../education/education-and-skills.md) |
 | C18 | Education for the age of AI (teacher training, tools, learning accounts) | C | Recurring | New | 0.2 | 0.5 | – | L | [education](../education/education-and-skills.md) |
@@ -66,7 +67,7 @@ checked independently.
 ## What the register changes
 
 **1. The "£3–6bn direct savings" headline was mislabelled.** The lines summed to that range (S01 to S09
-gave £4.2–8.2bn before the December 2026 housing recosting and £3.7–7.35bn after it, including the dynamic skills figure; the README's quoted lines sum to about £3.2–6.1bn) mix
+gave £4.2–8.2bn before the December 2026 housing recosting and £3.7–7.35bn after it, including the dynamic skills figure; the README's quoted lines sum to about £3.2–6.4bn) mix
 four different kinds of money. Split honestly, using S01 to S09:
 
 | Nature | Lines | Low | High |
@@ -120,15 +121,18 @@ with care, the wealth tax is counted at its prudent low end, and lines that over
 | Cashable savings (S01, S06, S09); S02 excluded because private renters are not rehoused by 2031 | +1.8 | +3.35 |
 | Immigration (S10), net of the part that only shifts the aid budget | +0.5 | +1.5 |
 | Procurement (S12, S13): counted inside the Essentials Guarantee's bulk prices, not again here | 0 | 0 |
-| **Care block, England** (see note; any surplus stays with care) | **−1.2** | **0** |
+| **Care block, England** (see note; any surplus stays with care; worst case aligned with the higher earmark) | **−0.9** | **0** |
 | Vice earmark (R01): the whole £2.4–3.6bn leaves existing general funds, including care's share | −3.6 | −2.4 |
 | Housing: net cost of homes to end temporary accommodation (C05, 2031) | −1.9 | −1.9 |
 | Essentials Guarantee (C10, C10a) | −10.7 | −9.7 |
 | Wealth tax (R03), prudent low end only (upside of up to £2.6bn not spent until receipts are known) | +6.2 | +6.2 |
+| **Tax-neutral offset (C47): income tax and NI cut to match the wealth tax** | **−6.2** | **−6.2** |
+| **Tax-neutral offset (C47): income tax and NI cut to match England's share of the care contribution** (devolved share funds devolved care, outside this ledger) | **−17.6** | **−17.2** |
+| Disability and carer amounts protected from the taper (C46) | −0.6 | −0.3 |
 | NHS front line and capital additions (C11 to C16), phased | −4.3 | −2.2 |
 | Education for the age of AI (C18) | −0.5 | −0.2 |
 | Childcare choice (C19) | −1.5 | −0.5 |
-| **Net additional cash available (firm lines)** | **−15.2** | **−5.85** |
+| **Net additional cash available (firm lines)** | **−39.3** | **−29.55** |
 
 **Care block note.** By 2031 the care settlement rises to about £10–11bn and the cap and dementia
 guarantee to about £5.6–8.0bn. The 1% contribution raises about £18.8–19.3bn UK-wide in 2028/29 after the
@@ -151,15 +155,15 @@ be costed, and HMRC warns employer contributions also reduce other tax receipts.
 | CGT base reform (R04) | not yet costed (revenue) |
 | Student loan reform (C17), gated by decision C42 | −1.0 to −2.0 |
 
-**Reading it.** After the third review, the firm programme is **short by about £6bn to £15bn a year
-around 2031** (with the guarantee modelled on DWP data). The whole vice earmark is now counted as leaving existing funds, care runs from a small
-gap to a small surplus, and student loan reform waits for balance (decision C42). The main drivers are
-the Essentials Guarantee (£9.7–10.7bn on DWP data, of which the wealth tax's prudent £6.2bn covers about
-two-thirds), the vice
-earmark, newly costed commitments and the NHS and capital additions. Even with the gated NHS steps
-paused, the programme does not balance. Until it does, no conditional line can go ahead. Still to add:
-assisted dying oversight, legal aid restoration, the northern relocation, recurring SEND reform, care
-providers' reimbursement and London housing risk.
+**Reading it.** Shane decided (C47) to hold the overall tax burden near today's level, about 38.6% of GDP.
+The care contribution and wealth tax still go ahead, but income tax and National Insurance are cut by
+the same amount, so their money is in effect redirected from existing taxes. On that basis the firm
+programme is **short by about £30bn to £39bn a year around 2031**. Care and the Essentials Guarantee are
+the framework's priorities, but at this size the commitments must be scaled or phased to fit: the
+largest are the Essentials Guarantee (£9.7–10.7bn), care (£15.6–19.0bn by 2031, now funded from existing
+taxes), the NHS and capital additions (£2.2–4.3bn) and the vice earmark (£2.4–3.6bn). Which commitments
+wait is the next decision for Shane. Still to cost: assisted dying oversight, legal aid, the northern
+relocation, recurring SEND reform, care providers' reimbursement and London housing risk.
 
 ## Still to do
 

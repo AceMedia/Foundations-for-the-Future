@@ -98,15 +98,19 @@ quoted in its text), so the shares above are *est.*; food £33.63 a person a wee
 *est.*;[^food] energy £1,300 (single) and £1,700 (couple) *est.*, £2,166 (family, Ofgem typical);[^cap]
 water, basics, phone and broadband *est.*; bulk discounts are *test inputs*.
 
-**Disability and carer amounts pass straight through.** The limited capability, carer and disabled child
-amounts are paid on top as flexible money, untouched, because they meet extra costs; so they do not
-change the guarantee's cost. PIP stays as cash too.
+**Disability and carer amounts are fully protected (decision C46).** The limited capability, carer and
+disabled child amounts are paid on top as flexible money and are **never reduced by the earnings
+taper**, so disabled people and carers keep them in full when they work. Out of work this changes
+nothing; for those in work it is a new cost, estimated at **£0.3–0.6bn a year**. PIP stays as cash too.
+Official rates also include £528.34 for couples both under 25, £351.88 for a first child born before
+April 2017 and £429.80 for protected, severely disabled or terminally ill claimants; the two-child limit
+ended in April 2026, so larger families must be modelled.
 
 ### National cost
 
 | Part | £bn a year |
 |---|---:|
-| Core guarantee: about 6.9 million households (6.7 million in Great Britain plus about 0.2 million in Northern Ireland, *est.*), weighted by household type | **8.5** |
+| Core guarantee: about 6.9 million households (6.7 million in Great Britain plus 227,140 in Northern Ireland, NISRA August 2026[^nisra]), weighted by household type | **8.5** |
 | Rent above the housing element, covered for a suitable home (about half of private renters on UC face a shortfall, *est.* £100 a month on average) | 0.5–1.0 |
 | Pension Credit households who opt in (about 30% of roughly 1.4 million, *est.*) | 0.4–0.6 |
 | Running the delivery system | 0.3–0.6 |
@@ -115,12 +119,20 @@ change the guarantee's cost. PIP stays as cash too.
 This replaces the earlier £7.9bn (four household types, estimated rates) and £6.8bn (one single adult
 scaled up).
 
-**Work.** With 37.6% of people on UC in work, the guarantee has to keep work paying. Earnings reduce the
-award at the normal UC taper (55p per £1 above any work allowance), and that reduction comes off flexible
-money first, then as a contribution towards the essentials, so no one loses everything on starting
-work and nobody is better off out of work than in it. The net cost of in-work households depends on
-earnings and is roughly the same per household as the table above, because the taper applies to the
-whole package.
+**Work (decision C45).** With 37.6% of people on UC in work (July 2026), the guarantee has to keep work
+paying. The household amounts (£200 for a single adult and so on) are the **out-of-work level**.
+Earnings above any work allowance (£427 or £710 a month for households with children or limited
+capability for work; none for others) reduce the award at the normal **55% UC taper**: first the
+flexible money, then as a contribution towards the essentials, exactly as UC reduces today. So a single
+adult with no work allowance keeps 45p of every £1 earned, and their £200 is fully replaced by earnings
+at about £364 a month; above that their earnings keep raising their income while they start paying
+towards essentials. Disability and carer amounts are never tapered (C46).
+
+**Still to model** (a full household microsimulation is the next step):
+- **Council tax** (UC does not cover it; Council Tax Reduction and its replacement by the property tax).
+- **More household types**: one child, three or more children, young couples, multigenerational homes.
+- **New claimants** drawn in by a more generous offer, and the treatment of sanctions, deductions and
+  the benefit cap.
 
 ### Delivery: the hybrid model (decided 11 December 2026)
 
@@ -170,3 +182,4 @@ opt-in and running costs: **£9.7–10.7bn** in all. Confidence **medium** on ra
 [^uc]: DWP, *Benefit and pension rates 2026 to 2027*; single 25+ standard allowance £424.90 a month as reported by Turn2us. https://www.turn2us.org.uk/about-us/news-and-media/latest-news/benefit-rate-increases-this-april-2026
 [^ucstats]: DWP (2026), *Universal Credit statistics, 29 April 2013 to 13 August 2026*. https://www.gov.uk/government/statistics/universal-credit-statistics-29-april-2013-to-13-august-2026/universal-credit-quarterly-statistics-29-april-2013-to-13-august-2026
 [^rates]: DWP (2026), *Benefit and pension rates 2026 to 2027*. https://www.gov.uk/government/publications/benefit-and-pension-rates-2026-to-2027/proposed-benefit-and-pension-rates-2026-to-2027
+[^nisra]: NISRA (2026), *Universal Credit statistics, August 2026*: 239,450 households, 227,140 with a payment. https://datavis.nisra.gov.uk/communities/universal-credit-publication-august-2026.html

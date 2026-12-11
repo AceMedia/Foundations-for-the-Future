@@ -157,3 +157,15 @@ Core cost about £8.5bn for about 6.9 million households including Northern Irel
 Pension Credit opt-in and running costs, £9.7–10.7bn. Disability and carer amounts pass through untouched.
 Work stays paying through the normal UC taper. The firm programme is now short by about £6–15bn a year
 around 2031. Household-type shares remain estimates pending Stat-Xplore family-type tables.
+
+## Addendum: fourth Codex review and a flat tax burden (11 December 2026)
+
+Codex verified the DWP and benefit-rate figures against GOV.UK and confirmed the £9.7–10.7bn guarantee
+cost and all register totals. It added the Northern Ireland caseload (227,140 households with a
+payment), further official rates and the end of the two-child limit, and listed remaining stale text,
+now fixed. Shane decided: the £200 is the out-of-work level, tapered at 55% as earnings rise (C45);
+disability and carer amounts are never tapered (C46, about £0.3–0.6bn); and the overall tax burden is
+held near today's 38.6% of GDP, with the care contribution and wealth tax matched by equal cuts to income
+tax and National Insurance (C47). Because care and the Essentials Guarantee are now funded by redirecting
+existing tax, the firm programme is short by about £30–39bn a year around 2031, and commitments must be
+scaled or phased to fit.

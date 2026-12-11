@@ -115,7 +115,7 @@ Budget treatment:
 
 ### 2. Lifetime care cap and means-test reform
 
-The previous adult social care charging reforms included an **£86,000** lifetime cap on eligible personal care costs. Government analysis estimated steady-state public cost at about **£3.7bn in 2027/28**, including illustrative Barnett consequentials.
+The previous adult social care charging reforms included an **£86,000** lifetime cap on eligible personal care costs. Government analysis estimated steady-state public cost at about **£3.7bn in 2027/28**, including illustrative Barnett consequentials (so it is a UK-wide figure; the England-only share is lower, which the [adult social care costs](./adult-social-care-costs.md) annex should reconcile).
 
 This provides a scale marker, not a final recommendation.
 
@@ -349,7 +349,7 @@ Illustrative gross package:
 Interpretation:
 
 - a **10% vice-duty earmark** at around **£2.4bn** could broadly fund the core dignity-and-community layer *if the whole earmark went to care*; under the Betterment Fund's 40/25/20/15 rule care receives about £0.6bn, so the rest of this layer falls to general taxation unless the allocation changes (see [cost register](./cost-register.md));
-- a **15% earmark** at around **£3.6bn** could fund a stronger version of that layer with some headroom.
+- a **15% earmark** at around **£3.6bn** would, *if all of it went to care*, fund a stronger version of that layer; under the 40/25/20/15 rule care receives about £0.9bn, so the rest comes from the care contribution.
 
 ### Full insurance layer including care-cap reform
 

@@ -101,10 +101,14 @@ route; they still contribute through the means test above the cap and through ge
 |---|---:|
 | 1% care contribution (R06), after small-employer protection, before knock-on effects: UK-wide 18.8–19.3, **England share (84%, est.)** | 15.8–16.2 |
 | Vice earmark, care share under 40/25/20/15 (R01) | 0.6–0.9 |
-| Surplus in 2028/29 (England), kept ring-fenced to care | 0.8 to 3.7 |
-| **Total** | **13.4–15.6** |
+| **Total available for England's care** | **16.4–17.1** |
+| Care spending (C01 plus C02) | 13.4–15.6 |
+| **Surplus in 2028/29, kept ring-fenced to care** | **0.8–3.7** |
 
-At the low end of the cost range the contribution and earmark could exceed the need by up to £2.3bn; that
+Under decision C47 the contribution is matched by equal cuts to income tax and National Insurance, so
+this money is redirected from existing taxes rather than added to the overall burden.
+
+At the low end of the cost range the contribution and earmark could exceed the need by up to £3.7bn; that
 surplus stays ring-fenced to care (improving access towards the Health Foundation's higher scenario)
 or the rate is trimmed. General taxation covers any residual, and the new revenue from the wealth tax and capital gains reform
 is committed to the framework's commitments first (see [tax revenue](./tax-revenue.md)).

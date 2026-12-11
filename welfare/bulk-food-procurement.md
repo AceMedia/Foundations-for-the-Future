@@ -78,7 +78,8 @@ distribution capacity and care to preserve dignity and choice. **Recommended.**
    Guarantee in [welfare](./welfare-and-wellbeing-reform.md). Scale lowers unit costs for every public
    buyer, and long contracts give British farmers a stable market. Separate bulk ranges serve
    different health and dietary needs (diabetic, coeliac, renal, allergy-safe, cultural and religious
-   diets), set with GPs and dietitians, and anonymised, consented data on what people choose guides
+   diets), set with GPs and dietitians, and anonymised data on what people choose, produced on a lawful public-task basis rather than consent
+   and published openly (decision C44), guides
    what is bought.
 2. **Build on existing infrastructure.** Expand government procurement networks, use school kitchens
    and community centres as local distribution points, draw on NHS dietician expertise, and use

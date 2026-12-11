@@ -64,7 +64,7 @@ buildings, fewer cladding scandals.
 An **Essentials Guarantee**: for people on working-age benefits the state handles rent, council tax,
 energy, water, food, household basics, phone and broadband, buying them in bulk, and people keep
 **£200 a month of flexible money** to enjoy life (today a single adult has about £86 left once the
-essentials are paid), mostly paid for by a narrow 1% wealth tax on fortunes above £10m. PIP stays cash. Disabled people get a Disability Employment Guarantee into work. Finland and others show
+essentials are paid), partly paid for by a narrow 1% wealth tax on fortunes above £10m (offset by lower taxes on work). PIP stays cash. Disabled people get a Disability Employment Guarantee into work. Finland and others show
 prevention costs less than crisis.
 → *[Welfare and well-being reform](welfare/welfare-and-wellbeing-reform.md)* ·
 *[Bulk food procurement](welfare/bulk-food-procurement.md)* ·
@@ -165,13 +165,15 @@ This framework is honest about both sides of the ledger. It generates **savings*
 makes **investments** those savings help fund. It is a reallocation of how Britain spends,
 not a free lunch.
 
-**New taxes, stated plainly.** The framework's two main new taxes are a **1% care contribution** on
-employees, employers and the self-employed (about £18–19bn a year, ring-fenced to care) and a **1% wealth
-tax on fortunes over £10m** (about £6–9bn a year, funding the Essentials Guarantee). The property tax
-replaces council tax and stamp duty rather than adding to them, capital gains reform closes
-loopholes rather than raising rates, a road charge replaces fuel duty as it falls, and harm-based vice
-duties are reformed rather than simply raised. Even so, the full programme is not yet affordable: the cost
-register shows a gap of about £6–15bn a year around 2031 that the consultation has to close.
+**Taxes, stated plainly.** The overall tax burden is held near today's level, about 38.6% of GDP
+(decision C47). The framework introduces a **1% care contribution** on employees, employers and the
+self-employed (about £19bn a year, ring-fenced to care) and a **1% wealth tax on fortunes over £10m**
+(about £6–9bn, for the Essentials Guarantee), but cuts income tax and National Insurance by the same
+amount, so most people pay no more in total. The property tax replaces council tax and stamp duty,
+capital gains reform closes loopholes rather than raising rates, a road charge replaces fuel duty as it
+falls, and harm-based vice duties are reformed rather than simply raised. Because the total does not
+rise, the commitments have to be paid for by redirecting existing tax and spending: the cost register
+shows a gap of about £30–39bn a year around 2031, so commitments must be scaled or phased to fit.
 
 **The fiscal rule.** Every new tax has to show why spending better, cutting waste or a lighter
 alternative cannot do the same job, except that a narrowly targeted tax may fund an essential social

@@ -141,7 +141,7 @@ HMRC or the OBR costs the package**; ending the death uplift is the measure most
 | Property tax replacing council tax and stamp duty | 0 (neutral by design) |
 | Wealth tax (R03), funding the Essentials Guarantee | +6.2 to +8.8 |
 | CGT base reform (R04) | 0 until costed |
-| **New revenue counted** | **+6.2 to +8.8** |
+| **New non-care revenue counted** (care is funded by its own contribution; both are offset by equal cuts to income tax and NI under C47) | **+6.2 to +8.8** |
 
 New revenue can only be spent once. Decided 11 December 2026: the wealth tax funds the **Essentials
 Guarantee** (decisions C34, C36); care is funded by its own contribution; aid and further housing are

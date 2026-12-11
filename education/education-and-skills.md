@@ -145,7 +145,8 @@ accounting rules for student loans), before graduate tax receipts built up. That
 fiscal rule.
 
 Instead: keep income-contingent repayment, cut interest to inflation only so balances stop growing
-in real terms, shorten the write-off period, and expand apprenticeships and employer-funded routes so
+in real terms, shorten the write-off period (these loan changes wait until the cost register shows
+the programme in balance, decision C42), and expand apprenticeships and employer-funded routes so
 fewer people need large loans. The cost of these changes (a higher share of lending not repaid) must be
 costed with DfE's loan model before the rates are fixed; issue #44.
 
