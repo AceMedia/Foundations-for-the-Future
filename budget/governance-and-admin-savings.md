@@ -46,8 +46,9 @@ from 1% by C55 to C57), with **2% as a stretch**. The 1% path alone is worth rou
 (*est.*); 1.7% is about £6.8–10.2bn and about £14–17bn by 2036/37. This is ambitious: ONS estimates public
 service productivity grew about 0.2% a year from 1997 to 2019, and the Treasury's Government Efficiency
 Framework separates productivity gains from cash-releasing savings; only audited cash-releasing savings
-count here. In the central case, 1.7% takes the Essentials Guarantee to every eligible household by
-2035/36 (1.6% would reach about 96%); 2% also funds most of the dental, hospital-backlog and roads additions
+count here. In the central case, 1.7% takes the Essentials Guarantee to about 93% of eligible households by
+2035/36 once earned settlement is costed in, with the rest joining as further savings are proven (C60);
+2% reaches everyone and funds about half of the dental, hospital-backlog and roads additions
 (see the [ten-year budget](./ten-year-budget.md)). Still to do: build the path up from each department's
 eligible spending base. Savings count only once audited by the National Audit Office and
 are never banked in advance. Line **S14** in the [cost register](./cost-register.md) shows it separately as

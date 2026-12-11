@@ -9,3 +9,5 @@ Two small, readable Python models behind the budget annexes. No dependencies; ru
 
 Every estimate is marked `EST` in the code. Official inputs are DWP 2026/27 benefit rates, DWP and NISRA
 Universal Credit statistics (August 2026), Defra Family Food and Ofgem.
+
+- `settlement_model.py`: earned settlement (C59) against the government's ten-year route; feeds line C21 and the ten-year budget.

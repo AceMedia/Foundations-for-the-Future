@@ -244,3 +244,9 @@ and public country-by-country reporting. Scored at zero (R07) until certified.
 and the Life in the UK test, with a three- or four-year fast track and fair treatment of carers, parents,
 students and disabled people. No recourse to public funds, including the Essentials Guarantee, until
 settlement; time on funds pauses the clock; fraud resets it. Fiscal effect not yet costed (C21).
+
+**Earned settlement costed; C60 (11 December 2026).** New `models/settlement_model.py`: about £0.6–1.3bn a
+year by 2032/33 against the government's ten-year route, mostly health surcharge and visa fees no longer
+paid, with £0.2–0.5bn in earlier benefits. Added to the ten-year model and cost register (2031/32 firm
+position now £15.3bn to £6.1bn short; £8.5bn short to £4.1bn spare at 1.7%). At 1.7% the guarantee now
+reaches about 93% by 2035/36. Shane kept 1.7% (C60); the rest join under the C53 gate.

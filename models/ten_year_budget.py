@@ -35,6 +35,12 @@ def c11_13(year):
     r = (0.3, 0.6) if year <= 2031 else (0.6, 1.2)
     return d[0] + h[0] + r[0], d[1] + h[1] + r[1]
 
+def settlement_cost(year):
+    p = pathlib.Path(__file__).with_name("settlement_model.py")
+    spec = importlib.util.spec_from_file_location("sm", p); m = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(m)
+    return m.cost(year)
+
 def household_core():
     p = pathlib.Path(__file__).with_name("essentials_household_model.py")
     spec = importlib.util.spec_from_file_location("hm", p); m = importlib.util.module_from_spec(spec)
@@ -76,6 +82,8 @@ def lines(year, core):
     nlo, nhi = c11_13(year)
     nlo, nhi = nlo * NHS_SHARE.get(year, 1.0), nhi * NHS_SHARE.get(year, 1.0)
     L["Dental, hospital backlog, roads (C11 to C13), after the guarantee"] = (-nhi, -nlo)
+    sl = settlement_cost(year)
+    L["Earned settlement at five years (C21, C59)"] = (-sl[1] * g, -sl[0] * g)
     a = ramp(year, 2028, 2029, 0.2, 0.5); L["AI in education (C18)"] = (-a[1], -a[0])
     ch = ramp(year, 2028, 2030, 0.5, 1.5); L["Childcare choice (C19)"] = (-ch[1], -ch[0])
     return L

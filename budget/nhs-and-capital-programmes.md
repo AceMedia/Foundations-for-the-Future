@@ -81,8 +81,8 @@ roads) would reduce that by £1.3–2.7bn but would not balance the programme on
 **Priority (C54 and C55).** The Essentials Guarantee is now funded ahead of the dental service,
 hospital backlog and roads (C11 to C13), which are paid only from what is left each year. Crisis cover,
 courts and the Disability Employment Guarantee (C14 to C16) stay protected and are not affected (C35).
-In the central case at the 1.7% efficiency target, C11 to C13 are fully funded to 2030/31, about
-a third in 2031/32, about a fifth in 2033/34 and 15% in 2035/36; at 2% they are 85–98% funded. Because the dental service has recurring staff costs, it should start in each area only when it
+In the central case at the 1.7% efficiency target, with earned settlement costed in, C11 to C13
+are funded fully only to 2030/31 and are then largely deferred; at 2% they are about half funded. Because the dental service has recurring staff costs, it should start in each area only when it
 can be sustained. See the [cost register](./cost-register.md).
 
 ## 5. What is still estimated

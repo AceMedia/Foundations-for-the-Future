@@ -6,13 +6,14 @@ code. Positive is money available, negative is cost.*
 
 > **Summary for the reader** (central case unless stated; coverage means eligible benefit households)
 > - **On the planned path** (the Essentials Guarantee reaching all eligible households by 2035/36), the
->   programme is about **£12.5–24.5bn a year short by 2036/37**, or £2.5–16.5bn short with 1% efficiency.
+>   programme is about **£13.3–26.2bn a year short by 2036/37**, or £3.3–18.2bn short with 1% efficiency.
 > - **Guarantee first (C54):** the dental service, hospital backlog and roads (C11 to C13) are funded
 >   only after the guarantee. Crisis cover, courts and the Disability Employment Guarantee (C14 to C16)
 >   stay protected, as C35 requires.
-> - **Efficiency target 1.7% a year (C55 to C57):** the guarantee reaches **every eligible household** by
->   2035/36, with C11 to C13 about a third funded in 2031/32 and 15% in 2035/36; the **2% stretch** funds
->   them at 85–98%.
+> - **Efficiency target 1.7% a year (C55 to C57, C60):** with earned settlement now costed (£0.6–1.3bn a
+>   year, C21), the guarantee reaches about **93%** of eligible households by 2035/36; the rest join as
+>   further audited savings are proven (C53). C11 to C13 are largely deferred; the **2% stretch** covers
+>   everyone and funds C11 to C13 at about half.
 > - **These are central-case projections, not assured outcomes.** In the pessimistic case every scenario
 >   is still £6–8bn a year short by 2036/37, so a contingency reserve and a shortfall rule are needed.
 > - **Care is close to self-funding** through its 1% contribution, with a gap of up to about £1.8bn in
@@ -23,15 +24,15 @@ code. Positive is money available, negative is cost.*
 | Year | Firm lines, low | Firm lines, high | Efficiency target (if audited) | With efficiency, low | With efficiency, high | Guarantee coverage |
 |---|---:|---:|---:|---:|---:|---:|
 | 2027/28 | +0.0 | +0.0 | 1.0–1.5 | +1.0 | +1.5 | 0% |
-| 2028/29 | -5.4 | -1.4 | 2.0–3.0 | -3.4 | +1.6 | 5% |
-| 2029/30 | -8.4 | -2.3 | 3.0–4.5 | -5.4 | +2.2 | 15% |
-| 2030/31 | -11.0 | -3.4 | 4.0–6.0 | -7.0 | +2.6 | 30% |
-| 2031/32 | -14.1 | -5.5 | 4.0–6.0 | -10.1 | +0.5 | 50% |
-| 2032/33 | -17.1 | -7.6 | 5.0–7.2 | -12.1 | -0.4 | 65% |
-| 2033/34 | -19.7 | -9.5 | 6.0–8.4 | -13.7 | -1.1 | 80% |
-| 2034/35 | -21.7 | -10.8 | 7.0–9.6 | -14.7 | -1.2 | 90% |
-| 2035/36 | -23.8 | -12.3 | 8.0–10.0 | -15.8 | -2.3 | 100% |
-| 2036/37 | -24.5 | -12.5 | 8.0–10.0 | -16.5 | -2.5 | 100% |
+| 2028/29 | -5.7 | -1.5 | 2.0–3.0 | -3.7 | +1.5 | 5% |
+| 2029/30 | -8.9 | -2.6 | 3.0–4.5 | -5.9 | +1.9 | 15% |
+| 2030/31 | -11.9 | -3.8 | 4.0–6.0 | -7.9 | +2.2 | 30% |
+| 2031/32 | -15.3 | -6.1 | 4.0–6.0 | -11.3 | -0.1 | 50% |
+| 2032/33 | -18.7 | -8.4 | 5.0–7.2 | -13.7 | -1.2 | 65% |
+| 2033/34 | -21.2 | -10.2 | 6.0–8.4 | -15.2 | -1.8 | 80% |
+| 2034/35 | -23.3 | -11.6 | 7.0–9.6 | -16.3 | -2.0 | 90% |
+| 2035/36 | -25.5 | -13.1 | 8.0–10.0 | -17.5 | -3.1 | 100% |
+| 2036/37 | -26.2 | -13.3 | 8.0–10.0 | -18.2 | -3.3 | 100% |
 
 ## Line by line
 
@@ -47,6 +48,7 @@ code. Positive is money available, negative is cost.*
   Housing to end temporary accommodation (C05): -1.89 to -1.89
   Crisis cover, courts, Disability Employment Guarantee (C14 to C16), protected: -1.60 to -0.90
   Dental, hospital backlog, roads (C11 to C13), after the guarantee: -2.72 to -1.33
+  Earned settlement at five years (C21, C59): -1.20 to -0.59
   AI in education (C18): -0.50 to -0.20
   Childcare choice (C19): -1.50 to -0.50
 
@@ -61,6 +63,7 @@ code. Positive is money available, negative is cost.*
   Housing to end temporary accommodation (C05): -1.89 to -1.89
   Crisis cover, courts, Disability Employment Guarantee (C14 to C16), protected: -1.60 to -0.90
   Dental, hospital backlog, roads (C11 to C13), after the guarantee: -4.37 to -2.13
+  Earned settlement at five years (C21, C59): -1.69 to -0.84
   AI in education (C18): -0.50 to -0.20
   Childcare choice (C19): -1.50 to -0.50
 ```
@@ -72,15 +75,15 @@ Coverage rises each year only if the central case, with audited efficiency, stay
 | Year | Affordable guarantee coverage | Central balance with efficiency |
 |---|---:|---:|
 | 2027/28 | 0% | +1.2 |
-| 2028/29 | 0% | -0.4 |
-| 2029/30 | 0% | -0.0 |
-| 2030/31 | 9% | +0.0 |
-| 2031/32 | 9% | -0.3 |
-| 2032/33 | 9% | +0.0 |
-| 2033/34 | 16% | +0.0 |
-| 2034/35 | 22% | +0.1 |
-| 2035/36 | 25% | +0.0 |
-| 2036/37 | 25% | -0.2 |
+| 2028/29 | 0% | -0.6 |
+| 2029/30 | 0% | -0.5 |
+| 2030/31 | 3% | +0.0 |
+| 2031/32 | 3% | -0.6 |
+| 2032/33 | 3% | -0.5 |
+| 2033/34 | 5% | +0.1 |
+| 2034/35 | 12% | +0.0 |
+| 2035/36 | 14% | +0.1 |
+| 2036/37 | 14% | -0.1 |
 
 ## What drives it
 
@@ -134,17 +137,17 @@ gives the guarantee its planned rollout first and funds C11 to C13 from whatever
 | Year | Guarantee coverage | C11 to C13 funded | C11 to C13, £bn | Central balance |
 |---|---:|---:|---:|---:|
 | 2027/28 | 0% | 100% | 0.0 | +1.2 |
-| 2028/29 | 5% | 36% | 0.5 | +0.0 |
-| 2029/30 | 15% | 2% | 0.0 | +0.0 |
-| 2030/31 | 26% | 3% | 0.1 | +0.0 |
-| 2031/32 | 26% | 0% | 0.0 | -0.2 |
-| 2032/33 | 32% | 3% | 0.1 | +0.0 |
-| 2033/34 | 40% | 3% | 0.1 | +0.0 |
-| 2034/35 | 48% | 1% | 0.0 | +0.0 |
-| 2035/36 | 52% | 0% | 0.0 | +0.0 |
-| 2036/37 | 52% | 0% | 0.0 | -0.3 |
+| 2028/29 | 5% | 21% | 0.3 | +0.0 |
+| 2029/30 | 11% | 2% | 0.0 | +0.0 |
+| 2030/31 | 20% | 2% | 0.0 | +0.0 |
+| 2031/32 | 20% | 0% | 0.0 | -0.4 |
+| 2032/33 | 22% | 2% | 0.1 | +0.0 |
+| 2033/34 | 30% | 2% | 0.1 | +0.0 |
+| 2034/35 | 38% | 0% | 0.0 | +0.0 |
+| 2035/36 | 41% | 3% | 0.1 | +0.0 |
+| 2036/37 | 41% | 0% | 0.0 | -0.2 |
 
-- Coverage rises from about 25% (gated path) to about **52%** by the mid-2030s.
+- Coverage rises from about 14% (gated path) to about **41%** by the mid-2030s.
 - **C11 to C13 almost stop from 2029/30.** Core NHS budgets are untouched, and C14 to C16 continue.
 - 2036/37 shows a small deficit because coverage is never withdrawn once reached.
 
@@ -157,18 +160,18 @@ tougher care figures (C57), with **2% as a stretch**. The table reruns the prior
 
 | Efficiency a year | 2030/31 | 2031/32 | 2033/34 | 2035/36 | 2036/37 | Efficiency in 2036/37, £bn | Pessimistic balance 2036/37 |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| 1.00% | 26 / 3 | 26 / 0 | 40 / 3 | 52 / 0 | 52 / 0 | 9.0 | -5.9 |
-| 1.25% | 30 / 48 | 35 / 4 | 56 / 1 | 70 / 2 | 70 / 0 | 11.2 | -6.2 |
-| 1.50% | 30 / 100 | 47 / 1 | 72 / 0 | 89 / 0 | 89 / 0 | 13.5 | -6.7 |
-| 1.60% | 30 / 100 | 50 / 9 | 78 / 1 | 96 / 2 | 96 / 0 | 14.4 | -6.8 |
-| 1.70% | 30 / 100 | 50 / 34 | 80 / 18 | 100 / 15 | 100 / 2 | 15.3 | -6.6 |
-| 2.00% | 30 / 100 | 50 / 100 | 80 / 93 | 100 / 98 | 100 / 85 | 18.0 | -7.8 |
+| 1.00% | 20 / 2 | 20 / 0 | 30 / 2 | 41 / 3 | 41 / 0 | 9.0 | -6.1 |
+| 1.25% | 30 / 12 | 30 / 0 | 46 / 1 | 60 / 1 | 60 / 0 | 11.2 | -6.6 |
+| 1.50% | 30 / 80 | 39 / 0 | 61 / 3 | 79 / 0 | 79 / 0 | 13.5 | -7.1 |
+| 1.60% | 30 / 100 | 43 / 3 | 68 / 0 | 86 / 1 | 86 / 0 | 14.4 | -7.2 |
+| 1.70% | 30 / 100 | 48 / 0 | 74 / 1 | 93 / 3 | 93 / 0 | 15.3 | -7.3 |
+| 2.00% | 30 / 100 | 50 / 63 | 80 / 52 | 100 / 60 | 100 / 46 | 18.0 | -7.8 |
 
 **Reading it:**
-- **1.7% a year (the target)** reaches every eligible household by 2035/36, with a little margin over
-  the threshold of about 1.65%. C11 to C13 are about a third funded in 2031/32 and 15% in 2035/36.
-- **1.6%** would reach about 96%, and **1.5%** about 89%.
-- **2% a year** funds the full guarantee and C11 to C13 at 85–98%.
+- **1.7% a year (the target)** reaches about 93% of eligible households by 2035/36 once earned
+  settlement is costed in. Shane chose to keep 1.7% rather than raise it again (C60): the last 7% join
+  as further audited savings are proven, under the existing gate (C53). C11 to C13 are largely deferred.
+- About **1.8%** would reach everyone; **2%** reaches everyone and funds C11 to C13 at about half.
 - **Pessimistic case:** every row is still about £6–8bn short in 2036/37. These are central-case
   projections, so the Green Paper proposes a **contingency reserve** and a **shortfall rule**: if audited
   efficiency falls short, new regions stop joining first, then C11 to C13 slow; households already on the

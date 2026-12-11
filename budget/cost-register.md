@@ -55,7 +55,7 @@ checked independently.
 | C18 | Education for the age of AI (teacher training, tools, learning accounts) | C | Recurring | New | 0.2 | 0.5 | – | L | [education](../education/education-and-skills.md) |
 | C19 | Childcare choice, including parental care and public places where the market fails | C | Recurring | New | 0.5 | 1.5 | – | L | [childcare](../education/childcare-and-families.md) |
 | C20 | SEND deficit write-off, one-off, tied to formula reform | C | One-off (not in annual totals) | New | 3.0 | 5.0 | – | L | [childcare](../education/childcare-and-families.md) |
-| C21 | Earned settlement at five years (three or four on the fast track) rather than the government's ten (C59): earlier benefit entitlement against tax from people kept in work | C | Not yet costed | New | 0 | 0 | WELFARE | H | [immigration](../immigration/immigration.md) |
+| C21 | Earned settlement at five years (three or four on the fast track) rather than the government's ten (C59): earlier benefits plus health surcharge and visa fees no longer paid; retention gains scored at zero | C | Recurring, full from 2032/33 | New | 0.6 | 1.3 | WELFARE | H | [immigration](../immigration/immigration.md) |
 | C05 | Housing build-out: net cost of homes (debt service less net rent); capital £4.8–12.1bn/yr financed; target: end TA by 2031; further homes conditional on cost-effectiveness | C | Recurring, rising | New, on top of Govt £1.5bn | 0.27 (2028) | 1.9 (2031); up to 4.3 (2037) if 30k/yr continued | HOUSING | L | [housing-savings](./housing-savings.md) |
 | C06 | BBC protected-core grant | C | Recurring, replaces licence | New | 1.8 | 3.4 | BBC | L | [bbc-funding](./bbc-funding.md) |
 | C08 | Restore aid towards 0.7% of GNI, **conditional on fiscal room and results**; ceiling if stepped 0.1 points a year from 2028 | C | Recurring, conditional | New | 0 | 14.6 (2031 ceiling) | ASYLUM-ODA | M | [aid-restoration](./aid-restoration.md) |
@@ -136,13 +136,14 @@ prudent low end, and lines that overlap are counted once.
 | Tax-neutral offset for the wealth tax only (C48): income tax and NI cut to match | −6.2 | −6.2 |
 | Crisis cover, courts, Disability Employment Guarantee (C14 to C16), protected (C35) | −1.6 | −0.9 |
 | Dental, hospital backlog, roads (C11 to C13), phased (C35), funded after the guarantee (C54) | −2.72 | −1.33 |
+| Earned settlement at five years (C21, C59), 80% phased in | −1.2 | −0.59 |
 | Education for the age of AI (C18) | −0.5 | −0.2 |
 | Childcare choice (C19) | −1.5 | −0.5 |
-| **Net additional cash available (firm lines)** | **−14.1** | **−5.5** |
+| **Net additional cash available (firm lines)** | **−15.3** | **−6.1** |
 | Efficiency on the 1% path (C51), *only if delivered and audited* | +4.0 | +6.0 |
-| **Net position with 1% efficiency** | **−10.1** | **+0.5** |
+| **Net position with 1% efficiency** | **−11.3** | **−0.1** |
 | Efficiency at the 1.7% target (C57), *only if delivered and audited* | +6.8 | +10.2 |
-| **Net position with 1.7% efficiency** | **−7.3** | **+4.7** |
+| **Net position with 1.7% efficiency** | **−8.5** | **+4.1** |
 
 **What changed in the reconciliation.** The guarantee and the protected disability and carer amounts now
 come from the household model and are uprated to 2031/32 cash (the old snapshot used earlier, lower
@@ -154,7 +155,7 @@ funded first, in the central case most of C11 to C13 is in fact deferred from ab
 efficiency runs well above the target (see the [ten-year budget](./ten-year-budget.md)).
 
 **Full rollout sensitivity.** At full coverage the guarantee adds a further £5.4–6.1bn in 2031/32, so the
-firm position would be about **£20bn to £11bn short**, or **£13bn to £1bn short** at 1.7% efficiency.
+firm position would be about **£21bn to £11.5bn short**, or **£14.5bn to £1.5bn short** at 1.7% efficiency.
 That is why further regions join only when the register shows room (decision C53).
 
 **Efficiency overlap.** S14 shares overlap keys with S06 and S09 (admin and procurement). It counts only
@@ -183,9 +184,9 @@ dropped (C50), England's care money is £17.2–17.6bn against £15.6–19.0bn o
 | CGT base reform (R04) | not yet costed (revenue) |
 | Student loan reform (C17), gated by decision C42 | −1.0 to −2.0 |
 
-**Reading it.** In 2031/32 the firm programme runs from **about £14bn short to about £5.5bn short**;
-from **about £10bn short to £0.5bn spare** with 1% efficiency; and from **about £7bn short to £5bn
-spare** at the 1.7% target. The care contribution adds to the tax burden (about 39.1% of GDP against the
+**Reading it.** In 2031/32 the firm programme runs from **about £15bn short to about £6bn short**;
+from **about £11bn short to break-even** with 1% efficiency; and from **about £8.5bn short to £4bn
+spare** at the 1.7% target. Earned settlement (C21) adds £0.6–1.2bn of this. The care contribution adds to the tax burden (about 39.1% of GDP against the
 OBR forecast of 38.6% for 2031/32); the wealth tax is offset by equal cuts to income tax and NI; the
 Essentials Guarantee reaches about half of eligible households by 2031; and the vice earmark is dropped.
 Conditional aid, a BBC grant, more housing and student loan reform still wait for a positive balance.

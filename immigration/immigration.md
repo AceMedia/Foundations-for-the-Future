@@ -155,8 +155,13 @@ they reapply. Every adult dependant meets their own English and character milest
 
 **What it costs and saves.** Settling people after five years rather than ten brings forward their
 entitlement to benefits, which is a cost; but the work milestone means most people settling are in
-work and paying tax, and faster settlement keeps skilled workers here. The net effect has **not yet
-been costed** and is scored at zero until it is (line C21 in the [cost register](../budget/cost-register.md)).
+work and paying tax, and faster settlement keeps skilled workers here. Costed against the
+government's ten-year route (after its own reductions), C59 costs about **£0.6–1.3bn a year** once fully
+running in 2032/33: about £0.2–0.5bn in earlier benefits, including the Essentials Guarantee, and the
+rest in health surcharge and visa fees no longer paid. People who would keep skills here because
+settlement is quicker are a real gain, scored at zero. The government's own data suggest its ten-year
+rule saves only about £600m over ten years, far below the £10bn first cited.[^settle-cost] See line C21 in the
+[cost register](../budget/cost-register.md) and [`models/settlement_model.py`](../models/settlement_model.py).
 
 ---
 
@@ -231,3 +236,4 @@ organisers is more effective than prosecuting migrants.
 faster processing, streamlined procedures, and targeted enforcement. (indicative)
 [^dev-iab]: Home Office (2026), *Immigration and Asylum Bill: overarching factsheet*. Lords 2nd reading pending, 11 December 2026. https://www.gov.uk/government/publications/immigration-and-asylum-bill-2026-factsheets/immigration-and-asylum-bill-overarching-factsheet
 [^dev-settle]: Home Office (12 November 2026), *A fairer pathway to settlement: government response*. https://www.gov.uk/government/consultations/earned-settlement/outcome/a-fairer-pathway-to-settlement-government-response-to-the-consultation
+[^settle-cost]: Home Office, *Immigration system statistics, year ending June 2026* (199,628 settlement grants); Davidson Morris (2026), *Cost savings of proposed earned settlement: £600m not £10bn*, drawing on Migration Advisory Committee data (about £2,000 per worker and £4,000 per dependant over five years). Secondary source; check against the official impact assessment when published. https://www.davidsonmorris.com/cost-savings-of-proposed-earned-settlement-600m-not-10bn/
