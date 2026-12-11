@@ -72,22 +72,27 @@ distribution capacity and care to preserve dignity and choice. **Recommended.**
 
 ## The proposals (under the lead option)
 
-1. **Build on existing infrastructure.** Expand government procurement networks, use school kitchens
+1. **Feed the Essentials Guarantee.** Extend the public food systems that already buy for schools,
+   hospitals, prisons and the armed forces so they can supply households on working-age benefits with
+   a choice of staples and household basics, delivered or collected, as part of the Essentials
+   Guarantee in [welfare](./welfare-and-wellbeing-reform.md). Scale lowers unit costs for every public
+   buyer, and long contracts give British farmers a stable market.
+2. **Build on existing infrastructure.** Expand government procurement networks, use school kitchens
    and community centres as local distribution points, draw on NHS dietician expertise, and use
    existing delivery networks, rather than building from scratch.
-2. **Phase from emergency to universal basics.** Replace food-bank provision with dignified
+3. **Phase from emergency to universal basics.** Replace food-bank provision with dignified
    government emergency packages, then offer basic packages (grains, pulses, oils, tinned goods) below
    an income threshold, then expand to fresh produce and specialist diets.
-3. **Segment by need.** Use bulk buying for efficiency but tailor packages: children and early years,
+4. **Segment by need.** Use bulk buying for efficiency but tailor packages: children and early years,
    working-age adults, older people, end-of-life and frailty, medical diets, and recovery, so the
    procurement backbone is shared while needs are met.
-4. **Fair-trade partnerships with origin countries.** Buy staples directly from countries that supply
+5. **Fair-trade partnerships with origin countries.** Buy staples directly from countries that supply
    workers and refugees, supporting rural development there and securing diverse supply here, in step
    with the two-way [seasonal migration](../immigration/seasonal-migration.md) exchange.
-5. **Rehabilitation work pathways.** Use supervised, accredited food-growing, packing, kitchen, and
+6. **Rehabilitation work pathways.** Use supervised, accredited food-growing, packing, kitchen, and
    logistics work as a route into lawful employment, in step with
    [rehabilitation](../justice/rehabilitation-through-public-service.md).
-6. **Back British produce.** Use procurement preferences to give British farmers guaranteed markets,
+7. **Back British produce.** Use procurement preferences to give British farmers guaranteed markets,
    in step with [environment and farming](../environment/environment-and-farming.md).
 
 ---

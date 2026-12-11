@@ -106,3 +106,16 @@ northern base by relocation first. New sections: Disability Employment Guarantee
 of AI, parents first in childcare, care entitlements, and a stronger assisted dying stance (no one
 should suffer; never a cost saving). Factual fixes: HMRC year columns, BBC double counting, sanctions
 evidence, overclaims, stale figures. The net position was rebuilt from the cost register.
+
+## Addendum: the Essentials Guarantee (11 December 2026)
+
+Shane clarified the framework's core welfare idea: the state handles the essentials in bulk and people
+keep more genuinely free money than they have left today. Decision C33: for working-age Universal Credit
+households (including carers), rent, council tax, energy, water, food and household basics, phone and
+broadband are handled directly through expanded public procurement (schools, NHS, prisons, armed
+forces food systems); people keep £200 a month of free money (single adult), never reduced by
+sanctions; default with needs-based exemptions; PIP stays cash; Pension Credit recipients may opt in.
+A single adult goes from about £111 a month left after essentials to £200. Cost about £6.8bn a year
+(roughly cost-neutral at about £114). Carried through welfare, disability, pensions, bulk food, energy,
+housing, README, map, cost register and consolidated position; the firm programme now shows a
+£3–11bn a year shortfall to be closed under the fiscal rule.

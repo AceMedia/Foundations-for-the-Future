@@ -9,11 +9,13 @@
 >   widespread, and food bank use has become permanent.
 > - **The options:** keep cash-and-hope, give more cash through a universal basic income, or provide
 >   the essentials directly.
-> - **Lead option:** **cash stays the default, with a protected basic living and well-being allowance
->   for everyone on benefits, including disability benefits, so life is about more than survival;
->   anyone can opt in to cheaper bulk-procured food and energy**, alongside secure social homes and
->   personal-development support (revised 11 December 2026).
-> - **Timeline:** build the opt-in schemes and the allowance over a parliament.
+> - **Lead option:** an **Essentials Guarantee**. For people on working-age benefits, the state handles
+>   the essentials directly (rent, council tax, energy, water, food and household basics, phone and
+>   broadband), buying them in bulk more cheaply than any household can, and passes the saving back.
+>   People keep **£200 a month of free money** (single adult, more for families) for whatever makes
+>   life worth living: a streaming subscription, the cinema, treats, a hobby. Today a single adult has
+>   about £111 left once the essentials are paid. PIP stays cash on top.
+> - **Timeline:** pilot in a few areas from year 2, national over a parliament.
 >
 > *Costings are indicative; the detailed figures live in the budget files.*
 
@@ -77,17 +79,17 @@ and unconditional. *Cons:* in a market short of affordable housing and energy, m
 swallowed by rent and bills without fixing supply, and it does not secure the essentials people
 actually need. Not the lead.
 
-**Option 3: Direct provision by default.** Secure housing, bills and food in kind for everyone on
-benefits. *Pros:* guarantees stability and buys essentials cheaply. *Cons:* takes choice away from
-adults, risks leaving too little spendable cash, and means running two systems. Not the lead.
+**Option 3: Cash by default with opt-in provision.** People keep all their money and can choose
+bulk-procured essentials. *Pros:* maximum choice. *Cons:* most people stay on the treadmill of juggling
+rent, bills and food from one payment, and the state buys nothing in bulk, so there is no saving to
+pass back. Not the lead.
 
-**Option 4: Cash by default, a protected well-being allowance, and opt-in provision *(lead option)*.**
-People keep control of their money. Everyone on benefits, including disability benefits, gets a basic
-living and well-being allowance that is never reduced by sanctions or deductions, so there is always
-money for a social life, a hobby, a trip out. Anyone can opt in to bulk-procured food and a social
-energy tariff that cost less than buying alone. *Pros:* dignity, choice, lower admin, and cheaper
-essentials for those who want them. *Cons:* the allowance costs money and the opt-in schemes need
-building. **Recommended** (decided 11 December 2026).
+**Option 4: The Essentials Guarantee *(lead option)*.** The state takes on the essentials and pays
+for them in bulk; people keep a larger amount of genuinely free money than they have left today.
+*Pros:* security (the home, heat, food and connection are never at risk), lower cost per household
+through bulk buying, an end to arrears and food-bank crises, and more money left over for enjoying
+life. *Cons:* less control over how essentials are bought, a major delivery programme, and a cost of
+about £6.8bn a year at £200 of free money. **Recommended** (decided 11 December 2026).
 
 ---
 
@@ -95,20 +97,26 @@ building. **Recommended** (decided 11 December 2026).
 
 1. **Secure homes.** Housing support moves over time into social homes the state owns, starting with
    ending temporary accommodation, in step with the [housing chapter](../housing/housing-policy.md).
-2. **A basic living and well-being allowance for everyone on benefits.** A protected part of every
-   benefit award, including disability benefits, that can never be reduced by sanctions, debt
-   deductions or in-kind schemes, set so people can enjoy life, not just survive it. The amount is for
-   consultation; each £10 a week for about 7 million households costs roughly £3.6bn a year if it is
-   added on top of current awards, or nothing extra if it is carved out of them and protected (see
-   [welfare savings](../budget/welfare-savings.md)).
-3. **Opt-in essentials at lower cost.** Anyone can choose a social energy tariff with a metered
-   allowance, and food from bulk procurement with tailored nutrition, paid from their award at below
-   retail cost, in step with [bulk food procurement](./bulk-food-procurement.md). Choosing it is
-   voluntary and reversible.
-4. **Personal development, not sanctions.** Replace punitive assessments and sanctions with training,
+2. **The Essentials Guarantee.** For everyone on working-age Universal Credit, including carers, the
+   state handles rent and council tax (paid direct, so the home is secure), energy and water (a
+   metered allowance on a social tariff), food and household basics (a choice of bulk-procured staples,
+   toiletries and cleaning products, delivered or collected, built on the public food systems that
+   already feed schools, hospitals, prisons and the armed forces, see
+   [bulk food procurement](./bulk-food-procurement.md)), and phone and broadband (a social tariff).
+   Pensioners on Pension Credit can choose to join; the state pension stays cash.
+3. **£200 a month of free money.** On top of the essentials, a single adult keeps £200 a month (scaled
+   up for couples and children) to spend however they like. It is never reduced by sanctions or debt
+   deductions. Today a single adult on Universal Credit has about £111 a month left once the essentials
+   are paid; under the guarantee they have £200 and the essentials are secure. Disability extra-cost
+   payments (PIP) stay as cash on top, so disabled people control their own adjustments. See
+   [welfare savings](../budget/welfare-savings.md).
+4. **Fit the model to the person.** Where bulk provision does not fit (medical or religious diets,
+   disability needs, domestic abuse, rural areas without delivery), people get tailored provision or
+   cash instead, decided quickly and without a fight.
+5. **Personal development, not sanctions.** Replace punitive assessments and sanctions with training,
    apprenticeships, volunteering, and coaching, and for those who cannot work, support focused on
    quality of life, linking to [disability policy](./disability-policy.md).
-5. **Easy, non-punitive recovery and medical relief.** Build confidential routes into addiction
+6. **Easy, non-punitive recovery and medical relief.** Build confidential routes into addiction
    treatment, treat relapse as a health setback, and ensure clinically prescribed cannabis and
    related products face low or zero vice duty so patients are not priced like leisure consumers, in
    step with [vice taxation](../health/vice-taxation-and-betterment.md).
@@ -119,8 +127,12 @@ building. **Recommended** (decided 11 December 2026).
 
 Securing essentials directly cuts the money wasted on landlord subsidies, preventable NHS costs, and
 emergency food aid, and shifts welfare from crisis management to building public assets and human
-capacity. People are left with more disposable income, not less, because rent, food, and bills are
-covered. The figures belong in the budget files and the welfare-savings file.
+capacity. People are left with more free money, not less: a single adult goes from about £111 a month left after
+the essentials to £200, with the essentials secure. The cost is honest: about **£6.8bn a year** at £200
+a month, because bulk buying saves less than the extra free money adds; at about £114 a month the
+guarantee would be roughly cost-neutral, and each £10 a month is about £0.8bn. Against that sit fewer
+evictions and rent arrears, less food-bank and crisis spending, and warmer, healthier homes, counted
+as avoided costs, not cash. The working is in [welfare savings](../budget/welfare-savings.md).
 
 ---
 
@@ -128,15 +140,18 @@ covered. The figures belong in the budget files and the welfare-savings file.
 
 - **Years 1-3:** begin redirecting housing support into council housing; pilot direct food provision
   and the well-being budget; replace sanctions with development support.
-- **Years 3-7:** scale the opt-in food and energy schemes and the social housing supply; embed recovery support.
+- **Years 2-7:** pilot the Essentials Guarantee in a few areas, then roll it out nationally alongside the social housing supply; embed recovery support.
 - **Years 7-10:** a welfare system that secures essentials directly and invests in people.
 
 ---
 
 ## Risks and mitigations
 
-- **Direct provision feeling paternalistic.** *Mitigation:* secure essentials but expand cash freedom
-  through the well-being budget.
+- **The guarantee feeling paternalistic.** *Mitigation:* people end up with more free money than
+  today, choose from a range rather than receive a parcel, and get tailored provision or cash where
+  bulk does not fit.
+- **Delivery failure.** *Mitigation:* pilot first, keep a cash fallback if a supply fails, and publish
+  quality and satisfaction measures.
 - **Delivery systems not ready.** *Mitigation:* build alongside the housing and food chapters and
   phase the rollout.
 - **Well-being budget misuse.** *Mitigation:* light accountability and positive reinforcement, not
@@ -147,7 +162,7 @@ covered. The figures belong in the budget files and the welfare-savings file.
 ## Consultation questions
 
 1. Which essentials should be secured directly first: housing, bills, or food?
-2. How should the well-being budget work, and with what accountability?
+2. What should the free-money amount be, and what should count as an essential?
 3. How do we replace sanctions with support that actually moves people into work?
 4. How should prescribed cannabis and recovery support be built into welfare?
 

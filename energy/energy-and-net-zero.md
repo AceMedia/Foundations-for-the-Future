@@ -86,18 +86,21 @@ power. *Cons:* too slow and expensive to rely on alone for the next decade.
 
 ## The proposals (under the lead option)
 
-1. **Fix the grid first.** Treat grid connections and storage as the priority, so clean power
+1. **A social tariff for the Essentials Guarantee.** Households on working-age benefits get a metered
+   energy allowance on a social tariff, bought in bulk through the Essentials Guarantee in
+   [welfare](../welfare/welfare-and-wellbeing-reform.md), with use above the allowance billed normally.
+2. **Fix the grid first.** Treat grid connections and storage as the priority, so clean power
    already built or planned can actually reach homes and businesses and start cutting bills.
-2. **Back new nuclear, including SMRs.** Commit to a steady nuclear programme for firm low-carbon
+3. **Back new nuclear, including SMRs.** Commit to a steady nuclear programme for firm low-carbon
    power, backing small modular reactors as a faster, more standardised route alongside larger
    plants.
-3. **Build out renewables.** Keep expanding offshore wind and solar, where Britain has a real
+4. **Build out renewables.** Keep expanding offshore wind and solar, where Britain has a real
    advantage and the cheapest new power.
-4. **Cut bills and decarbonise heat.** Reduce dependence on volatile gas: scale up heat pumps and a
+5. **Cut bills and decarbonise heat.** Reduce dependence on volatile gas: scale up heat pumps and a
    warm-homes retrofit programme (see [housing](../housing/housing-policy.md)) so home heating comes
    off gas over time and demand falls, and reform the electricity market to loosen the link between the
    gas price and the power price, so households see the benefit of cheap renewables sooner.[^gas]
-5. **Keep the goal, judge the pace by bills and security.** Hold to net zero, but measure progress
+6. **Keep the goal, judge the pace by bills and security.** Hold to net zero, but measure progress
    by affordability and reliability, not slogans, so the public stays with it.
 
 ---

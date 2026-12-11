@@ -133,25 +133,28 @@ delivery, and building on the tenant security already delivered by the Renters' 
 
 ## The proposals (under the lead option)
 
-1. **Build the right homes, beautifully.** Fund councils and housing associations to deliver
+1. **Rent paid direct under the Essentials Guarantee.** For households on working-age benefits, rent
+   and council tax are paid straight to the landlord and council, so arrears and evictions for unpaid
+   rent end (see [welfare](../welfare/welfare-and-wellbeing-reform.md)).
+2. **Build the right homes, beautifully.** Fund councils and housing associations to deliver
    mixed-tenure, mixed-income communities on the Vienna model, avoiding concentrated
    deprivation. Require high standards of safety, insulation, and design: attractive,
    mid-rise (5–8 storey) development rather than either sprawl or grim towers.[^riba]
-2. **Retrofit the existing stock.** Britain has some of Europe's oldest, leakiest homes.
+3. **Retrofit the existing stock.** Britain has some of Europe's oldest, leakiest homes.
    A national retrofit programme (insulation, glazing, modern heating) would cut bills by
    several hundred pounds a year per home, reduce the £1.4bn NHS cost of cold housing, and
    create steady regional work.[^bre-nhs][^ifg] Procure at scale alongside schools, hospitals,
    and prisons to drive down unit costs.
-3. **Make the new tenancy regime work.** With Section 21 abolished,[^rra] focus on
+4. **Make the new tenancy regime work.** With Section 21 abolished,[^rra] focus on
    *implementation*: a functioning possession route through the courts, a fair-rent dispute
    mechanism, and enforcement of standards so security does not come at the cost of supply.
-4. **Reform finance and ownership.** Prioritise first-time UK buyers in new developments,
+5. **Reform finance and ownership.** Prioritise first-time UK buyers in new developments,
    curb speculative bulk purchases, and expand shared-equity and cooperative models so people
    can build a stake without taking on unmanageable debt.
-5. **Use public land productively.** Develop surplus public land for affordable homes rather
+6. **Use public land productively.** Develop surplus public land for affordable homes rather
    than selling it cheaply; give local authorities the funds and autonomy to build for local
    need.
-6. **House new arrivals fairly.** Allocate on the basis of genuine spare capacity, not at
+7. **House new arrivals fairly.** Allocate on the basis of genuine spare capacity, not at
    the expense of citizens already in need, using under-used stock in towns that want
    regeneration, with refurbishment and integration support, as Canada does.[^canada]
 

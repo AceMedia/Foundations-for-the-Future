@@ -74,18 +74,22 @@ capital. *Pros:* affordable, predictable, fair between generations, still protec
 
 ## The proposals (under the lead option)
 
-1. **Replace the triple lock with a double lock.** Uprate the state pension by the higher of
+1. **The Essentials Guarantee is open to pensioners who want it.** The state pension stays cash: it is
+   earned. Pensioners on Pension Credit can choose to have rent, council tax, energy, water, food and
+   basics handled in bulk, keeping more free money for themselves (see
+   [welfare](./welfare-and-wellbeing-reform.md)).
+2. **Replace the triple lock with a double lock.** Uprate the state pension by the higher of
    earnings or inflation, dropping the arbitrary 2.5% floor, so it tracks the country fairly and
    sustainably.
-2. **Lift private saving to adequacy.** Raise automatic-enrolment contributions over time toward
+3. **Lift private saving to adequacy.** Raise automatic-enrolment contributions over time toward
    a level that actually funds a decent retirement, with care for lower earners.
-3. **Put pension capital to work.** Encourage pension funds to invest more in domestic
+4. **Put pension capital to work.** Encourage pension funds to invest more in domestic
    infrastructure and growth, on the Canadian and Australian model, with safeguards that always
    put savers first and no reckless compulsion.
-4. **Tie the pension age to longevity, transparently.** Review the state pension age against life
+5. **Tie the pension age to longevity, transparently.** Review the state pension age against life
    expectancy openly and with long notice, recognising that healthy life expectancy varies by
    region and occupation.
-5. **Support working longer by choice.** Help older people who want to keep working to do so,
+6. **Support working longer by choice.** Help older people who want to keep working to do so,
    rather than treating retirement as a single cliff edge.
 
 ---

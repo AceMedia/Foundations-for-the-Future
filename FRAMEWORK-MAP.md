@@ -18,7 +18,7 @@ This file maps the current documents, shows the strongest cross-links, and sugge
 |---|---|---|---|
 | Overview | [README.md](./README.md) | Public entry point and short manifesto | All major chapters |
 | Housing | [housing/housing-policy.md](./housing/housing-policy.md) | Secure homes, lower rent subsidy leakage, retrofit, health prevention | Welfare, health savings, end-of-life adaptations, economy |
-| Welfare | [welfare/welfare-and-wellbeing-reform.md](./welfare/welfare-and-wellbeing-reform.md) | Secure essentials, direct provision, well-being, recovery support | Bulk food, vice taxation, housing, end-of-life support |
+| Welfare | [welfare/welfare-and-wellbeing-reform.md](./welfare/welfare-and-wellbeing-reform.md) | Essentials Guarantee: rent, bills, food, basics and connection handled in bulk; £200 a month free money; PIP stays cash | Bulk food, vice taxation, housing, end-of-life support |
 | Food | [welfare/bulk-food-procurement.md](./welfare/bulk-food-procurement.md) | Lower-cost nutrition, food security, procurement infrastructure | Welfare, health, immigration seasonal work, justice rehabilitation, end-of-life meals |
 | Health | [health/nhs-and-public-health.md](./health/nhs-and-public-health.md) | Prevention, health framing, vice as regulated public-health issue | Vice taxation, bulk food, end-of-life care, health savings |
 | Vice taxation | [health/vice-taxation-and-betterment.md](./health/vice-taxation-and-betterment.md) | Regulate adult vice, tax harm, fund health, care, recovery, and dignity | Welfare, health, governance, economy, end-of-life care |

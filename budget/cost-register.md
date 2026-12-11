@@ -46,8 +46,7 @@ checked independently.
 | C01 | Dementia and end-of-life care guarantee | C | Recurring | New | 5.2 | 7.4 | CARE, VICE | M | [social-care-and-end-of-life-savings](./social-care-and-end-of-life-savings.md) |
 | C02 | Adult social care settlement (demand, fair fees, Band 3 pay), net of govt £0.5bn, 2028/29 | C | Recurring | New | 8.2 | 8.2 | CARE | M | [adult-social-care-costs](./adult-social-care-costs.md) |
 | C03 | Defence: government baseline (about £80bn by 2029); 3.5% by 2035 needs about £25bn more | C | Recurring | Govt baseline, not counted as new | 0 | 0 | – | M | [defence](../defence/defence-and-aid-resilience.md) |
-| C04 | Opt-in direct provision, per million households choosing it | C | Recurring, net of cash replaced | New | 0.15 | 1.4 | WELFARE-ADMIN, FOOD | L | [welfare-savings](./welfare-savings.md) |
-| C09 | Basic living and well-being allowance, per £10 a week if added on top of awards | C | Recurring | New | 0 | 3.6 | WELFARE | M | [welfare-savings](./welfare-savings.md) |
+| C10 | Essentials Guarantee: essentials handled in bulk plus £200 a month free money (single adult basis, about 6.6m UC households) | C | Recurring, net of standard allowance replaced | New | 6.8 | 6.8 | WELFARE, FOOD | L | [welfare-savings](./welfare-savings.md) |
 | C05 | Housing build-out: net cost of homes (debt service less net rent); capital £4.8–12.1bn/yr financed; target: end TA by 2031; further homes conditional on cost-effectiveness | C | Recurring, rising | New, on top of Govt £1.5bn | 0.27 (2028) | 1.9 (2031); up to 4.3 (2037) if 30k/yr continued | HOUSING | L | [housing-savings](./housing-savings.md) |
 | C06 | BBC protected-core grant | C | Recurring, replaces licence | New | 1.9 | 3.5 | BBC | L | [bbc-funding](./bbc-funding.md) |
 | C08 | Restore aid towards 0.7% of GNI, **conditional on fiscal room and results**; ceiling if stepped 0.1 points a year from 2028 | C | Recurring, conditional | New | 0 | 14.6 (2031 ceiling) | ASYLUM-ODA | M | [aid-restoration](./aid-restoration.md) |
@@ -113,9 +112,8 @@ Conditional commitments switch on only if that number is positive.
 | Care: contribution (R06) less settlement and guarantee (C01, C02), ring-fenced | −1.8 | +1.4 |
 | Vice earmark (R01): receipts diverted from general funds | −3.6 | −2.4 |
 | Housing: net cost of homes to end temporary accommodation (C05, 2031) | −1.9 | −1.9 |
-| Opt-in provision (C04), up to 1 million households | −1.4 | −0.15 |
-| Living and well-being allowance (C09), if £10 a week added on top | −3.6 | 0 |
-| **Net additional cash available (firm lines)** | **−9.4** | **+3.8** |
+| Essentials Guarantee (C10) at £200 a month free money | −6.8 | −6.8 |
+| **Net additional cash available (firm lines)** | **−11.2** | **−2.9** |
 
 | Conditional lines (only if the firm position allows) | Cost |
 |---|---:|
@@ -126,9 +124,11 @@ Conditional commitments switch on only if that number is positive.
 | Wealth tax, held in reserve (R03) | +6.2 to +8.8 if used |
 | CGT base reform (R04) | not yet costed |
 
-**Reading it.** On the cautious end the firm programme is short by up to about £9bn a year, mostly
-because the vice earmark moves money from elsewhere and the well-being allowance, if added on top,
-is new spending; on the hopeful end it leaves about £4bn spare. Care is funded by its own contribution.
+**Reading it.** The firm programme is short by between about £3bn and £11bn a year. The biggest single
+line is the Essentials Guarantee's £200 a month of free money (about £6.8bn; at about £114 a month it
+would be roughly cost-neutral), then the vice earmark moving £2.4–3.6bn from elsewhere. Under the
+fiscal rule that gap has to be closed by efficiency, a lower free-money level, phasing, or, as a last
+resort, the wealth tax. Care is funded by its own contribution.
 Under the fiscal rule (decision C24), aid steps, a BBC grant and further housing happen only from a
 positive balance, and the wealth tax is used only if the firm lines cannot be met any other way. NHS
 front-line, water, energy and transport costs are still largely outside this table and need adding.

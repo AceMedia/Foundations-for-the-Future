@@ -60,65 +60,55 @@ The cost of the direct-provision model itself (procuring homes, food and energy 
 
 ---
 
-## Direct provision: cost envelope (December 2026)
+## The Essentials Guarantee: cost model (December 2026)
 
-> **Revised 11 December 2026:** provision in kind is now **voluntary opt-in**, with cash as the default,
-> and everyone on benefits gets a **protected basic living and well-being allowance**. Each £10 a week
-> added for about 7 million benefit households (6.58 million on Universal Credit plus other disability
-> and legacy benefit households, an estimate) costs about **£3.6bn a year**; ring-fencing part of
-> existing awards instead costs nothing extra but gives less. The envelope below now applies only to
-> households that opt in, and the energy figure should use single-person consumption for single
-> adults.
+*Built for issue #29 and revised 11 December 2026 to Shane's design: the state handles the essentials
+in bulk; people keep £200 a month of free money (single adult). Indicative; test inputs are marked.*
 
-*Built for issue #29. Indicative; test inputs are marked. The question is what it costs to provide
-housing, energy and food in kind, net of the cash it replaces, with a cash option for anyone who wants
-it (decided 11 December 2026).*
+### A single adult on Universal Credit, per month
 
-### What the essentials cost a household now
+| | Today | Essentials Guarantee |
+|---|---:|---:|
+| Standard allowance | £425 | |
+| Rent (example) | paid by housing element (about £400) | paid direct |
+| Food and drink at home | £146 from the allowance | provided |
+| Energy (typical single home, *estimate*) | £108 | provided, metered social tariff |
+| Water | £40 | provided |
+| Household basics (*estimate*) | £20 | provided |
+| Phone and broadband (*estimate*) | £25 | provided, social tariff |
+| **Free money left** | **about £86** (£425 − £339) | **£200** |
 
-| Essential | Typical cost | Source |
-|---|---:|---|
-| Energy, typical dual-fuel household, Jan–Mar 2027 cap | £2,166/yr | Ofgem[^cap] |
-| Food and non-alcoholic drinks eaten at home | £33.63 per person per week, about £1,750 per person a year | Defra Family Food FYE 2025[^food] |
-| Food and non-alcoholic drinks, average household | £73.70/wk, about £3,830/yr | ONS Family Spending FYE 2025[^fs] |
-| Rent | see [housing savings](./housing-savings.md) | |
-| Universal Credit standard allowance, single 25+, 2026/27 | £424.90/month, about £5,100/yr | DWP benefit rates[^uc] |
+Sources: allowance £424.90 (DWP rates 2026/27),[^uc] food £33.63 a person a week (Defra Family
+Food).[^food] Energy, basics and phone are estimates to replace with Ofgem and ONS data.
 
-**The key point.** For a single adult, typical energy and food come to about £3,900 a year, roughly
-three-quarters of the £5,100 standard allowance. Direct provision mostly **re-labels money the state
-already pays**: it delivers part of the allowance as energy and food rather than cash. It is not free,
-but it is not a new £6,000 per household either.
+### What it costs the state
 
-### Net cost per household
-
-| Line | Per household per year |
+| Per single adult per month | £ |
 |---|---:|
-| Value of energy and food provided | about £3,900 (single) to £6,000 (family) |
-| less cash allowance withdrawn in exchange | −the same amount |
-| **plus** raising consumption to adequacy where households now under-heat or under-eat *(test input: 10–20% of value)* | +£400–1,200 |
-| **plus** logistics, distribution and admin *(test input: 8–15% of food value; energy via supplier account, low)* | +£150–550 |
-| **less** bulk procurement saving on food *(test input: 10–20%)* | −£175–750 |
-| **less** crisis savings (food banks, emergency energy, admin churn; already in table above) | counted above |
-| **Net cost per household taking provision** | **about £150–1,400** |
+| Essentials at shop prices (excluding rent) | 339 |
+| Bought in bulk: food 15% cheaper plus 10% logistics, energy 10% cheaper, basics 15% cheaper, social tariffs *(test inputs)* | about 311 |
+| Free money | 200 |
+| **Total paid out** (excluding rent) | **about 511** |
+| Today's standard allowance | 425 |
+| **Extra cost** | **about 86** |
 
-At scale, if 1 million households took provision rather than the cash option, the net cost would be
-about **£0.15–1.4bn/yr**, mostly the deliberate cost of making sure people are warm and fed. Households
-choosing cash cost nothing extra.
+Across about **6.6 million** Universal Credit households, the extra cost is roughly **£6.8bn a year**.
+This scales a single-adult example to every household, so it is a rough order of magnitude; families,
+couples and the self-employed need their own rows. Each £10 a month of free money is about £0.8bn a
+year; at £114 a month (the bulk saving passed back with no extra free money) the guarantee is roughly
+cost-neutral.
 
 ### Stopping consumption from rising without limit
 
-Covering bills in kind invites the question: what stops use rising? The answer is the same as for any
-allowance:
-- **Energy:** a metered annual kWh allowance at a social tariff, sized by household and home, with
-  use above it billed normally. Smart or standard meters already measure it; no new data collection.
-- **Food:** a fixed weekly allowance or credit at participating suppliers, not unlimited supply.
+- **Energy:** a metered annual allowance sized to the household and home, with use above it billed
+  normally from free money.
+- **Food and basics:** a weekly allowance chosen from a range, not unlimited supply.
 - **Housing:** rent covered for a suitable home, not any home.
-- **Protection:** adjustments for disability, medical equipment, carers and cold homes, with appeal.
+- **Protection:** tailored provision for disability, medical needs, carers and cold homes, with appeal.
 
 ### Scoring in the cost register
 
-Line **C04**: £0.15–1.4bn/yr per million participating households, confidence **low**. Pilot first and
-measure take-up, cost per household and whether the cash option is used.
+Line **C10**: about £6.8bn/yr at £200 a month, confidence **low** until piloted.
 
 [^cap]: Ofgem (November 2026), *Energy price cap to rise by 26% from January 2027*. https://www.ofgem.gov.uk/press-release/energy-price-cap-rise-26-january-2027
 [^food]: Defra (2026), *Family Food FYE 2025*. https://www.gov.uk/government/statistics/family-food-fye-2025/family-food-fye-2025

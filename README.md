@@ -61,9 +61,10 @@ buildings, fewer cladding scandals.
 → *[Housing policy](housing/housing-policy.md)*
 
 ### 💷 Welfare: investment in people, not crisis management
-Keep cash and choice, add a protected basic living and well-being allowance so people on benefits
-can enjoy life, offer cheaper opt-in food and energy, secure social homes, and help disabled people
-into work through a Disability Employment Guarantee. Finland and others show
+An **Essentials Guarantee**: for people on working-age benefits the state handles rent, council tax,
+energy, water, food, household basics, phone and broadband, buying them in bulk, and people keep
+**£200 a month of free money** to enjoy life (today a single adult has about £111 left once the
+essentials are paid). PIP stays cash. Disabled people get a Disability Employment Guarantee into work. Finland and others show
 prevention costs less than crisis.
 → *[Welfare and well-being reform](welfare/welfare-and-wellbeing-reform.md)* ·
 *[Bulk food procurement](welfare/bulk-food-procurement.md)* ·

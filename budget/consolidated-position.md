@@ -84,12 +84,14 @@ These are deliberate commitments. Figures are indicative and several overlap.
 
 The full line-by-line table is in the [cost register](./cost-register.md); this is the summary.
 
-- **Firm programme, around 2031:** between a shortfall of about **£9.4bn** and a surplus of about
-  **£3.8bn** a year, before the NHS front line, water, energy and transport capital programmes.
+- **Firm programme, around 2031:** a shortfall of between about **£3bn** and **£11bn** a year, before the NHS front line, water, energy and transport capital programmes.
 - **Care is self-funding** through the 0.75% care contribution (about £13.8–14.8bn), within about
   £2bn either way of the £13.4–15.6bn it pays for.
-- **The biggest swing factors** are the vice earmark (a transfer of £2.4–3.6bn from other uses) and
-  the size of the living and well-being allowance (about £3.6bn a year for each £10 a week added).
+- **The biggest swing factors** are the Essentials Guarantee's free-money level (about £6.8bn a year at
+  £200 a month; roughly cost-neutral at about £114; each £10 a month is about £0.8bn) and the vice
+  earmark (a transfer of £2.4–3.6bn from other uses).
+- **Closing the gap** under the fiscal rule: efficiency first, then a lower free-money level or
+  slower roll-out, and only then the wealth tax held in reserve (about £6–9bn a year).
 - **Conditional commitments** (aid towards 0.7%, a BBC grant after the licence ends, housing beyond
   temporary accommodation, the Disability Employment Guarantee) go ahead only from a positive balance.
 - **The wealth tax is a reserve**, worth about £6–9bn a year, used only if nothing better works.
