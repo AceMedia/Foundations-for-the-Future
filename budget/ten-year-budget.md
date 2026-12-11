@@ -10,8 +10,9 @@ code. Positive is money available, negative is cost.*
 > - **Guarantee first (C54):** the dental service, hospital backlog and roads (C11 to C13) are funded
 >   only after the guarantee. Crisis cover, courts and the Disability Employment Guarantee (C14 to C16)
 >   stay protected, as C35 requires.
-> - **Efficiency target 1.5% a year (C55):** the guarantee reaches about **96%** of eligible households by
->   2035/36; **about 1.55%** reaches all of them; the **2% stretch** also funds C11 to C13 in full.
+> - **Efficiency target 1.6% a year (C55, C56):** the guarantee reaches **every eligible household** by
+>   2035/36, with C11 to C13 about half funded in 2031/32 and 13% in 2035/36; the **2% stretch** funds
+>   them in full.
 > - **These are central-case projections, not assured outcomes.** In the pessimistic case every scenario
 >   is still £5–7bn a year short by 2036/37, so a contingency reserve and a shortfall rule are needed.
 > - **Care stays roughly self-funding** through its 1% contribution.
@@ -148,8 +149,9 @@ gives the guarantee its planned rollout first and funds C11 to C13 from whatever
 
 ## Efficiency above 1% (decision C55)
 
-To cover the remaining households, Shane chose higher efficiency rather than more tax: **1.5% a year,
-with 2% as a stretch**. The table reruns the priority path with the audited efficiency path scaled
+To cover the remaining households, Shane chose higher efficiency rather than more tax: first **1.5% a
+year** (C55), then **1.6%** once the corrected model showed 1.5% reached only about 96% (C56), with **2%
+as a stretch**. The table reruns the priority path with the audited efficiency path scaled
 (each cell: guarantee coverage % / C11 to C13 funded %). The last column is the pessimistic case.
 
 | Efficiency a year | 2030/31 | 2031/32 | 2033/34 | 2035/36 | 2036/37 | Efficiency in 2036/37, £bn | Pessimistic balance 2036/37 |
@@ -157,12 +159,14 @@ with 2% as a stretch**. The table reruns the priority path with the audited effi
 | 1.00% | 30 / 26 | 31 / 1 | 48 / 0 | 59 / 1 | 59 / 0 | 9.0 | -4.9 |
 | 1.25% | 30 / 100 | 42 / 4 | 63 / 2 | 78 / 0 | 78 / 0 | 11.2 | -5.4 |
 | 1.50% | 30 / 100 | 50 / 24 | 79 / 1 | 96 / 2 | 96 / 0 | 13.5 | -5.7 |
+| 1.60% | 30 / 100 | 50 / 52 | 80 / 23 | 100 / 13 | 100 / 3 | 14.4 | -5.6 |
 | 1.75% | 30 / 100 | 50 / 93 | 80 / 62 | 100 / 50 | 100 / 40 | 15.8 | -6.2 |
 | 2.00% | 30 / 100 | 50 / 100 | 80 / 100 | 100 / 100 | 100 / 100 | 18.0 | -7.1 |
 
 **Reading it:**
-- **1.5% a year** reaches about 96% of eligible households by 2035/36. **About 1.55%** reaches all of
-  them, so 1.5% is the selected target, not an exact threshold.
+- **1.6% a year (the target)** reaches every eligible household by 2035/36, with a little margin over
+  the threshold of about 1.55%. C11 to C13 are about half funded in 2031/32 and 13% in 2035/36.
+- **1.5%** would reach about 96%.
 - **2% a year** funds the full guarantee and C11 to C13 in full.
 - **Pessimistic case:** every row is still about £5–7bn short in 2036/37. These are central-case
   projections, so the Green Paper proposes a **contingency reserve** and a **shortfall rule**: if audited

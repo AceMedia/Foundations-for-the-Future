@@ -159,7 +159,7 @@ def print_efficiency_sensitivity(core):
     print("\nEfficiency sensitivity on the priority path (coverage % / C11 to C13 funded %):")
     print("| Efficiency a year | 2030/31 | 2031/32 | 2033/34 | 2035/36 | 2036/37 | Efficiency in 2036/37, £bn | Pessimistic balance 2036/37 |")
     print("|---|---:|---:|---:|---:|---:|---:|---:|")
-    for k in (1.0, 1.25, 1.5, 1.75, 2.0):
+    for k in (1.0, 1.25, 1.5, 1.6, 1.75, 2.0):
         saved = dict(ROLLOUT)
         try:
             globals()["EFF"] = lambda y, k=k: (base(y)[0] * k, base(y)[1] * k)

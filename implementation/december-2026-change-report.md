@@ -222,3 +222,6 @@ contingency reserve and shortfall rule, ONS and Treasury sources for the product
 model state handling, and "eligible households" wording. Still open: rebuild the efficiency path from
 departmental spending bases, reconcile the cost register's 2031 snapshot with the ten-year model, and
 harmonise the £10.1–11.4bn welfare chapter figure with the household model's £9.5–10.7bn.
+
+**C56 (11 December 2026).** Shane set the efficiency target at 1.6% a year so the guarantee reaches every
+eligible household by 2035/36 in the central case; 1.5% would reach about 96%. The 2% stretch stays.

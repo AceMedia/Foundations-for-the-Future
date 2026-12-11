@@ -38,7 +38,7 @@ checked independently.
 | S12 | Bulk food procurement | S | Cash, if delivered | New | 0.5 | 0.7 | FOOD, PROCURE | L | [consolidated-position](./consolidated-position.md) |
 | S13 | Public procurement consolidation | S | Cash, if delivered | New | 0.1 | 0.3 | PROCURE | L | [governance-and-admin-savings](./governance-and-admin-savings.md) |
 | R01 | ~~Vice duty earmark~~ dropped (C50): vice duties stay in general funds | R | n/a | Govt receipts | 0 | 0 | VICE | M | [health-and-care-betterment-revenue](./health-and-care-betterment-revenue.md) |
-| S14 | Efficiency target, 1% a year path shown (target raised to 1.5%, 2% stretch, C55) across departments (C51), counted only once audited | S | Cash, if delivered | New | 4.0 | 6.0 | PROCURE, WELFARE-ADMIN | L | [governance-and-admin-savings](./governance-and-admin-savings.md) |
+| S14 | Efficiency target, 1% a year path shown (target raised to 1.6%, 2% stretch, C55, C56) across departments (C51), counted only once audited | S | Cash, if delivered | New | 4.0 | 6.0 | PROCURE, WELFARE-ADMIN | L | [governance-and-admin-savings](./governance-and-admin-savings.md) |
 | R03 | Annual wealth tax, 1% above £10m, **funding the Essentials Guarantee** (decided 11 Dec 2026) | R | Cash, uncertain (avoidance, valuation, flight) | New | 6.2 | 8.8 | WELFARE | L | [wealth-tax](./wealth-tax.md) |
 | R04 | CGT base reform: real gains only, end uplift at death, cut reliefs | R | Not yet costed | New | 0 | 0 | – | L | [tax-revenue](./tax-revenue.md) |
 | R05 | Proportional property tax replacing council tax and residential SDLT | R | Neutral by design (0.71%) | New | 0 | 0 | – | M | [tax-revenue](./tax-revenue.md) |
@@ -181,8 +181,8 @@ rollout path, is in the [ten-year budget](./ten-year-budget.md). On a fixed time
 programme is £3–15bn a year short by 2036/37 even with 1% efficiency; within budget, the
 guarantee reaches only about 27–29% of households. With the guarantee funded first (C54) it reaches
 about 59%, and dental, hospital backlog and roads (C11 to C13) almost stop from 2030/31; C14 to C16 stay
-protected (C35). At 1.5% audited efficiency (C55) the central case reaches about 96% of eligible
-households by 2035/36 (about 1.55% for all); 2% funds C11 to C13 in full too. The pessimistic case stays
+protected (C35). At 1.6% audited efficiency (C56) the central case reaches every eligible
+household by 2035/36 (1.5% reaches about 96%); 2% funds C11 to C13 in full too. The pessimistic case stays
 £5–7bn short. This register's 2031 snapshot still uses the 1% path and full phased additions; a full
 reconciliation with the ten-year model is still to do.
 
