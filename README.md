@@ -165,12 +165,12 @@ This framework is honest about both sides of the ledger. It generates **savings*
 makes **investments** those savings help fund. It is a reallocation of how Britain spends,
 not a free lunch.
 
-**New taxes, stated plainly.** The framework adds two taxes: a **0.75% care contribution** on
-employees, employers and the self-employed (about £14bn a year, ring-fenced to care) and a **1% wealth
+**New taxes, stated plainly.** The framework adds two taxes: a **1% care contribution** on
+employees, employers and the self-employed (about £18–19bn a year, ring-fenced to care) and a **1% wealth
 tax on fortunes over £10m** (about £6–9bn a year, funding the Essentials Guarantee). The property tax
 replaces council tax and stamp duty rather than adding to them, and capital gains reform closes
 loopholes rather than raising rates. Even so, the full programme is not yet affordable: the cost
-register shows a gap of about £7–19bn a year around 2031 that the consultation has to close.
+register shows a gap of about £5–15bn a year around 2031 that the consultation has to close.
 
 **The fiscal rule.** Every new tax has to show why spending better, cutting waste or a lighter
 alternative cannot do the same job. Every new spending commitment has to state its full cost, what it

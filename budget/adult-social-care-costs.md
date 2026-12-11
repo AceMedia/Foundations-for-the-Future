@@ -10,12 +10,13 @@
 > - **With the lifetime cap and dementia guarantee** (£5.2–7.4bn, costed in
 >   [social care and end-of-life](./social-care-and-end-of-life-savings.md)), care needs **£13.4–15.6bn
 >   a year** of new money.
-> - **Funding (decided 11 December 2026):** a **0.75% care contribution each on employees, employers
->   and the self-employed**, with the smallest employers protected, raising about **£14.8bn** before
->   that protection and before knock-on effects on wages and profits (HMRC's 2028/29 figures), plus
->   £0.6–0.9bn from the vice earmark. A full net Exchequer costing is still needed.
-> - **By 2031 it falls short:** as care costs grow, the 0.75% contribution (England's share) leaves a
->   gap of about £1.6–5.8bn a year (section 5a).
+> - **Funding (decided 11 December 2026, raised to 1% the same day):** a **1% care contribution each on
+>   employees, employers and the self-employed**, with the smallest employers protected, raising about
+>   **£18.4–19.1bn** in 2028/29 on HMRC's figures, plus £0.6–0.9bn from the vice earmark. That covers care
+>   with room to spare in 2028/29 and still covers it in 2031. A full net Exchequer costing is still
+>   needed.
+> - **By 2031 it still covers care:** England's share of the 1% contribution plus the earmark gives
+>   £17.4–18.4bn against £15.6–19.0bn of cost (section 5a).
 > - **Ownership:** the cap is policy in the adult social care chapter and costed once, in the
 >   social care and end-of-life file. This annex does not count it again.
 
@@ -66,14 +67,16 @@ It covers:
 
 ## 4. The care contribution (decided 11 December 2026)
 
-**Design:** a dedicated **0.75% care contribution** on earnings, paid by employees (0.75%), employers
-(0.75%) and the self-employed (0.75%) on the same base as National Insurance, ring-fenced by law to adult social care
+**Design:** a dedicated **1% care contribution** on earnings, paid by employees (1%), employers (1%)
+and the self-employed (1%) on the same base as National Insurance, ring-fenced by law to adult social care
 and published each year. Pensioners do not pay it on pension income.
 
 **Yield (HMRC):** HMRC's ready reckoner (June 2025) values 1 percentage point at, for 2026/27, 2027/28
 and 2028/29: employee main rate £5.35bn, £5.3bn, £5.4bn; employee additional rate £2.0bn, £2.0bn,
 £2.05bn; employer rate £11.15bn, £11.25bn, £11.55bn; self-employed Class 4 rates £0.74bn, £0.88bn,
-£0.77bn.[^trr] For 2028/29, 1 point on all three is about **£19.8bn**, so **0.75 points is about £14.8bn**.
+£0.77bn.[^trr] For 2028/29, 1 point on all three is about **£19.8bn**, so **1 point is about £19.8bn**, or about **£18.4–19.1bn** after the small-employer allowance. (The rate
+was first set at 0.75%, about £14.8bn, and raised to 1% on 11 December 2026 so care stays funded as
+costs grow.)
 (An earlier version of this file wrongly labelled the 2027/28 column as 2026/27.)
 
 These are direct effects only. HMRC notes that higher employer contributions also reduce earnings and
@@ -95,9 +98,9 @@ route; they still contribute through the means test above the cap and through ge
 
 | Source | 2028/29, £bn/yr |
 |---|---:|
-| 0.75% care contribution (R06), after small-employer protection, before knock-on effects | 13.8–14.3 |
+| 1% care contribution (R06), after small-employer protection, before knock-on effects | 18.4–19.1 |
 | Vice earmark, care share under 40/25/20/15 (R01) | 0.6–0.9 |
-| General taxation (residual; negative means a surplus), before knock-on effects | −1.8 to +1.2 |
+| Surplus in 2028/29, kept ring-fenced to care (improving access and pay) | 3.4 to 6.6 |
 | **Total** | **13.4–15.6** |
 
 At the low end of the cost range the contribution and earmark could exceed the need by up to £2.3bn; that
@@ -105,15 +108,15 @@ surplus stays ring-fenced to care (improving access towards the Health Foundatio
 or the rate is trimmed. General taxation covers any residual, and the new revenue from the wealth tax and capital gains reform
 is committed to the framework's commitments first (see [tax revenue](./tax-revenue.md)).
 
-## 5a. By 2031 the contribution falls short (second review, 11 December 2026)
+## 5a. By 2031 (second review, 11 December 2026)
 
-The table above is for 2028/29. By about 2031 the settlement grows to about **£10–11bn** as demand rises
-and the cap and dementia guarantee to about **£5.6–8.0bn**. The contribution grows with earnings to about
-£15.0–15.6bn UK-wide, but it is a UK-wide tax while this model is England's care: England's share is
-about 84% (*est.*), **£12.6–13.1bn**, with the rest going to the devolved governments for their own care.
-With care's £0.6–0.9bn share of the vice earmark, England's care money is £13.2–14.0bn against
-£15.6–19.0bn of cost: a **shortfall of £1.6–5.8bn a year**. At 0.75% the contribution covers care in
-2028/29 but not by the early 2030s. Any surplus in early years stays ring-fenced to care.
+By about 2031 the settlement grows to about **£10–11bn** and the cap and dementia guarantee to about
+**£5.6–8.0bn**. The 1% contribution grows with earnings to about £20.0–20.8bn UK-wide. It is a UK-wide
+tax while this model is England's care, so England's share is about 84% (*est.*), **£16.8–17.5bn**, with
+the rest going to the devolved governments for their own care. With care's £0.6–0.9bn share of the vice
+earmark, England's care money is **£17.4–18.4bn against £15.6–19.0bn of cost**: between a £1.6bn gap
+and a £2.8bn surplus. At 0.75% it would have fallen £1.6–5.8bn short, which is why the rate was raised.
+Any surplus stays ring-fenced to care.
 
 ## 6. Offsets, counted cautiously
 

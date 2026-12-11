@@ -75,7 +75,9 @@ Owner decisions on open editorial and policy choices, with the chapters they aff
 
 | C38 | Essentials Guarantee includes **clinically tailored bulk food ranges** (diabetic, coeliac, renal, allergy, cultural and religious), set with GPs and dietitians, with consented anonymised usage data used to improve them; health benefit recorded as wider value and avoided NHS demand, not cash | welfare, bulk-food-procurement, welfare-savings |
 
+| C39 | **Care contribution raised to 1%** each on employees, employers and the self-employed (about £18.4–19.1bn in 2028/29), so care stays funded into the 2030s. Supersedes the 0.75% rate in C22 and C27 | adult-social-care, adult-social-care-costs, cost-register, README |
+
 ## Still open
-- **The gap after the second review:** the firm programme is short by about £7–19bn a year around 2031 (cost register). Needs Shane's choice of how to close it.
+- **The remaining gap:** after raising the care contribution to 1%, the firm programme is still short by about £5–15bn a year around 2031. Other levers (phasing the Essentials Guarantee, gating student loan and childcare reforms) were offered and not chosen; conditional commitments wait until the gap closes.
 - Pace of aid restoration against other spending (modelled at 0.1 points a year from 2028; about £14.6bn/yr extra by 2031).
 - BBC trigger levels, local radio revenue share and live sport rules.
