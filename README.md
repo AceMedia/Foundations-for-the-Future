@@ -174,9 +174,10 @@ rather than adding to the total. The property tax replaces council tax and stamp
 reform closes loopholes rather than raising rates, a road charge replaces fuel duty as it falls, and
 vice duties are reformed by harm, with no ring-fence. The Essentials Guarantee is rolled out region by
 region. Around 2031 the cost register shows the programme from about £14bn to £5bn a year short, or
-close to balance if a 1% a year efficiency target is delivered. Over ten years the
-[ten-year budget](budget/ten-year-budget.md) shows that reaching every household with the Essentials
-Guarantee needs more room than the current plan leaves.
+close to balance if the efficiency target is delivered. Over ten years the
+[ten-year budget](budget/ten-year-budget.md) shows the guarantee reaching every household by 2035/36
+only if audited efficiency reaches 1.5% a year (C55), with the guarantee funded ahead of the NHS
+additions (C54); a 2% stretch would fund both in full.
 
 **The fiscal rule.** Every new tax has to show why spending better, cutting waste or a lighter
 alternative cannot do the same job, except that a narrowly targeted tax may fund an essential social
@@ -209,7 +210,7 @@ and the wealth tax, which is matched by lower taxes on work.
 
 So the honest headline is **£3–6bn of savings** (about £1.9–3.9bn of it cash), a care contribution that
 pays for care, and a programme that is not self-funding today: the cost register shows it about £5–14bn
-a year short around 2031, or near balance if a 1% a year efficiency target is delivered. The aim, not a
+a year short around 2031, or near balance if the efficiency target (1.5% a year, C55) is delivered. The aim, not a
 demonstrated result, is that it increasingly pays for itself as prevention works and the economy grows.
 Refining all of this is part of the consultation.
 → *[Full budget analysis](budget/summary-of-savings.md)* ·

@@ -38,7 +38,7 @@ checked independently.
 | S12 | Bulk food procurement | S | Cash, if delivered | New | 0.5 | 0.7 | FOOD, PROCURE | L | [consolidated-position](./consolidated-position.md) |
 | S13 | Public procurement consolidation | S | Cash, if delivered | New | 0.1 | 0.3 | PROCURE | L | [governance-and-admin-savings](./governance-and-admin-savings.md) |
 | R01 | ~~Vice duty earmark~~ dropped (C50): vice duties stay in general funds | R | n/a | Govt receipts | 0 | 0 | VICE | M | [health-and-care-betterment-revenue](./health-and-care-betterment-revenue.md) |
-| S14 | Efficiency target, 1% a year across departments (C51), counted only once audited | S | Cash, if delivered | New | 4.0 | 6.0 | PROCURE, WELFARE-ADMIN | L | [governance-and-admin-savings](./governance-and-admin-savings.md) |
+| S14 | Efficiency target, 1% a year path shown (target raised to 1.5%, 2% stretch, C55) across departments (C51), counted only once audited | S | Cash, if delivered | New | 4.0 | 6.0 | PROCURE, WELFARE-ADMIN | L | [governance-and-admin-savings](./governance-and-admin-savings.md) |
 | R03 | Annual wealth tax, 1% above £10m, **funding the Essentials Guarantee** (decided 11 Dec 2026) | R | Cash, uncertain (avoidance, valuation, flight) | New | 6.2 | 8.8 | WELFARE | L | [wealth-tax](./wealth-tax.md) |
 | R04 | CGT base reform: real gains only, end uplift at death, cut reliefs | R | Not yet costed | New | 0 | 0 | – | L | [tax-revenue](./tax-revenue.md) |
 | R05 | Proportional property tax replacing council tax and residential SDLT | R | Neutral by design (0.71%) | New | 0 | 0 | – | M | [tax-revenue](./tax-revenue.md) |
@@ -178,8 +178,10 @@ northern relocation, recurring SEND reform, care providers' reimbursement and Lo
 
 **Ten-year view.** The year-by-year profile to 2036/37, including the household model and a gated
 rollout path, is in the [ten-year budget](./ten-year-budget.md). On a fixed timetable to full coverage the
-programme is £3–15bn a year short by 2036/37 even with the efficiency target; within budget, the
-guarantee reaches only about 27–29% of households.
+programme is £3–15bn a year short by 2036/37 even with 1% efficiency; within budget, the
+guarantee reaches only about 27–29% of households. With the guarantee funded first (C54) it reaches
+about 69%, and the NHS additions (C11 to C16) almost stop from 2031/32. Raising audited efficiency to
+1.5% a year (C55) reaches every household by 2035/36 with part of the NHS additions; 2% funds both.
 
 ## Still to do
 

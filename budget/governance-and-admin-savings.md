@@ -39,9 +39,13 @@ The £0.6–1.2bn range rests on two levers:
 
 Naming specific mergers and a per-transaction cost base is the next refinement.
 
-## Efficiency target (decision C51, 11 December 2026)
+## Efficiency target (decisions C51 and C55, 11 December 2026)
 
-Every department is set a target of **1% a year extra efficiency** on top of existing plans, worth
-roughly £4–6bn a year by 2031 (*est.*). Savings count only once audited by the National Audit Office and
+Every department is set a target of **1.5% a year extra efficiency** on top of existing plans (raised
+from 1% by C55), with **2% as a stretch**. The 1% path alone is worth roughly £4–6bn a year by 2031
+(*est.*); 1.5% is about £6–9bn and reaches about £13.5bn by 2036/37. This is ambitious: long-run public
+service productivity growth has averaged well under 1% a year. At 1.5% the Essentials Guarantee reaches
+every household by 2035/36; at 2% the NHS additions are also funded in full (see the
+[ten-year budget](./ten-year-budget.md)). Savings count only once audited by the National Audit Office and
 are never banked in advance. Line **S14** in the [cost register](./cost-register.md) shows it separately as
 "if delivered".

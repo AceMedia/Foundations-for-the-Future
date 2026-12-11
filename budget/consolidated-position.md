@@ -88,7 +88,9 @@ These are deliberate commitments. Figures are indicative and several overlap.
 The full line-by-line table is in the [cost register](./cost-register.md); this is the summary.
 
 - **Firm programme, around 2031:** from about **£14bn short to about £5bn short**, or from about **£10bn
-  short to about £1bn spare** if the 1% a year efficiency target is delivered (decisions C48 to C51). The
+  short to about £1bn spare** if the 1% a year efficiency path is delivered (decisions C48 to C51). C55 raises the target to 1.5%
+  (2% stretch), and C54 funds the Essentials Guarantee ahead of the NHS additions: at 1.5% the guarantee
+  reaches every household by 2035/36 but only part of the NHS additions survive. The
   care contribution adds to the tax burden (about 39.1% of GDP (against the OBR forecast of 38.6% for 2031/32)); the wealth tax is offset by equal cuts
   to income tax and NI; the Essentials Guarantee is phased in region by region; the vice earmark is
   dropped. Only money genuinely

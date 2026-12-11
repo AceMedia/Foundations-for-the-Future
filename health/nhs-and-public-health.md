@@ -92,7 +92,9 @@ demand, shorter waits, healthier population. *Cons:* needs investment now for re
    8am scramble, a rescued NHS dentistry service (reformed contract and a focus on dental deserts),
    and a funded programme to clear the £15.9bn hospital-maintenance backlog. Digital tools such as the
    NHS App help here, and they run through per-service NHS logins, not a national digital ID, in line
-   with [civil liberties](../governance/civil-liberties.md).
+   with [civil liberties](../governance/civil-liberties.md). These additions are funded after the
+   Essentials Guarantee (decision C54), so their pace depends on audited efficiency: in full at 2% a
+   year, in part at the 1.5% target (see the [ten-year budget](../budget/ten-year-budget.md)).
 3. **Fix the workforce.** Train, value, and retain staff, tied to the care-workforce ladder in
    [education and skills](../education/education-and-skills.md).
 4. **Integrate with social care.** Join up health and care to end delayed discharges, in step with
