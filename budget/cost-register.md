@@ -24,8 +24,8 @@ checked independently.
 
 | ID | Line | Type | Nature | Baseline | Low | High | Overlap key | Conf. | Owner file |
 |---|---|---|---|---|---:|---:|---|---|---|
-| S01 | Temporary accommodation reduction | S | Cash (councils) | New | 0.6 | 1.0 | HOUSING | M | [housing-savings](./housing-savings.md) |
-| S02 | Housing Benefit shift from private rent to social homes | S | Cash, after build lag | New | 1.0 | 2.0 | HOUSING | L | [housing-savings](./housing-savings.md) |
+| S01 | Temporary accommodation reduction (gross, before financing in C05) | S | Cash (councils and DWP) | New | 1.0 | 1.65 | HOUSING | M | [housing-savings](./housing-savings.md) |
+| S02 | Housing Benefit shift from private rent to social homes (recosted Dec 2026) | S | Cash, after build lag | New | 0.1 | 0.5 | HOUSING | L | [housing-savings](./housing-savings.md) |
 | S03 | Building safety, avoided remediation | S | Liability | New | 0.3 | 0.6 | – | L | [housing-savings](./housing-savings.md) |
 | S04 | Poor housing, NHS demand | S | Avoided | New | 0.3 | 0.6 | NHS-DEMAND, HOUSING | L | [health-savings](./health-savings.md) |
 | S05 | Diet and obesity, NHS demand | S | Avoided | New | 0.2 | 0.4 | NHS-DEMAND, FOOD | L | [health-savings](./health-savings.md) |
@@ -43,8 +43,8 @@ checked independently.
 | C01 | Dementia and end-of-life care guarantee | C | Recurring | New | 5.2 | 7.4 | CARE, VICE | M | [social-care-and-end-of-life-savings](./social-care-and-end-of-life-savings.md) |
 | C02 | Adult social care settlement | C | Recurring | New | TBD | ~8 gap | CARE | L | [adult-social-care](../health/adult-social-care.md) |
 | C03 | Defence toward 2.5% of GDP | C | Recurring | Partly Govt | TBD | ~13 | – | M | [defence](../defence/defence-and-aid-resilience.md) |
-| C04 | Direct-provision welfare | C | Recurring, offsets cash benefits | New | TBD | TBD | WELFARE-ADMIN, FOOD | L | [welfare-savings](./welfare-savings.md) |
-| C05 | Housing build-out | C | Capital, financed | New, on top of Govt £1.5bn | TBD | TBD | HOUSING | L | [housing-savings](./housing-savings.md) |
+| C04 | Direct-provision welfare, per million households taking it | C | Recurring, net of cash replaced | New | 0.15 | 1.4 | WELFARE-ADMIN, FOOD | L | [welfare-savings](./welfare-savings.md) |
+| C05 | Housing build-out: net cost of homes (debt service less net rent); capital £4.8–12.1bn/yr financed | C | Recurring, rising | New, on top of Govt £1.5bn | 0.25 (2028) | 5.4 (2037) | HOUSING | L | [housing-savings](./housing-savings.md) |
 | C06 | BBC protected-core grant | C | Recurring, replaces licence | New | 1.9 | 3.5 | BBC | L | [bbc-funding](./bbc-funding.md) |
 | C08 | Restore aid from the government's 0.3% to 0.7% of GNI, 0.1 points a year from 2028 | C | Recurring | New | 3.3 (2028) | 14.6 (2031) | ASYLUM-ODA | M | [aid-restoration](./aid-restoration.md) |
 | C07 | Water, energy, transport, NHS front line, childcare | C | Capital and recurring | Mixed | TBD | TBD | – | L | chapter files |
@@ -52,16 +52,16 @@ checked independently.
 ## What the register changes
 
 **1. The "£3–6bn direct savings" headline was mislabelled.** The lines summed to that range (S01 to S09
-give £4.2–8.2bn including the dynamic skills figure; the README's quoted lines sum to £3.1–6.2bn) mix
+gave £4.2–8.2bn before the December 2026 housing recosting and £3.7–7.35bn after it, including the dynamic skills figure; the README's quoted lines sum to £3.1–6.2bn) mix
 four different kinds of money. Split honestly, using S01 to S09:
 
 | Nature | Lines | Low | High |
 |---|---|---:|---:|
-| Cash-releasing (after lags and transition costs) | S01, S02, S06, S09 | 2.4 | 4.7 |
+| Cash-releasing (after lags and transition costs) | S01, S02, S06, S09 | 1.9 | 3.85 |
 | Avoided NHS demand (frees capacity, not cash) | S04, S05 | 0.5 | 1.0 |
 | Avoided future liability | S03 | 0.3 | 0.6 |
 | Wider economic value, partly fiscal | S07, S08 | 1.0 | 1.9 |
-| **All lines, not a cash total** | | **4.2** | **8.2** |
+| **All lines, not a cash total** | | **3.7** | **7.35** |
 
 Only the first row should be called *direct* or *cashable*. The headline in
 [summary-of-savings](./summary-of-savings.md) is relabelled accordingly.
@@ -100,10 +100,10 @@ not counted here as Foundations savings or revenue.
 
 | | Low | High |
 |---|---:|---:|
-| Cashable savings (S01, S02, S06, S09) | 2.4 | 4.7 |
+| Cashable savings (S01, S02, S06, S09) | 1.9 | 3.85 |
 | Immigration (S10) | 1.0 | 2.0 |
 | Procurement upside (S12, S13), only if not already inside S06/S09 | 0.0 | 1.0 |
-| **Cash available, excluding transfers** | **3.4** | **7.7** |
+| **Cash available, excluding transfers** | **2.9** | **6.85** |
 | Vice earmark (R01), a transfer needing an offset | 2.4 | 3.6 |
 | Care guarantee (C01) | −5.2 | −7.4 |
 
@@ -114,7 +114,7 @@ conclusion the framework already reaches; the register makes it checkable.
 ## Still to do
 
 - Year-by-year (years 1–5 and 10) profiles with lags, capital/resource split and financing.
-- Cost C02, C04, C05 and C07 in their own budget files (issues #28, #29, #34).
+- Cost C02 and C07 in their own budget files (issue #34). C04 and C05 were modelled in December 2026; S01 and S02 were recosted from that model (S02 fell from £1.0–2.0bn to £0.1–0.5bn).
 - Replace "TBD" with modelled ranges, and record source dates for every figure.
 
 [^obr]: OBR (October 2026), *Economic and fiscal outlook*. https://www.gov.uk/government/publications/october-2026-economic-and-fiscal-outlook/economic-and-fiscal-outlook-october-2026

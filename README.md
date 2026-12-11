@@ -163,13 +163,13 @@ makes **investments** those savings help fund. It is a reallocation of how Brita
 not a free lunch.
 
 **On the savings side**, preventing failure rather than managing it yields around
-**£3–6bn a year** in indicative savings. Not all of it is cash: about **£2.4–4.7bn** would release
+**£3–6bn a year** in indicative savings. Not all of it is cash: about **£1.9–3.9bn** would release
 money from budgets, while the rest is avoided NHS demand, avoided future liabilities and wider economic
 value (see the [cost register](budget/cost-register.md)):
 
 | Area | Indicative annual saving | Source of saving |
 |---|---|---|
-| Housing | £1–2bn | Redirecting Housing Benefit; ending temporary accommodation |
+| Housing | £1.1–2.2bn | Ending temporary accommodation (gross, before financing the homes); a smaller Housing Benefit saving |
 | Health | £0.5–1bn | Warmer homes and better nutrition cutting NHS demand |
 | Welfare | £0.2–0.5bn | Less bureaucratic churn and crisis intervention |
 | Skills | £0.8–1.5bn | Fewer NEETs; higher productivity |
@@ -239,7 +239,7 @@ account to take part, and there is no digital ID. The thinking behind all this i
   a second base for government in the North with deep devolution, Lords and voting reform; no
   national digital ID; online safety led by parents and devices; and a listening state where the
   public shapes policy between elections.
-- **The money:** around **£3–6bn a year** in indicative savings (about £2.4–4.7bn of it cash), plus about
+- **The money:** around **£3–6bn a year** in indicative savings (about £1.9–3.9bn of it cash), plus about
   **£2.4–3.6bn** ring-fenced from existing vice duties (a transfer, not new money), deliberately reinvested into a larger programme
   (including a roughly £5–7bn dementia and end-of-life care guarantee). A reallocation of how
   Britain spends, not a free lunch.

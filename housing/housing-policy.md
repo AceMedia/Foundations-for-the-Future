@@ -11,8 +11,10 @@
 >   support; (3) **a supply-led public housebuilding and retrofit programme** *(lead option)*;
 >   (4) planning liberalisation alone.
 > - **Indicative impact:** redirecting the *growth* in housing support into capital, plus
->   ending hotel/B&B placements, could save **£1–2bn a year** within a decade while building a
->   permanent public asset. See [budget/housing-savings.md](../budget/housing-savings.md).
+>   ending hotel/B&B placements, roughly pays for the homes that end temporary accommodation
+>   (about £1.0–1.65bn a year saved against a similar financing cost) while building a permanent
+>   public asset. Housing private renters costs more than it saves in benefits (about £10–13k per
+>   home a year net) and is justified by security, standards and the asset, not by savings. See [budget/housing-savings.md](../budget/housing-savings.md).
 > - **Timeline:** 10-year programme; pilots and capital reallocation in years 1–3.
 
 ---
@@ -159,8 +161,8 @@ Detailed costings, baselines, and scenarios are in
 
 | Mechanism | Baseline pressure | Indicative annual saving |
 |---|---|---|
-| End hotel/B&B temporary accommodation | £2.3bn/yr and rising[^ta-cost] | £0.6–1.0bn |
-| Redirect housing-support *growth* into capital | ~£30bn/yr support bill[^hb-spend] | £1.0–2.0bn (long run) |
+| End hotel/B&B temporary accommodation | £2.3bn/yr in 2023/24, about £2.9bn by 2025/26[^ta-cost] | £1.0–1.65bn gross, broadly offset by financing the homes |
+| Redirect housing-support *growth* into capital | ~£30bn/yr support bill[^hb-spend] | £0.1–0.5bn (recosted December 2026; private-rent support is close to a social rent) |
 | Prevent future safety/cladding bills | £5bn+ historic remediation | £0.3–0.6bn (avoided) |
 | Healthier homes → lower NHS demand | £1.4bn/yr NHS cost[^bre-nhs] | £0.3–0.6bn |
 

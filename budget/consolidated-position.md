@@ -18,7 +18,7 @@ are shown as such.
 
 ## 1. Savings (recurring)
 
-Around **£3–6bn a year** in steady-state savings and avoided costs, of which about **£2.4–4.7bn** is
+Around **£3–6bn a year** in steady-state savings and avoided costs, of which about **£1.9–3.9bn** is
 cashable, set out in [summary-of-savings.md](./summary-of-savings.md) and split line by line in the
 [cost register](./cost-register.md): redirecting housing support and ending temporary
 accommodation, healthier homes and diets cutting NHS demand, less welfare churn, fewer NEETs, and a
@@ -77,12 +77,12 @@ These are deliberate commitments. Figures are indicative and several overlap.
 | Direct-provision welfare and childcare | Recurring | Multi-£bn | The provision itself (homes, food, energy, childcare places) is a real cost, partly offsetting cash payments |
 | Energy: grid, new nuclear, retrofit | Capital, financed | Large, mostly off-balance-sheet | Financed through the regulated asset base and bills, not all general taxation |
 | Water in public-interest ownership | One-off transition | Large, at fair value | Offset over time by a lower cost of capital and reinvested dividends |
-| Housing build-out | Capital, phased | Large, phased | Funded by redirecting the *growth* in housing support; builds a public asset |
+| Housing build-out | Capital, financed | £4.8–12.1bn/yr capital; net running cost £0.25bn (2028) rising to £5.4bn (2037) on an illustrative ramp | Homes for temporary-accommodation households roughly pay for themselves; homes for private renters are a net cost of about £10–13k each a year (see [housing savings](./housing-savings.md)) |
 | Transport, mental health, courts, policing | Recurring + capital | Multi-£bn | Each modelled in its chapter and budget file |
 
 ## 5. The honest net position
 
-Put together, the **cashable savings (~£2.4–4.7bn), immigration savings (~£1–2bn), the earmarked
+Put together, the **cashable savings (~£1.9–3.9bn), immigration savings (~£1–2bn), the earmarked
 revenue (~£2.4–3.6bn, a transfer needing an offset), and any procurement upside (up to ~£1bn if not
 already counted) still do not cover the full spending programme**. The dementia and care guarantee
 alone (~£5.2–7.4bn) absorbs most of the cash, and only £0.6–0.9bn of the earmark reaches it under the

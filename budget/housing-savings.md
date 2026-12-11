@@ -23,10 +23,10 @@ This file collects **housing-related fiscal savings and avoided liabilities**. I
 
 | Mechanism                    | Baseline pressure          | Potential saving       | Linked detail    |
 |------------------------------|----------------------------|------------------------|------------------|
-| Temporary accommodation      | **£2.3 billion/yr** (LA spend, 2023/24)[^ta-cost] | £0.6–£1.0 billion/yr  | Housing policy   |
-| HB leakage to PRS            | Multi-£bn annually         | £1.0–£2.0 billion/yr  | Housing policy   |
-| Safety failures (cladding etc.) | £5 billion+ historic bill | £0.3–£0.6 billion/yr *(avoided)* | Building standards |
-| Poor housing health costs    | NHS burden *(~£1.4 billion/yr)* | £0.3–£0.6 billion/yr  | Health (see **[health-savings.md](./health-savings.md)**) |
+| Temporary accommodation      | **£2.9 billion/yr** (LA spend, 2025/26)[^ta-cost] | £1.0–£1.65 billion/yr gross, roughly offset by financing the homes (see model below) | Housing policy   |
+| HB to private landlords      | **£12.3 billion/yr** PRS housing support (GB)[^prs] | £0.1–£0.5 billion/yr *(recosted December 2026, was £1.0–2.0bn)* | Housing policy   |
+| Safety failures (cladding etc.) | £5 billion+ historic bill | £0.3–£0.6 billion/yr *(avoided)* | Building standards |
+| Poor housing health costs    | NHS burden *(~£1.4 billion/yr)* | £0.3–£0.6 billion/yr  | Health (see **[health-savings.md](./health-savings.md)**) |
 
 ---
 
@@ -54,7 +54,7 @@ This file collects **housing-related fiscal savings and avoided liabilities**. I
 The ranges rest on the verified baselines above and a deliberately cautious method:
 
 - **Temporary accommodation:** the avoided share of the £2.3bn local-authority bill as secure social housing replaces hotel and B&B placements, phased as stock comes online.
-- **Housing Benefit reallocation:** the largest and slowest line. Only the *growth* in the ~£30bn housing-support bill is redirected into capital, so the saving builds over a decade as public stock replaces subsidised private rent. The key uncertainty is the genuine leakage share, since rent for stock that must exist anyway is not a saving.
+- **Housing Benefit reallocation** *(superseded by the December 2026 model below, which finds the saving much smaller)*: the largest and slowest line. Only the *growth* in the ~£30bn housing-support bill is redirected into capital, so the saving builds over a decade as public stock replaces subsidised private rent. The key uncertainty is the genuine leakage share, since rent for stock that must exist anyway is not a saving.
 - **Safety failures:** an avoided future-liability share, on the principle that building safe is cheaper than remediation.
 - **Poor-housing health costs:** counted in the health-savings file, not here, to avoid double-counting.
 
@@ -62,6 +62,72 @@ The central caveat is timing: capital outlay precedes savings by years, so this 
 
 ---
 
+## Year-by-year model (December 2026)
+
+*Built for issue #28. All figures England unless stated; indicative; test inputs are marked.*
+
+### Inputs
+
+| Input | Figure | Source |
+|---|---:|---|
+| Households in temporary accommodation, 30 June 2026 | 136,280 | MHCLG[^ta-stock] |
+| Council TA spend, 2025/26 (gross) | £2.935bn | MHCLG via LGA/Shelter[^ta-cost] |
+| Council TA spend, 2024/25: gross / net after subsidy and contributions | £2.842bn / £1.43bn | LGA[^ta-lga] |
+| DWP Housing Benefit subsidy reimbursed for TA, 2024/25 | £0.911bn | LGA[^ta-lga] |
+| Total scheme cost per new affordable home (AHP 2021–26, outside London) | £242,246 | Homes England[^tsc] |
+| Average general needs social rent (PRPs, 2024/25), uprated 3% | £118.15/wk, about £6,330/yr | RSH[^rsh] |
+| Housing support to private renters (2023/24, 2024/25 prices, GB) | £12.3bn | Parliamentary answer[^prs] |
+| Private-renting households on housing support | about 1.9m *(estimate: 1.6m on UC Nov 2024 plus legacy HB)* | NRLA/Stat-Xplore[^prs] |
+| Management, maintenance and major repairs per home | £4,500/yr *(test input)* | to verify against RSH value-for-money metrics |
+| Council borrowing rate, 40-year annuity | 4.5–5.5% *(test input)* | |
+
+### What one new social home costs and saves each year
+
+| Per home, per year | 4.5% | 5.5% |
+|---|---:|---:|
+| Debt service on £242k | £13,160 | £15,100 |
+| less net rent (rent £6,330 − running costs £4,500) | −£1,830 | −£1,830 |
+| **Net annual cost of the home** | **£11,340** | **£13,270** |
+
+| If the home houses... | Public cost avoided | Net effect per home |
+|---|---:|---:|
+| A household now in temporary accommodation | about £18,400 (council net £1.43bn plus DWP subsidy £0.91bn over ~127,000 households), less £6,330 social rent = **£12,100** | roughly **break-even** |
+| A private-renting household on housing support | about £6,470 PRS support less ~£6,330 rent support for the social tenancy, so **£0–1,500** | **net cost of £10,000–13,000** |
+
+**The honest finding.** Building social homes pays for itself in revenue terms only where it ends
+temporary accommodation. For private renters on housing support the Housing Benefit saving is small,
+because support for a private tenancy is already close to a social rent. The earlier £1.0–2.0bn/yr
+"leakage" saving is not supported by the arithmetic and is recosted at **£0.1–0.5bn/yr**. The case for
+the wider programme rests on security, standards, health, a public asset worth more than its debt, and
+rents that exceed costs once loans are repaid, not on Housing Benefit savings.
+
+Two caveats cut the other way: most temporary accommodation is in London, where build costs are higher
+than the £242k average used here, and some households in temporary accommodation will always need a
+short stay, so not every place can be ended.
+
+### Ten-year profile, selected years (illustrative ramp of additional homes, 5% borrowing)
+
+Homes go first to households in temporary accommodation, then to private renters on housing support.
+
+| Year | New homes | Cumulative | Capital (£bn, financed) | Net cost of homes (£bn) | Savings (£bn) | Net revenue position (£bn) |
+|---|---:|---:|---:|---:|---:|---:|
+| 2028 | 20,000 | 20,000 | 4.8 | 0.25 | 0.24 | 0.0 |
+| 2029 | 30,000 | 50,000 | 7.3 | 0.61 | 0.61 | 0.0 |
+| 2030 | 40,000 | 90,000 | 9.7 | 1.11 | 1.09 | 0.0 |
+| 2031 | 50,000 | 140,000 | 12.1 | 1.72 | 1.65 | −0.1 |
+| 2033 | 50,000 | 240,000 | 12.1 | 2.95 | 1.75 | −1.2 |
+| 2035 | 50,000 | 340,000 | 12.1 | 4.18 | 1.85 | −2.3 |
+| 2037 | 50,000 | 440,000 | 12.1 | 5.41 | 1.95 | −3.5 |
+
+Savings assume £12,100 per TA household and £1,000 per private renter rehoused. The ramp is a test
+input, not a target. Overlaps: NHS savings from better homes are in [health savings](./health-savings.md),
+not here; the government's own £1.5bn programme is baseline and excluded.
+
 ## References
 
-[^ta-cost]: Shelter (2024), *Homelessness bill doubles in five years to £2.3bn*. Councils in England spent £2.29bn on temporary accommodation in 2023/24, up 29% year-on-year. https://england.shelter.org.uk/media/press_release/homelessness_bill_doubles_in_five_years_to_2_3bn
+[^ta-cost]: Shelter (2025), *Bill for homeless accommodation soars by 25% hitting £2.8bn*, from MHCLG local authority revenue outturn: £2.842bn in 2024/25, with £2.935bn reported for 2025/26 (£2.29bn in 2023/24). https://england.shelter.org.uk/media/press_release/bill_for_homeless_accommodation_soars_by_25_hitting_28_bn_
+[^ta-stock]: MHCLG (2026), *Statutory homelessness in England: April to June 2026*. https://www.gov.uk/government/statistics/statutory-homelessness-in-england-april-to-june-2026/statutory-homelessness-in-england-april-to-june-2026
+[^ta-lga]: Local Government Association, *Temporary accommodation costs to councils: LGA response*. https://www.local.gov.uk/about/news/temporary-accommodation-costs-councils-lga-response
+[^tsc]: Homes England (2025), *2021 to 2026 Affordable Homes Programme summary to end of March 2025*, Table 3. https://www.gov.uk/government/publications/affordable-homes-programme-2021-to-2026-summary-to-end-of-march-2025/2021-to-2026-affordable-homes-programme-summary-to-end-of-march-2025
+[^rsh]: Regulator of Social Housing, *Private registered provider social housing stock and rents in England 2024 to 2025*. https://www.gov.uk/government/statistics/private-registered-provider-social-housing-stock-and-rents-in-england-2024-to-2025/private-registered-providers-stock-and-rents-in-england-summary-key-facts
+[^prs]: UK Parliament written answer: private rented sector housing support £12.3bn in 2023/24 (2024/25 prices), £3.9bn Housing Benefit and £8.4bn UC housing element. https://parallelparliament.co.uk/question/60301/housing-benefit Caseload: NRLA (2025), citing DWP Stat-Xplore. https://www.nrla.org.uk/news/half-of-private-renters-reliant-on-benefits-face-rent-shortfall-news
