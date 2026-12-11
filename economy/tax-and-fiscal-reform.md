@@ -106,7 +106,13 @@ few reliefs, and an exit charge on those who emigrate to avoid it. It would rais
 after avoidance and a stress test for emigration; the working is in [wealth tax](../budget/wealth-tax.md),
 and the framework scores only the low end until real receipts are known. Inheritance tax is left broadly as it is.
 
-This is about fairness and a system that supports work, not about raising the overall take.
+This is about fairness and a system that supports work. The property tax is designed to raise the
+same as council tax and stamp duty together: about **0.71% of a home's current value** in England,
+less than now for most lower-value homes and more for high-value ones, with deferral for anyone
+asset-rich and cash-poor. The wealth tax and capital gains reform do raise new money, about
+£6–13bn a year, and that money goes **first to the commitments in this framework** (aid, care and
+housing), with cuts to taxes on work following from growth. The working and the winners and losers
+are in [tax revenue](../budget/tax-revenue.md).
 
 ---
 

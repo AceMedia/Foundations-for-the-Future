@@ -39,12 +39,14 @@ checked independently.
 | S13 | Public procurement consolidation | S | Cash, if delivered | New | 0.1 | 0.3 | PROCURE | L | [governance-and-admin-savings](./governance-and-admin-savings.md) |
 | R01 | Vice duty earmark (10–15% of existing receipts) | R | **Transfer** | Govt receipts | 2.4 | 3.6 | VICE | M | [health-and-care-betterment-revenue](./health-and-care-betterment-revenue.md) |
 | R03 | Annual wealth tax, 1% above £10m | R | Cash, uncertain (avoidance, valuation, flight) | New | 6.2 | 8.8 | – | L | [wealth-tax](./wealth-tax.md) |
+| R04 | CGT aligned with income tax rates, with indexation | R | Cash, highly uncertain (behaviour) | New | 0 | 4 | – | L | [tax-revenue](./tax-revenue.md) |
+| R05 | Proportional property tax replacing council tax and residential SDLT | R | Neutral by design (0.71%) | New | 0 | 0 | – | M | [tax-revenue](./tax-revenue.md) |
 | R02 | BBC net new commercial income | R | Cash (BBC, not Exchequer) | New | 0.35 | 2.0 | BBC | L | [bbc-funding](./bbc-funding.md) |
 | C01 | Dementia and end-of-life care guarantee | C | Recurring | New | 5.2 | 7.4 | CARE, VICE | M | [social-care-and-end-of-life-savings](./social-care-and-end-of-life-savings.md) |
 | C02 | Adult social care settlement | C | Recurring | New | TBD | ~8 gap | CARE | L | [adult-social-care](../health/adult-social-care.md) |
 | C03 | Defence toward 2.5% of GDP | C | Recurring | Partly Govt | TBD | ~13 | – | M | [defence](../defence/defence-and-aid-resilience.md) |
 | C04 | Direct-provision welfare, per million households taking it | C | Recurring, net of cash replaced | New | 0.15 | 1.4 | WELFARE-ADMIN, FOOD | L | [welfare-savings](./welfare-savings.md) |
-| C05 | Housing build-out: net cost of homes (debt service less net rent); capital £4.8–12.1bn/yr financed | C | Recurring, rising | New, on top of Govt £1.5bn | 0.25 (2028) | 5.4 (2037) | HOUSING | L | [housing-savings](./housing-savings.md) |
+| C05 | Housing build-out: net cost of homes (debt service less net rent); capital £4.8–12.1bn/yr financed; target: end TA by 2031 then 30k/yr | C | Recurring, rising | New, on top of Govt £1.5bn | 0.25 (2028) | 3.9 (2037) | HOUSING | L | [housing-savings](./housing-savings.md) |
 | C06 | BBC protected-core grant | C | Recurring, replaces licence | New | 1.9 | 3.5 | BBC | L | [bbc-funding](./bbc-funding.md) |
 | C08 | Restore aid from the government's 0.3% to 0.7% of GNI, 0.1 points a year from 2028 | C | Recurring | New | 3.3 (2028) | 14.6 (2031) | ASYLUM-ODA | M | [aid-restoration](./aid-restoration.md) |
 | C07 | Water, energy, transport, NHS front line, childcare | C | Capital and recurring | Mixed | TBD | TBD | – | L | chapter files |
@@ -104,6 +106,7 @@ not counted here as Foundations savings or revenue.
 | Immigration (S10) | 1.0 | 2.0 |
 | Procurement upside (S12, S13), only if not already inside S06/S09 | 0.0 | 1.0 |
 | **Cash available, excluding transfers** | **2.9** | **6.85** |
+| New tax revenue (R03 wealth tax, R04 CGT), committed to C01, C05 and C08 first | 6.2 | 12.8 |
 | Vice earmark (R01), a transfer needing an offset | 2.4 | 3.6 |
 | Care guarantee (C01) | −5.2 | −7.4 |
 

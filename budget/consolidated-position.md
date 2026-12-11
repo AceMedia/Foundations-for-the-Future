@@ -77,7 +77,7 @@ These are deliberate commitments. Figures are indicative and several overlap.
 | Direct-provision welfare and childcare | Recurring | Multi-£bn | The provision itself (homes, food, energy, childcare places) is a real cost, partly offsetting cash payments |
 | Energy: grid, new nuclear, retrofit | Capital, financed | Large, mostly off-balance-sheet | Financed through the regulated asset base and bills, not all general taxation |
 | Water in public-interest ownership | One-off transition | Large, at fair value | Offset over time by a lower cost of capital and reinvested dividends |
-| Housing build-out | Capital, financed | £4.8–12.1bn/yr capital; net running cost £0.25bn (2028) rising to £5.4bn (2037) on an illustrative ramp | Homes for temporary-accommodation households roughly pay for themselves; homes for private renters are a net cost of about £10–13k each a year (see [housing savings](./housing-savings.md)) |
+| Housing build-out | Capital, financed | £4.8–12.1bn/yr capital; net running cost £0.25bn (2028) rising to £3.9bn (2037), net of savings £2.1bn, at the chosen target (end temporary accommodation by 2031, then 30,000 homes a year) | Homes for temporary-accommodation households roughly pay for themselves; homes for private renters are a net cost of about £10–13k each a year (see [housing savings](./housing-savings.md)) |
 | Transport, mental health, courts, policing | Recurring + capital | Multi-£bn | Each modelled in its chapter and budget file |
 
 ## 5. The honest net position

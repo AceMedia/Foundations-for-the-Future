@@ -65,6 +65,7 @@ This file maps the current documents, shows the strongest cross-links, and sugge
 | Immigration & asylum savings | [budget/immigration-savings.md](./budget/immigration-savings.md) | Asylum-hotel and backlog costs, processing savings, upstream reinvestment | Immigration, defence, courts |
 | International comparisons | [budget/international-comparisons.md](./budget/international-comparisons.md) | Evidence from other countries | Housing, welfare, health, vice, governance |
 | Cost register | [budget/cost-register.md](./budget/cost-register.md) | One ledger: every saving, revenue and cost line with ID, nature (cash, avoided, GVA, transfer), overlaps and confidence | All budget files, README |
+| Tax revenue | [budget/tax-revenue.md](./budget/tax-revenue.md) | Property tax at 0.71% replacing council tax and stamp duty; CGT alignment £0–4bn; who gains and loses | Tax and fiscal reform, local government |
 | Wealth tax | [budget/wealth-tax.md](./budget/wealth-tax.md) | 1% above £10m: about 22,000 payers, £6–8bn/yr after avoidance and flight stress test | Tax and fiscal reform |
 | Aid restoration | [budget/aid-restoration.md](./budget/aid-restoration.md) | 0.3% to 0.7% of GNI by 2031: £3.3bn rising to £14.6bn/yr extra | Foreign policy, defence |
 | Prevention exhibit | [budget/prevention-exhibit.md](./budget/prevention-exhibit.md) | Upstream versus downstream, worked break-even examples and negative cases (#48) | Defence, foreign policy, immigration, justice, housing, health |

@@ -105,9 +105,11 @@ Two caveats cut the other way: most temporary accommodation is in London, where 
 than the £242k average used here, and some households in temporary accommodation will always need a
 short stay, so not every place can be ended.
 
-### Ten-year profile, selected years (illustrative ramp of additional homes, 5% borrowing)
+### Ten-year profile at the chosen target (5% borrowing)
 
-Homes go first to households in temporary accommodation, then to private renters on housing support.
+Target decided by Shane on 11 December 2026: **build enough additional social homes to end temporary
+accommodation first (about 140,000 by 2031), then 30,000 a year.** Homes go first to households in
+temporary accommodation, then to private renters on housing support.
 
 | Year | New homes | Cumulative | Capital (£bn, financed) | Net cost of homes (£bn) | Savings (£bn) | Net revenue position (£bn) |
 |---|---:|---:|---:|---:|---:|---:|
@@ -115,12 +117,14 @@ Homes go first to households in temporary accommodation, then to private renters
 | 2029 | 30,000 | 50,000 | 7.3 | 0.61 | 0.61 | 0.0 |
 | 2030 | 40,000 | 90,000 | 9.7 | 1.11 | 1.09 | 0.0 |
 | 2031 | 50,000 | 140,000 | 12.1 | 1.72 | 1.65 | −0.1 |
-| 2033 | 50,000 | 240,000 | 12.1 | 2.95 | 1.75 | −1.2 |
-| 2035 | 50,000 | 340,000 | 12.1 | 4.18 | 1.85 | −2.3 |
-| 2037 | 50,000 | 440,000 | 12.1 | 5.41 | 1.95 | −3.5 |
+| 2032 | 30,000 | 170,000 | 7.3 | 2.09 | 1.68 | −0.4 |
+| 2033 | 30,000 | 200,000 | 7.3 | 2.46 | 1.71 | −0.7 |
+| 2034 | 30,000 | 230,000 | 7.3 | 2.83 | 1.74 | −1.1 |
+| 2035 | 30,000 | 260,000 | 7.3 | 3.20 | 1.77 | −1.4 |
+| 2036 | 30,000 | 290,000 | 7.3 | 3.56 | 1.80 | −1.8 |
+| 2037 | 30,000 | 320,000 | 7.3 | 3.93 | 1.83 | −2.1 |
 
-Savings assume £12,100 per TA household and £1,000 per private renter rehoused. The ramp is a test
-input, not a target. Overlaps: NHS savings from better homes are in [health savings](./health-savings.md),
+Savings assume £12,100 per TA household and £1,000 per private renter rehoused.  Overlaps: NHS savings from better homes are in [health savings](./health-savings.md),
 not here; the government's own £1.5bn programme is baseline and excluded.
 
 ## References

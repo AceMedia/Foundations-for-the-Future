@@ -42,6 +42,10 @@ Owner decisions on open editorial and policy choices, with the chapters they aff
 | C17a | Water: special administration for failing firms; others at regulated value less penalties. Matches the existing lead. | water-and-utilities (unchanged) |
 | C17b | Rail and local: back Great British Railways with northern priority; needs-based local equalisation with retained local revenue. Matches existing leads. | transport, local-government (unchanged) |
 
+| C18 | Housing build target: end temporary accommodation first (about 140,000 additional social homes by 2031), then 30,000 a year | housing-policy, housing-savings, cost-register (C05) |
+
+| C19 | New tax revenue (wealth tax, CGT alignment) funds the framework's commitments first; cuts to taxes on work come later from growth | tax-and-fiscal-reform, tax-revenue, cost-register |
+
 ## Still open
 - Pace of aid restoration against other spending (modelled at 0.1 points a year from 2028; about £14.6bn/yr extra by 2031).
 - BBC trigger levels, local radio revenue share and live sport rules.
