@@ -57,3 +57,16 @@ aid to 0.7% of GNI (foreign policy); a cash option alongside in-kind provision (
 areas and recreational plus medical cannabis made explicit (vice); and explicit non-support for the
 under-16 social media regulations (civil liberties). Care funding, the earmark split, the Northern base,
 the Human Rights Act, the graduate tax, water and rail matched existing text and are recorded as settled.
+
+## Addendum: thin chapters deepened (11 December 2026)
+
+New sourced sections in NHS, mental health, policing, courts, energy, water, farming, transport,
+education, childcare, defence, financial services, technology and constitution (issues #36 to #47).
+**Positions drafted by Claude for Shane's review**, beyond his explicit decisions: the waiting-list
+trajectory; a salaried public dental service; jury trial kept for offences carrying over two years
+(Leveson's narrower change accepted); the targeted-not-mass police technology line; Right Care Right
+Person conditional on health cover; a distance-based road charge via odometer readings; a land-use
+framework and food security floor; write-off of council SEND deficits tied to formula reform; keeping
+EHCP rights while building new tiers; frontier-AI testing on a statutory footing; the pension-capital
+mechanism owned in financial services; an NAO costing before the northern base is built. These sit
+within existing lead options but should be confirmed or changed.

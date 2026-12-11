@@ -97,6 +97,32 @@ turns a financial strength into real-economy investment, with stability and prot
 
 ---
 
+## The City after Brexit, and one pension-capital mechanism (December 2026)
+
+**This chapter owns the pension-capital mechanism.** Other chapters link here rather than restate it.
+
+**What exists.** Under the Mansion House Accord (May 2025), seventeen workplace pension providers
+pledged to put 10% of default funds into private markets by 2030, with 5% in the UK. By the end of 2025
+signatories held £11.1bn in UK private markets, about 3.3% against the 5% target.[^mha-accord] The
+accord is voluntary.
+
+**The mechanism.** (1) Consolidate small defined-contribution schemes and Local Government Pension
+Scheme pools into fewer, larger funds with the scale to invest in infrastructure and growth companies;
+(2) a public co-investment vehicle, run through the British Business Bank and the National Wealth
+Fund, that takes first-loss positions in UK scale-up and infrastructure funds so pension money can
+follow at acceptable risk; (3) a regional allocation so northern and coastal firms see some of the
+capital. Savers come first: trustees keep their duty to members, there is no mandated allocation, and
+fees and returns are published.
+
+**Post-Brexit City.** Listings have drifted to New York and companies have left the London market.
+Pension consolidation gives London a deeper domestic investor base, which is what listing reforms alone
+lacked. Alongside it: keep the UK's financial regulation close enough to EU standards to win
+equivalence where it matters (clearing, insurance), lead on tokenised settlement and open finance, and
+keep fintech regulation fast but strict on consumer protection.
+
+
+---
+
 ## Costs and benefits
 
 This is mostly about incentives and rules rather than spending. The benefit is a financial sector
@@ -148,3 +174,4 @@ since 2010), with Flutter, Just Eat, and Ashtead among those moving to New York.
 [^fintech]: Innovate Finance / industry data (2024). UK fintech attracted around £8bn ($9.9bn) of
 investment in 2024, nearly half of all fintech funding across Europe, the Middle East, and Africa. https://www.tenity.com/articles/uk-fintech/
 [^dev-fsmb]: UK Parliament, *Financial Services and Markets Bill [HL]*, Commons report stage, 11 December 2026. https://bills.parliament.uk/
+[^mha-accord]: HM Treasury (May 2025), *Pension schemes back British growth*; progress as reported by Insurance Business UK. https://www.gov.uk/government/news/pension-schemes-back-british-growth

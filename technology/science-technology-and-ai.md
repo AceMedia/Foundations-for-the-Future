@@ -101,6 +101,30 @@ real harms are not missed. **Recommended.**
 
 ---
 
+## Frontier AI, research and digital government without ID (December 2026)
+
+**Frontier AI.** The most capable general-purpose AI models carry risks that ordinary data regulation
+does not cover: misuse for cyber attacks or biological weapons, and loss of control as systems act more
+autonomously. The framework's position: put the AI Security Institute on a statutory footing with
+powers to test the most capable models before and after release; require developers above a compute
+threshold to report safety testing; and align with the EU AI Act where UK firms sell into the EU, so
+they face one set of rules, while keeping UK law focused on high-risk uses rather than general
+technology.
+
+**Research.** The UK rejoined Horizon Europe in 2024. Keep it, and associate with the successor
+programme. Hold public R&D on a rising multi-year path set five years ahead, with a share ring-fenced
+for research outside the South East's golden triangle, and fund national compute as shared
+infrastructure for universities and smaller firms, not only large labs.
+
+**Digital government without a national ID.** The national Digital ID programme has been cancelled;
+GOV.UK One Login and Wallet continue. Services can be digital without a single identity: each service
+checks only what it needs (age, entitlement, address), using documents people already hold, with
+offline routes kept equal. The detailed design belongs in the point-of-use verification annex (issue
+#35).
+
+
+---
+
 ## Costs and benefits
 
 Backing scale-up and R&D and finishing connectivity are investments that grow the economy and keep

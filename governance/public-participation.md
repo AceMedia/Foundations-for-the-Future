@@ -76,6 +76,10 @@ theatre. **Recommended.**
 
 ---
 
+> **Linked decision:** the first national citizens' assembly should test the Additional Member System
+> against the alternatives before the voting-system referendum (see [constitution](./constitution-and-devolution.md)).
+> Taking part never requires a digital ID (see [civil liberties](./civil-liberties.md)).
+
 ## The proposals (under the lead option)
 
 1. **Citizens' assemblies on the big questions.** Use representative, randomly selected

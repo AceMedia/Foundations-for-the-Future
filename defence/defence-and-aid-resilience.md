@@ -112,6 +112,41 @@ better. *Pros:* no extra cost. *Cons:* unlikely to close the capability gaps the
 
 ---
 
+## From threat to capability to cost (December 2026)
+
+**The baseline.** Defence spending is rising from about £54bn a year to almost £80bn by 2029 under the
+June 2026 Defence Investment Plan; the IFS puts 2026/27 at 2.6% of GDP on NATO's core measure. Meeting
+the NATO pledge of 3.5% by 2035 would need around **£25bn a year more** than currently planned.[^dip]
+The nuclear deterrent, Dreadnought and SSN-AUKUS submarines and a new warhead account for more than
+**£63bn** over four years.[^dip]
+
+**The threat picture this framework plans for.** Russia's war on Ukraine and its sabotage and cyber
+attacks on European infrastructure; state cyber and disinformation campaigns from Russia, China, Iran
+and North Korea; China as a systemic competitor whose economic leverage matters more to the UK than its
+military reach; terrorism; and climate-driven disasters that pull armed forces into civil resilience.
+
+**Capability follows from that.** Air and missile defence for the UK and its bases; munitions stocks
+deep enough to sustain operations (Ukraine showed stocks run out in weeks); cyber defence of the grid,
+water and NHS; and engineering, logistics and medical capacity that serves both war-fighting and
+disaster response.
+
+**The deterrent.** The framework keeps continuous at-sea deterrence. On its own logic the cost has to
+be justified, and it is: the threat it deters (nuclear coercion by a nuclear-armed state) is real and
+cannot be met by any other capability. But its costs should be shown separately in every defence
+budget, so the conventional forces are not quietly squeezed to pay for it.
+
+**People.** The armed forces are shrinking because they cannot recruit and keep people. Faster
+recruitment (weeks, not months), housing that is fit to live in, and pay that keeps pace come before new
+equipment.
+
+**Division of labour with foreign policy.** This chapter owns military capability and civil resilience.
+[Foreign policy](../foreign-policy/foreign-policy.md) owns diplomacy, alliances and aid (including the
+0.7% restoration). The upstream-versus-downstream argument for both lives in the shared
+[prevention exhibit](../budget/prevention-exhibit.md).
+
+
+---
+
 ## Costs and benefits
 
 Capability-based investment costs money, but it buys deterrence, alliance credibility, usable
@@ -184,3 +219,4 @@ since 1800, amid a recruitment and retention crisis. https://fullfact.org/news/s
 2.3% of GDP, with a commitment to reach 2.5% (NATO definition) by 2027, costing roughly £13.4bn more a
 year. https://commonslibrary.parliament.uk/research-briefings/cbp-8175/
 [^dev-budget26]: HM Treasury (28 October 2026), *Budget 2026*. https://www.gov.uk/government/publications/budget-2026-document/budget-2026-html
+[^dip]: MoD (June 2026), *The Defence Investment Plan: funding explainer*; IFS, *Initial response to the Defence Investment Plan*. https://www.gov.uk/government/publications/the-defence-investment-plan/the-defence-investment-plan-funding-explainer

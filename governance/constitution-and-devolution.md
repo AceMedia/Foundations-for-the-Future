@@ -149,6 +149,27 @@ clear rules rather than turf wars, and make the case for the Union through what 
 
 ---
 
+## How the governance chapters divide the work, and the northern base (December 2026)
+
+**One home for each idea.** This chapter owns the constitution: Lords reform, the voting system
+(the Additional Member System, decided 11 December 2026), devolution settlements and the northern
+base. [Local government](./local-government.md) owns council funding, structures and the central-local
+split. [Public participation](./public-participation.md) owns citizens' assemblies, including the one
+that will test the voting system before a referendum. [Civil liberties](./civil-liberties.md) owns
+rights, the Human Rights Act and the no-digital-ID line, which [democracy and reform](./democracy-and-reform.md)
+applies to public services. Greater Manchester-style devolution is set out once, in local government,
+and cross-referenced here.
+
+**Costing the northern base (decided: major departmental headquarters plus some Commons sittings).**
+The cost drivers are: relocating departmental headquarters, building on the Places for Growth
+programme's 22,000 roles; a permanent chamber and offices for Commons sittings; and travel. Some
+costs are offset by cheaper office space outside London and by smaller London estate. No reliable
+total exists yet; the framework commits to an independent costing by the National Audit Office before
+any building is commissioned, and to reusing existing public buildings where possible.
+
+
+---
+
 ## Costs and benefits
 
 Most of this is about where power and institutions sit rather than headline spending. The

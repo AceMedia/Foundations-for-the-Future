@@ -121,6 +121,31 @@ fixes the care pipeline, and treats students fairly. *Cons:* needs sustained inv
 
 ---
 
+## Schools, teachers and the graduate tax (December 2026)
+
+**Curriculum and assessment.** Keep a knowledge-rich core but reduce the volume of terminal exams at
+16: fewer GCSE papers, more assessed coursework and a broader record of achievement (including
+practical, digital and spoken skills), so the system rewards learning rather than exam technique.
+V Levels start in September 2027 alongside A levels and T Levels; the test is whether employers and
+universities value them, which should be measured from the first cohort.
+
+**Teachers.** Recruitment has repeatedly missed targets in shortage subjects, and too many teachers
+leave in their first five years. The proposals: pay set by the independent review body and funded in
+full, not out of existing school budgets; a cap on workload through fewer data returns and an
+inspection system that reports in plain language; protected time for training; and targeted retention
+payments in shortage subjects and disadvantaged areas.
+
+**The graduate tax (decided 11 December 2026).** Replace tuition fee loans for new students with a
+**graduate tax**: a percentage of earnings above a threshold, collected through PAYE for a fixed number
+of years, with no debt balance and no interest. Illustrative design for consultation: **3% of earnings
+above about £28,000 for 30 years** after graduation, universities funded directly by grant. The fiscal
+effect depends on the rate, threshold and duration: today much of the loan book is never repaid and
+is already a cost to the state; a graduate tax makes that cost visible each year rather than hiding it
+in loan write-offs. A full costing against the current loan system is still to do (issue #44).
+
+
+---
+
 ## Costs and benefits
 
 The workforce ladder and technical investment are funded partly by rebalancing higher-education
