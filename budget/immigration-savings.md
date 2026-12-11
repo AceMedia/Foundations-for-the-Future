@@ -41,7 +41,7 @@ rather than migrants; and expanded legal work routes. It backs the proposals in
 | Enforcement aimed at smugglers | repeat removals, detention | £0.1–0.2bn |
 | Tax from expanded legal work | grey economy displaced | £0.5bn+ *(dynamic)* |
 
-**Indicative net saving ~£1–2bn/yr**, after upfront investment in caseworkers and judges
+**Indicative net saving ~£1–2bn/yr**, of which the £0.5bn+ tax from legal work is dynamic (economy-wide) and not cash; the cost register therefore books only £0.5–1.5bn, also net of the part that only shifts the aid budget, after upfront investment in caseworkers and judges
 (roughly £0.2–0.3bn) and in expanded legal routes and resettlement (roughly £0.1–0.2bn).
 
 ---

@@ -71,7 +71,7 @@ These are deliberate commitments. Figures are indicative and several overlap.
 | Commitment | Type | Indicative cost | Notes |
 |---|---|---|---|
 | Dementia and end-of-life care guarantee | Recurring | **~£5–7bn/yr** net | Part-funded by the vice earmark; the residual falls on taxation (see [social care costings](./social-care-and-end-of-life-savings.md)) |
-| Adult social care settlement (hybrid) | Recurring | **£8.2bn/yr** by 2028/29, about £10–11bn by 2031 (demand, fair fees, Band 3 pay) | With the cap and dementia guarantee, £13.4–15.6bn in all, funded by a 1% care contribution (about £18.4–19.1bn on HMRC figures, protecting the smallest employers) and the vice earmark, which still covers care in 2031 (see [adult social care costs](./adult-social-care-costs.md)) |
+| Adult social care settlement (hybrid) | Recurring | **£8.2bn/yr** by 2028/29, about £10–11bn by 2031 (demand, fair fees, Band 3 pay) | With the cap and dementia guarantee, £13.4–15.6bn in all, funded by a 1% care contribution (about £18.8–19.3bn UK-wide, England's share about £15.8–16.2bn, protecting the smallest employers) and the vice earmark, which roughly covers England's care in 2031 (see [adult social care costs](./adult-social-care-costs.md)) |
 | Defence | Recurring | Government baseline: about £54bn rising to almost £80bn a year by 2029 (Defence Investment Plan); the NATO 3.5% pledge by 2035 needs about £25bn a year more | This is government policy, not a Foundations addition; the framework's capability plan works within it (see [defence](../defence/defence-and-aid-resilience.md)) |
 | NHS front line and waits | Recurring + capital | Government baseline £212.3bn day-to-day and £13.9bn capital (2026/27); Foundations adds £2.1–4.2bn at full cost (dental service, hospital backlog, crisis cover), phased with a balance gate | Waiting-list path to 92% held within the baseline; see [NHS and capital programmes](./nhs-and-capital-programmes.md) |
 | Essentials Guarantee | Recurring | About £8.6–9.1bn/yr (by household type, with pensioner opt-in and running costs); the wealth tax (£6.2bn prudent) funds most of it | See [welfare savings](./welfare-savings.md) |
@@ -84,8 +84,9 @@ These are deliberate commitments. Figures are indicative and several overlap.
 
 The full line-by-line table is in the [cost register](./cost-register.md); this is the summary.
 
-- **Firm programme, around 2031: a shortfall of about £5bn to £15bn a year**, with the care contribution
-  raised to 1% so care pays for itself. Only money genuinely
+- **Firm programme, around 2031: a shortfall of about £5bn to £14bn a year**, with the care contribution
+  at 1% (care roughly covered, from a small gap to a small surplus) and student loan reform waiting for
+  balance. Only money genuinely
   available to spend is counted: ring-fenced care money stays with care, the wealth tax is counted at
   its prudent low end (£6.2bn), and overlapping savings are counted once.
 - **The drivers:** the Essentials Guarantee (about £8.6–9.1bn a year, modelled by household type with

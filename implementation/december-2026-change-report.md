@@ -133,3 +133,16 @@ childcare choice, AI education and the SEND write-off are now costed. Contradict
 end-of-life, welfare, housing chapters and the map. The README now states the new taxes plainly.
 Result: the firm programme is short by about £7–19bn a year around 2031. Decisions C36 (Essentials
 Guarantee as a priority funded by the wealth tax) and C37 (hybrid delivery) recorded.
+
+## Addendum: third Codex review (11 December 2026)
+
+Codex reviewed 7547ee6..f8daccb; all totals reconciled, and it judged the framework significantly
+improved with the Essentials Guarantee as a clear flagship. Fixed: the whole vice earmark is now counted
+as leaving existing funds; the care contribution yield corrected to £18.8–19.3bn UK-wide with England's
+84% share compared against England's costs (care roughly covered in 2031, from a £1.2bn gap to a £2.9bn
+surplus); the NHS annex totals updated; wealth tax set-up cost added to one-offs; immigration savings
+net of dynamic tax and aid overlap; stale text in the welfare, tax, wealth tax, tax revenue and map files.
+Shane decided: targeted taxes for essentials allowed under the fiscal rule (C41); student loan reform
+waits for balance (C42); the £200 is "flexible money" (C43); anonymous food data is published openly,
+not licensed, on a lawful basis without relying on consent (C44). The firm programme is short by about
+£5–14bn a year around 2031.

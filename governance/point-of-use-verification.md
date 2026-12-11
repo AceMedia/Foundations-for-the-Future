@@ -107,8 +107,9 @@ and HMRC income data), and fraud signals shared by banks and telecoms (see
 ## 5a. Essentials Guarantee data
 
 The Essentials Guarantee follows the same rules: no individual's records are sold or shared
-commercially, even pseudonymised. Only aggregated, anonymous demand statistics may be licensed to
-suppliers, to lower prices and plan supply (decision C40).
+commercially, even pseudonymised. Only aggregated, anonymous demand statistics are released, and they are
+published openly rather than sold (decisions C40, C44), with small-group suppression and independent
+sign-off.
 
 ## 6. Offline and inclusion guarantees
 

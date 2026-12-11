@@ -106,7 +106,7 @@ modelling. The Commission itself preferred reforming existing wealth-related tax
 annual wealth tax, because of repeated valuations, illiquid assets and the risk that people and capital
 leave, and this framework does not pretend otherwise. It is an explicit priority choice under the fiscal rule (decision C36): it pays
 for something specific that efficiency alone cannot, the Essentials Guarantee, which gives people on
-benefits secure essentials and £200 a month of free money (decided 11 December 2026). It falls only on
+benefits secure essentials and £200 a month of flexible money (decided 11 December 2026). It falls only on
 the very wealthiest, never on ordinary homes, farms or small businesses, and the design safeguards in
 [wealth tax](../budget/wealth-tax.md) apply. Inheritance tax is left broadly as it is.
 
@@ -122,7 +122,10 @@ are in [tax revenue](../budget/tax-revenue.md).
 
 ## Costs and benefits
 
-The aim is a fairer mix at a similar overall level, not a bigger tax burden. The gains are a
+This is a bigger tax take, and the framework says so: the 1% care contribution (about £19bn a year,
+ring-fenced to care) and the 1% wealth tax on fortunes over £10m (about £6–9bn, funding the Essentials
+Guarantee) are new, justified under the fiscal rule because they pay for essentials. The rest of the
+package (the property tax, capital gains base reform, the road charge) rebalances rather than raises. The gains are a
 system that rewards work, treats property honestly, supports the high street, and is simpler to
 comply with. Detailed revenue and distributional modelling belongs in the budget files
  and a matching budget file, since property and capital reforms create clear winners and
@@ -158,7 +161,8 @@ losers that must be shown openly.
 1. What rate and design should a proportional property tax take, and what protections are
    needed for low-income homeowners?
 2. Should National Insurance and income tax be merged, and how fast?
-3. How far should capital gains move toward income-tax rates?
+3. How should the capital gains base be reformed (real gains, the uplift at death, reliefs), and what
+   rates then raise the most reliable revenue?
 4. How do we reform business rates without simply shifting the burden somewhere unfair?
 
 ---

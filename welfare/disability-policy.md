@@ -105,7 +105,7 @@ against **82.4%** for non-disabled people: a gap of **29.4 percentage points** i
 depends on whether they can work. The guarantee is an offer, not a test. Those who cannot work are
 supported to live well. Disabled people on Universal Credit get the Essentials Guarantee in
 [welfare](./welfare-and-wellbeing-reform.md), with their home, energy, food and connection handled and
-£200 a month of free money, while **PIP stays as cash on top**, untouched, so they control their own
+£200 a month of flexible money, while **PIP stays as cash on top**, untouched, so they control their own
 adjustments. Where bulk provision does not fit a disability, they get tailored provision or cash.
 
 **Cost.** Each extra 1 percentage point of disabled people in sustained work is roughly 100,000

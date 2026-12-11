@@ -76,7 +76,7 @@ capital. *Pros:* affordable, predictable, fair between generations, still protec
 
 1. **The Essentials Guarantee is open to pensioners who want it.** The state pension stays cash: it is
    earned. Pensioners on Pension Credit can choose to have rent, council tax, energy, water, food and
-   basics handled in bulk, keeping more free money for themselves (see
+   basics handled in bulk, keeping more flexible money for themselves (see
    [welfare](./welfare-and-wellbeing-reform.md)).
 2. **Replace the triple lock with a double lock.** Uprate the state pension by the higher of
    earnings or inflation, dropping the arbitrary 2.5% floor, so it tracks the country fairly and

@@ -143,11 +143,9 @@ HMRC or the OBR costs the package**; ending the death uplift is the measure most
 | CGT base reform (R04) | 0 until costed |
 | **New revenue counted** | **+6.2 to +8.8** |
 
-The chapter's promise to "tax work less" and its statement that the aim is fairness "not raising the
-overall take" would need this money to go into cuts on income tax and National Insurance. But the same
-money is also the main candidate to pay for restoring aid (£14.6bn/yr by 2031), the care guarantee and
-the housing programme. **It can only be spent once.** Decided 11 December 2026: **new revenue funds the framework's
-commitments first** (aid, care, housing); cuts to taxes on work come later, from growth, as room
+New revenue can only be spent once. Decided 11 December 2026: the wealth tax funds the **Essentials
+Guarantee** (decisions C34, C36); care is funded by its own contribution; aid and further housing are
+conditional and wait for a positive balance; cuts to taxes on work come later, from growth, as room
 allows. See the [decision log](../implementation/decision-log.md).
 
 [^ct]: MHCLG (25 March 2026), *Council Tax levels set by local authorities in England 2026 to 2027*. https://www.gov.uk/government/statistics/council-tax-levels-set-by-local-authorities-in-england-2026-to-2027/council-tax-levels-set-by-local-authorities-in-england-2026-to-2027

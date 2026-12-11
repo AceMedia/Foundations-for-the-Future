@@ -18,7 +18,7 @@ This file maps the current documents, shows the strongest cross-links, and sugge
 |---|---|---|---|
 | Overview | [README.md](./README.md) | Public entry point and short manifesto | All major chapters |
 | Housing | [housing/housing-policy.md](./housing/housing-policy.md) | Secure homes, lower rent subsidy leakage, retrofit, health prevention | Welfare, health savings, end-of-life adaptations, economy |
-| Welfare | [welfare/welfare-and-wellbeing-reform.md](./welfare/welfare-and-wellbeing-reform.md) | Essentials Guarantee: rent, bills, food, basics and connection handled in bulk; £200 a month free money; PIP stays cash | Bulk food, vice taxation, housing, end-of-life support |
+| Welfare | [welfare/welfare-and-wellbeing-reform.md](./welfare/welfare-and-wellbeing-reform.md) | Essentials Guarantee: rent, bills, food, basics and connection handled in bulk; £200 a month flexible money; PIP stays cash | Bulk food, vice taxation, housing, end-of-life support |
 | Food | [welfare/bulk-food-procurement.md](./welfare/bulk-food-procurement.md) | Lower-cost nutrition, food security, procurement infrastructure | Welfare, health, immigration seasonal work, justice rehabilitation, end-of-life meals |
 | Health | [health/nhs-and-public-health.md](./health/nhs-and-public-health.md) | Prevention, health framing, vice as regulated public-health issue | Vice taxation, bulk food, end-of-life care, health savings |
 | Vice taxation | [health/vice-taxation-and-betterment.md](./health/vice-taxation-and-betterment.md) | Regulate adult vice, tax harm, fund health, care, recovery, and dignity | Welfare, health, governance, economy, end-of-life care |
@@ -154,9 +154,9 @@ The framework is now a complete first-draft Green Paper: every policy area has a
 
 The highest-leverage items:
 
-1. **Cost the open spending lines.** The [consolidated position](./budget/consolidated-position.md) and [cost register](./budget/cost-register.md) now set savings, revenue and spending together and separate cash from avoided cost. The adult social care settlement, direct provision, housing build-out and capital programmes still read "TBD" and need modelling.
-2. **Model the load-bearing savings.** `budget/housing-savings.md` carries half the headline and needs a build-rate and time-profile model; the welfare direct-provision cost and the tax-reform revenue are central levers with no budget representation yet.
-3. **Decide the betterment fund split.** The cost register uses the 40/25/20/15 rule as the single allocation, which gives care only £0.6–0.9bn; a larger care share is an open decision in the [decision log](./implementation/decision-log.md).
+1. **Close the remaining gap.** The [cost register](./budget/cost-register.md) and [consolidated position](./budget/consolidated-position.md) now cost every major line; the firm programme is short by about £5–14bn a year around 2031. Closing it is the top priority under the fiscal rule.
+2. **Model the Essentials Guarantee with real DWP data.** Household types, earnings taper, rent shortfalls, disability additions and Northern Ireland (see [welfare savings](./budget/welfare-savings.md)).
+3. **Cost the remaining gaps:** assisted dying oversight, legal aid restoration, the northern relocation, recurring SEND reform, care providers' reimbursement and London housing risk. The betterment fund split (40/25/20/15) is settled.
 4. **Depth in the thinner chapters** (policing, courts, mental health, foreign policy) and the missing flagship sub-topics (assisted dying, primary care and dentistry, a wealth-tax position, the Mental Health Act).
 5. **Decisions for consultation** that unblock several chapters: assisted dying, wealth and inheritance tax, the social-care funding model, the aid level, and the voting system.
 

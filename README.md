@@ -63,8 +63,8 @@ buildings, fewer cladding scandals.
 ### 💷 Welfare: investment in people, not crisis management
 An **Essentials Guarantee**: for people on working-age benefits the state handles rent, council tax,
 energy, water, food, household basics, phone and broadband, buying them in bulk, and people keep
-**£200 a month of free money** to enjoy life (today a single adult has about £86 left once the
-essentials are paid), paid for by a narrow 1% wealth tax on fortunes above £10m. PIP stays cash. Disabled people get a Disability Employment Guarantee into work. Finland and others show
+**£200 a month of flexible money** to enjoy life (today a single adult has about £86 left once the
+essentials are paid), mostly paid for by a narrow 1% wealth tax on fortunes above £10m. PIP stays cash. Disabled people get a Disability Employment Guarantee into work. Finland and others show
 prevention costs less than crisis.
 → *[Welfare and well-being reform](welfare/welfare-and-wellbeing-reform.md)* ·
 *[Bulk food procurement](welfare/bulk-food-procurement.md)* ·
@@ -165,15 +165,17 @@ This framework is honest about both sides of the ledger. It generates **savings*
 makes **investments** those savings help fund. It is a reallocation of how Britain spends,
 not a free lunch.
 
-**New taxes, stated plainly.** The framework adds two taxes: a **1% care contribution** on
+**New taxes, stated plainly.** The framework's two main new taxes are a **1% care contribution** on
 employees, employers and the self-employed (about £18–19bn a year, ring-fenced to care) and a **1% wealth
 tax on fortunes over £10m** (about £6–9bn a year, funding the Essentials Guarantee). The property tax
-replaces council tax and stamp duty rather than adding to them, and capital gains reform closes
-loopholes rather than raising rates. Even so, the full programme is not yet affordable: the cost
-register shows a gap of about £5–15bn a year around 2031 that the consultation has to close.
+replaces council tax and stamp duty rather than adding to them, capital gains reform closes
+loopholes rather than raising rates, a road charge replaces fuel duty as it falls, and harm-based vice
+duties are reformed rather than simply raised. Even so, the full programme is not yet affordable: the cost
+register shows a gap of about £5–14bn a year around 2031 that the consultation has to close.
 
 **The fiscal rule.** Every new tax has to show why spending better, cutting waste or a lighter
-alternative cannot do the same job. Every new spending commitment has to state its full cost, what it
+alternative cannot do the same job, except that a narrowly targeted tax may fund an essential social
+objective when the alternatives considered are published alongside it. Every new spending commitment has to state its full cost, what it
 is meant to achieve, and what gives way if the money is not there. Care for older, sick and disabled
 people comes first.
 

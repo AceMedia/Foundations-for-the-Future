@@ -73,11 +73,10 @@ the firm programme in balance** (the fiscal rule). Full cost is reached later ra
 
 ## 4. What it does to the overall position
 
-With phasing, the additions cost about £2.2–4.3bn around 2031 rather than £3.3–6.5bn. Added to the firm
-programme (a shortfall of about £5bn to a surplus of about £6bn, with the wealth tax), that gives
-**a shortfall of about £9.3bn to a surplus of about £3.7bn a year** around 2031. The balance gate means
-the phased steps simply wait if the low end materialises, so the programme does not borrow to fund
-them. See the [cost register](./cost-register.md).
+With phasing, the additions cost about £2.2–4.3bn around 2031 rather than £3.3–6.5bn. They are included
+in the [cost register](./cost-register.md)'s firm position, which after the third review is short by
+about £5bn to £14bn a year around 2031. Pausing the gated steps (dental service, hospital backlog,
+roads) would reduce that by £1.3–2.7bn but would not balance the programme on its own. See the [cost register](./cost-register.md).
 
 ## 5. What is still estimated
 

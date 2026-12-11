@@ -4,7 +4,7 @@
 individual net wealth above £10 million. Modelled 11 December 2026. Indicative.*
 
 > **Status (11 December 2026): in use, to fund the Essentials Guarantee.** Shane decided to use the
-> wealth tax to close the gap left by the Essentials Guarantee's £200 a month of free money. The Wealth
+> wealth tax to close the gap left by the Essentials Guarantee's £200 a month of flexible money. The Wealth
 > Tax Commission itself preferred reforming existing wealth-related taxes to a permanent annual wealth
 > tax; the framework states that honestly and scores only the low end until receipts are known.
 >
@@ -12,7 +12,7 @@ individual net wealth above £10 million. Modelled 11 December 2026. Indicative.
 > - **Who pays:** about **22,000 individuals** (Wealth Tax Commission modelling, 2020 base).
 > - **What it raises:** about **£7.8–8.8bn/yr** before any migration response, falling to about
 >   **£6.2bn/yr** if a further fifth of the base leaves or is sheltered. Base case for this framework:
->   **£6–8bn/yr**, scored at the low end until the first year's returns are in.
+>   **£6–8bn/yr**, scored at the low end until two years of returns are in.
 > - **What it costs to run:** about £0.6bn to set up, then only a few million a year for government;
 >   about £0.7bn one-off compliance cost for taxpayers.
 

@@ -51,7 +51,7 @@ This file captures **efficiency gains and avoided costs** within the welfare sys
 
 The ranges are conservative and rest on the verified anchors above:
 
-- **Admin and appeals:** the avoided cost of the sanction-and-tribunal machinery the NAO found costs more to run than it saves, replaced by simpler support.
+- **Admin and appeals:** the avoided cost of the sanction-and-tribunal machinery, whose overall fiscal effect the NAO found to be unknown, replaced by simpler support.
 - **Crisis interventions:** the avoided local-authority emergency spend on food and energy hardship as essentials are secured directly.
 - **Loneliness:** a share of the £2.5bn productivity cost, shown as an economy-wide effect rather than a direct budget saving, to avoid double-counting with the summary.
 - **Recovery and prescribed relief:** held as avoided crisis spend and reduced worklessness, shown but not yet counted pending health-system data.
@@ -63,13 +63,13 @@ The cost of the direct-provision model itself (procuring homes, food and energy 
 ## The Essentials Guarantee: cost model (December 2026, rebuilt after review)
 
 *Built for issue #29 to Shane's design (decisions C33, C36, C37): the state handles the essentials,
-bought in bulk, and people keep more genuinely free money than they have left today. Indicative; every
+bought in bulk, and people keep more flexible money than they have left today. Indicative; every
 figure marked *est.* is an estimate to replace with DWP household data.*
 
 ### The rule
 
 - Rent, council tax, energy, water, food and household basics, phone and broadband are handled.
-- Free money is **£200 a month for a single adult, £100 for a second adult and £50 per child**, and
+- Flexible money is **£200 a month for a single adult, £100 for a second adult and £50 per child**, and
   **never less than what the household has left today plus the bulk-buying saving**, so no household
   is worse off.
 - A further 10% of the essentials' value is allowed for **adequacy**: households that under-heat or
@@ -77,11 +77,11 @@ figure marked *est.* is an estimate to replace with DWP household data.*
 
 ### By household type, per month
 
-| Household (share of UC caseload, *est.*) | UC allowance and child elements | Essentials at shop prices | Left today | Free money under the guarantee | Better off by | Extra cost to the state |
+| Household (share of UC caseload, *est.*) | UC allowance and child elements | Essentials at shop prices | Left today | Flexible money under the guarantee | Better off by | Extra cost to the state |
 |---|---:|---:|---:|---:|---:|---:|
 | Single adult (55%) | £425 | £339 | **£86** | **£200** | £114 | £117 |
 | Couple, no children (5%) | £667 *est.* | £543 | £124 | £300 | £176 | £181 |
-| Lone parent, two children (25%) | £1,025 *est.* | £660 | £365 | £419 | £55 | £61 |
+| Lone parent, two children (25%) | £1,025 *est.* | £660 | £365 | £419 | £54 | £61 |
 | Couple, two children (15%) | £1,267 *est.* | £806 | £461 | £525 | £64 | £74 |
 
 Inputs: single allowance £424.90 (DWP 2026/27);[^uc] food £33.63 a person a week (Defra), children at
@@ -118,13 +118,15 @@ with GPs and dietitians, make the right diet the easy one. Diet-related illness 
 (see [health savings](./health-savings.md)), so the benefit to people's health and to NHS demand could
 be large. Under the [prevention exhibit](./prevention-exhibit.md) rules it is classed as **wider value
 and avoided demand**, not cash, so it strengthens the case for the guarantee without being spent twice.
-Consented, anonymised usage data shows what people actually need and improves the ranges over time.
+Anonymised usage data, produced lawfully without relying on consent, shows what people actually need and improves the ranges over time.
 
-**Data value (decided 11 December 2026).** Aggregated, truly anonymous demand statistics, protected so
-no individual can be singled out, can be licensed to suppliers or exchanged for lower prices. Individual
-records are never sold: under UK GDPR pseudonymised data is still personal data, diet data reveals health
-conditions (special category data), and consent from people relying on the state for food is unlikely to
-be freely given. Revenue from licensing is not yet estimated and is not counted.
+**Data (decided 11 December 2026).** Aggregated, truly anonymous demand statistics are **published
+openly**, not sold, so every supplier can compete and plan (decision C44). Producing them is still
+regulated processing: it needs a lawful public-task basis (consent is inappropriate where people depend
+on the state for food), an Article 9 condition for health-related data, a data protection impact
+assessment, suppression of small regional or specialist-diet groups so no one can be singled out, and
+independent sign-off before release. Individual records, including pseudonymised ones, are never sold or
+shared commercially. Nobody's support depends on taking part in any optional data collection.
 
 ### Safeguards
 
@@ -135,9 +137,9 @@ be freely given. Revenue from licensing is not yet estimated and is not counted.
 | Supplier capture | Competitive regional contracts, published prices benchmarked independently, more than one supplier per area |
 | Fraud and error | Supplier claims reconciled, proportionate checks, independent audit, accessible appeals |
 | Work incentives | Guarantee withdrawn gradually as earnings rise; nobody loses it all on starting work |
-| Domestic abuse | Each adult gets their own free money; confidential alternative arrangements |
+| Domestic abuse | Each adult gets their own flexible money; confidential alternative arrangements |
 | Delivery failure | Immediate cash replacement if an essential cannot be supplied |
-| What "free money" has to cover | Clothing, travel and personal items still come from free money, so the amounts are set with that in mind and reviewed yearly |
+| What "flexible money" has to cover | Clothing, travel and personal items still come from flexible money, so the amounts are set with that in mind and reviewed yearly |
 
 ### Scoring in the cost register
 

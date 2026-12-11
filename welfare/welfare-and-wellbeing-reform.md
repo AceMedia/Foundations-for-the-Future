@@ -12,7 +12,7 @@
 > - **Lead option:** an **Essentials Guarantee**. For people on working-age benefits, the state handles
 >   the essentials directly (rent, council tax, energy, water, food and household basics, phone and
 >   broadband), buying them in bulk more cheaply than any household can, and passes the saving back.
->   People keep **£200 a month of free money** (single adult, more for families) for whatever makes
+>   People keep **£200 a month of flexible money** (single adult, more for families) for whatever makes
 >   life worth living: a streaming subscription, the cinema, treats, a hobby. Today a single adult has
 >   about £86 left once the essentials are paid, and families never end up worse off. PIP stays cash on top.
 > - **Timeline:** pilot in a few areas from year 2, national over a parliament.
@@ -86,11 +86,12 @@ rent, bills and food from one payment, and the state buys nothing in bulk, so th
 pass back. Not the lead.
 
 **Option 4: The Essentials Guarantee *(lead option)*.** The state takes on the essentials and pays
-for them in bulk; people keep a larger amount of genuinely free money than they have left today.
+for them in bulk; people keep a larger amount of flexible money than they have left today.
 *Pros:* security (the home, heat, food and connection are never at risk), lower cost per household
 through bulk buying, an end to arrears and food-bank crises, and more money left over for enjoying
 life. *Cons:* less control over how essentials are bought, a major delivery programme, and a cost of
-about £6.8bn a year at £200 of free money. **Recommended** (decided 11 December 2026).
+about £8.6–9.1bn a year (by household type, including pensioner opt-in and running costs), mostly paid
+for by the wealth tax. **Recommended** (decided 11 December 2026).
 
 ---
 
@@ -105,7 +106,7 @@ about £6.8bn a year at £200 of free money. **Recommended** (decided 11 Decembe
    already feed schools, hospitals, prisons and the armed forces, see
    [bulk food procurement](./bulk-food-procurement.md)), and phone and broadband (a social tariff).
    Pensioners on Pension Credit can choose to join; the state pension stays cash.
-3. **£200 a month of free money.** On top of the essentials, a single adult keeps £200 a month (scaled
+3. **£200 a month of flexible money.** On top of the essentials, a single adult keeps £200 a month (scaled
    up for couples and children) to spend however they like. It is never reduced by sanctions or debt
    deductions. Today a single adult on Universal Credit has about £86 a month left once the essentials
    are paid; under the guarantee they have £200, and no household ends up with less than it has left
@@ -115,14 +116,16 @@ about £6.8bn a year at £200 of free money. **Recommended** (decided 11 Decembe
 4. **Food that fits people's health.** The bulk ranges include clinically tailored options, for
    diabetes, coeliac disease, kidney disease, allergies, pregnancy and other conditions, alongside
    cultural and religious diets. A GP, nurse or dietitian can set someone's range as part of their
-   care, so eating well becomes easy rather than expensive. With consent, anonymised information on
-   what people choose and need helps doctors, planners and suppliers improve the ranges over time,
+   care, so eating well becomes easy rather than expensive. Anonymised information on what people
+   choose and need, produced on a lawful public-task basis rather than consent, helps doctors, planners
+   and suppliers improve the ranges over time,
    under the privacy rules in [point-of-use verification](../governance/point-of-use-verification.md).
-   The health benefit is real and large, but it is counted as better health and lower NHS demand, not as
+   Good nutrition is well established to improve health; this programme's own effect is not yet
+   measured, and it is counted as better health and lower NHS demand, not as
    cash the framework can spend. **Aggregated, truly anonymous demand statistics** (what each region
-   needs, by season and dietary range) can be licensed to suppliers or traded for lower prices, so the
-   data helps pay for the guarantee; individual records, including pseudonymised ones, never leave
-   government (decision C40).
+   needs, by season and dietary range) are **published openly** so every supplier can compete and
+   plan; individual records, including pseudonymised ones, never leave government (decisions C40,
+   C44).
 5. **Fit the model to the person.** Where bulk provision does not fit (medical or religious diets,
    disability needs, domestic abuse, rural areas without delivery), people get tailored provision or
    cash instead, decided quickly and without a fight.
@@ -140,10 +143,10 @@ about £6.8bn a year at £200 of free money. **Recommended** (decided 11 Decembe
 
 Securing essentials directly cuts the money wasted on landlord subsidies, preventable NHS costs, and
 emergency food aid, and shifts welfare from crisis management to building public assets and human
-capacity. People are left with more free money, not less: a single adult goes from about £86 a month left after
+capacity. People are left with more flexible money, not less: a single adult goes from about £86 a month left after
 the essentials to £200, a couple from about £124 to £300, and families gain too. The cost is honest:
 about **£7.9bn a year**, plus pensioner opt-in and running costs (together about £8.6–9.1bn), because
-bulk buying saves less than the extra free money adds. Against that sit fewer
+bulk buying saves less than the extra flexible money adds. Against that sit fewer
 evictions and rent arrears, less food-bank and crisis spending, and warmer, healthier homes, counted
 as avoided costs, not cash. The working is in [welfare savings](../budget/welfare-savings.md).
 
@@ -160,7 +163,7 @@ as avoided costs, not cash. The working is in [welfare savings](../budget/welfar
 
 ## Risks and mitigations
 
-- **The guarantee feeling paternalistic.** *Mitigation:* people end up with more free money than
+- **The guarantee feeling paternalistic.** *Mitigation:* people end up with more flexible money than
   today, choose from a range rather than receive a parcel, and get tailored provision or cash where
   bulk does not fit.
 - **Delivery failure.** *Mitigation:* pilot first, keep a cash fallback if a supply fails, and publish
@@ -175,7 +178,7 @@ as avoided costs, not cash. The working is in [welfare savings](../budget/welfar
 ## Consultation questions
 
 1. Which essentials should be secured directly first: housing, bills, or food?
-2. What should the free-money amount be, and what should count as an essential?
+2. What should the flexible-money amount be, and what should count as an essential?
 3. How do we replace sanctions with support that actually moves people into work?
 4. How should prescribed cannabis and recovery support be built into welfare?
 
