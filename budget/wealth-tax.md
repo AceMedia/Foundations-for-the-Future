@@ -17,9 +17,9 @@ scale on individual net wealth above £10 million: 1% on wealth from £10m to £
 >
 > **Summary for the reader**
 > - **Who pays:** about **22,000 individuals** (Wealth Tax Commission modelling, 2020 base).
-> - **What it raises:** about **£7.8–8.8bn/yr** before any migration response, falling to about
->   **£6.2bn/yr** if a further fifth of the base leaves or is sheltered. Base case for this framework:
->   **£6–8bn/yr**, scored at the low end until two years of returns are in.
+> - **What it raises (C61 sliding scale):** about **£10.7–13.1bn/yr** before any migration response,
+>   falling to about **£7.4bn/yr** if more of the base leaves or is sheltered. Scored at £7.4bn until two
+>   years of returns are in. (A flat 1% would raise £6.2–8.8bn.)
 > - **What it costs to run:** about £0.6bn to set up, then only a few million a year for government;
 >   about £0.7bn one-off compliance cost for taxpayers.
 
