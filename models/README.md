@@ -11,3 +11,4 @@ Every estimate is marked `EST` in the code. Official inputs are DWP 2026/27 bene
 Universal Credit statistics (August 2026), Defra Family Food and Ofgem.
 
 - `settlement_model.py`: earned settlement (C59) against the government's ten-year route; feeds line C21 and the ten-year budget.
+- `wealth_tax_bands.py`: banded wealth tax option (not adopted) with avoidance rising by rate; illustrative alongside line R03.

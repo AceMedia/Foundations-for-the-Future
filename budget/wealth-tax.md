@@ -57,6 +57,33 @@ departures that followed the 2025 non-dom changes. It is an assumption, not an e
 - An exit charge on unrealised wealth for those who leave within a set period after the tax starts.
 - Announce and value on a fixed date before the start, to limit pre-emptive restructuring.
 
+## Option tested: a sliding scale (not adopted)
+
+Modelled 13 December 2026 with [`models/wealth_tax_bands.py`](../models/wealth_tax_bands.py). Wealth above
+£10m is spread across bands using a Pareto curve fitted to the WTC figures (22,000 people, £884bn), which
+puts about 2,900 people above £50m, 400 above £250m and 70 above £1bn. Each band's base shrinks further
+as its rate rises above 1%, using the same avoidance evidence as above.
+
+| Schedule | Low avoidance | High avoidance | High avoidance plus flight |
+|---|---:|---:|---:|
+| Flat 1% above £10m (current R03) | £8.8bn | £7.8bn | £6.2bn |
+| 1% to £50m, 1.5% to £250m, 2% above | £13.1bn | £10.7bn | £7.4bn |
+| As above, plus 3% above £1bn | £15.2bn | £11.7bn | £7.4bn |
+| 1%, 2%, 3.5%, then 5% above £1bn (tested only) | £20.4bn | £13.5bn | £6.8bn |
+
+What it shows:
+
+- **A sliding scale to 2% could add £1–4bn a year**, but half or more of the gain comes from a few
+  hundred people above £250m, so the estimate is fragile.
+- **Going from 2% to 3% adds nothing in the stress case.** The extra rate is offset by people leaving.
+- **5% raises less than 2% in the stress case.** It is above the typical real return on large fortunes,
+  so it eats into capital and makes leaving or sheltering worth the cost.
+- **Under C48 the gain is not extra spending money.** Any extra yield would be matched by larger cuts to
+  income tax and NI, unless that decision is changed.
+- **Caveats.** The Pareto fit uses 2020 data and may put too much or too little wealth at the very top.
+  Avoidance evidence above 1% is thin. Treat every figure above the flat 1% row as an illustration,
+  not a score.
+
 ## Scoring in the cost register
 
 Line **R03**: low £6.2bn, high £8.8bn, confidence **low**, nature *cash, uncertain*. The framework
