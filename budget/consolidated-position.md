@@ -97,7 +97,7 @@ The full line-by-line table is in the [cost register](./cost-register.md); this 
   to income tax and NI; the Essentials Guarantee is phased in region by region; the vice earmark is
   dropped. Only money genuinely
   available to spend is counted: ring-fenced care money stays with care, the wealth tax is counted at
-  its prudent low end (£6.2bn), and overlapping savings are counted once.
+  its prudent low end (£7.4bn, C61 sliding scale), and overlapping savings are counted once.
 - **The drivers:** the Essentials Guarantee (about £9.7–10.7bn a year, modelled on DWP data with
   no household worse off),  newly costed commitments (childcare choice £0.5–1.5bn, AI in education £0.2–0.5bn; student loan
   reform waits for balance), and the NHS and capital additions (£2.2–4.3bn, phased).

@@ -250,3 +250,8 @@ year by 2032/33 against the government's ten-year route, mostly health surcharge
 paid, with £0.2–0.5bn in earlier benefits. Added to the ten-year model and cost register (2031/32 firm
 position now £15.3bn to £6.1bn short; £8.5bn short to £4.1bn spare at 1.7%). At 1.7% the guarantee now
 reaches about 93% by 2035/36. Shane kept 1.7% (C60); the rest join under the C53 gate.
+
+**Sliding wealth tax; C61 (13 December 2026).** New `models/wealth_tax_bands.py` fits a Pareto curve to the
+Wealth Tax Commission figures and lets avoidance rise with the rate. Shane adopted 1% / 1.5% / 2% (bands at
+£50m and £250m): R03 now £7.4–13.1bn, scored at £7.4bn, with the C48 offset to income tax and NI raised
+to match. Rates of 3% and 5% were tested and rejected.

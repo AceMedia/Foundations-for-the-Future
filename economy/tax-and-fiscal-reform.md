@@ -12,7 +12,7 @@
 > - **Lead option:** **shift tax off work and onto wealth and property.** Lower the taxes on
 >   earnings, replace council tax with a proportional property tax, and close the loopholes in
 >   capital gains tax (taxing real gains, ending the tax-free uplift at death) rather than simply
->   raising its rates. A narrow 1% wealth tax above £10m funds the Essentials Guarantee. Every new tax must
+>   raising its rates. A narrow sliding wealth tax above £10m (1% rising to 2%) funds the Essentials Guarantee. Every new tax must
 >   be clearly warranted.
 > - **Timeline:** legislate over a parliament, phase the transition to avoid cliff edges.
 >
@@ -100,9 +100,11 @@ creates winners and losers and must be phased carefully. **Recommended.**
 5. **Simplify.** Strip out reliefs and complexity that mostly benefit those who can afford
    advisers, making the whole system easier to understand and harder to game.
 
-**A narrow wealth tax that shifts tax from work to the very wealthiest.** A tax of 1% a year on net wealth above
-£10 million (about 22,000 people) raises roughly **£6.2–8.8bn a year** on Wealth Tax Commission
-modelling. The Commission itself preferred reforming existing wealth-related taxes to a permanent
+**A narrow wealth tax that shifts tax from work to the very wealthiest.** A sliding tax on net wealth above
+£10 million (about 22,000 people): 1% on wealth from £10m to £50m, 1.5% from £50m to £250m and 2% above
+£250m (decision C61). It raises roughly **£7.4–13.1bn a year** on Wealth Tax Commission data, scored at
+the low end. Rates above 2% were tested and rejected: once people leave or shelter wealth, they raise no
+more, and 5% raises less. The Commission itself preferred reforming existing wealth-related taxes to a permanent
 annual wealth tax, because of repeated valuations, illiquid assets and the risk that people and capital
 leave, and this framework does not pretend otherwise. It is an explicit priority choice under the fiscal rule (decisions C36, C48), linked to the Essentials
 Guarantee. Because it is matched by equal cuts to income tax and National Insurance, it does not add net
@@ -149,7 +151,7 @@ are in [tax revenue](../budget/tax-revenue.md).
 The care contribution is the one tax rise the framework asks for (decision C48): 1% on employees,
 employers and the self-employed (about £19bn a year, ring-fenced to care), taking the overall burden to
 about 39.1% of GDP (against the OBR forecast of 38.6% for 2031/32) by 2031, because care for older and disabled people is the clearest case there is.
-The 1% wealth tax on fortunes over £10m (about £6–9bn, for the Essentials Guarantee) is matched by equal
+The sliding wealth tax on fortunes over £10m (1% rising to 2%, about £7–13bn, for the Essentials Guarantee) is matched by equal
 cuts to income tax and National Insurance, so it moves tax from work to the very wealthiest without
 raising the total. The rest of the package (the
 property tax, capital gains base reform, the road charge) rebalances rather than raises. The gains are a

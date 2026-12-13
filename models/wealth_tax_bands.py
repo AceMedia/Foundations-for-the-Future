@@ -32,8 +32,8 @@ def band_base(lo, hi):
     return slice_from(lo) - (slice_from(hi) if hi else 0.0)
 
 SCHEDULES = {
-    "Flat 1% (current R03)": [(10, None, 1.0)],
-    "Sliding to 2%":  [(10, 50, 1.0), (50, 250, 1.5), (250, None, 2.0)],
+    "Flat 1% (previous R03)": [(10, None, 1.0)],
+    "Sliding to 2% (adopted, C61)":  [(10, 50, 1.0), (50, 250, 1.5), (250, None, 2.0)],
     "Sliding to 3%":  [(10, 50, 1.0), (50, 250, 1.5), (250, 1000, 2.0), (1000, None, 3.0)],
     "Sliding to 5% (tested, not proposed)": [(10, 50, 1.0), (50, 250, 2.0), (250, 1000, 3.5), (1000, None, 5.0)],
 }

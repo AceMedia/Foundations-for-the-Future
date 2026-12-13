@@ -10,8 +10,8 @@ December 2026. Indicative; test inputs are marked.*
 > - **Capital gains: reform the base, not the rates** (decided 11 December 2026). HMRC's own costings
 >   show higher rates lose money as people hold assets; the framework taxes real gains and ends the
 >   tax-free uplift at death instead, scored at **£0 until costed**.
-> - **Annual wealth tax:** in use from 11 December 2026 to fund the Essentials Guarantee; about
->   £6.2–8.8bn/yr (see [wealth tax](./wealth-tax.md)).
+> - **Annual wealth tax:** in use from 11 December 2026 to fund the Essentials Guarantee; sliding 1% to 2% above £10m (C61), about
+>   £7.4–13.1bn/yr (see [wealth tax](./wealth-tax.md)).
 > - **Revenue:** the property tax is neutral by design; the capital gains reform is scored at £0 until
 >   costed; the wealth tax is counted, funding the Essentials Guarantee. Care is funded separately by the care
 >   contribution.
@@ -139,10 +139,10 @@ HMRC or the OBR costs the package**; ending the death uplift is the measure most
 | | £bn/yr |
 |---|---:|
 | Property tax replacing council tax and stamp duty | 0 (neutral by design) |
-| Wealth tax (R03), funding the Essentials Guarantee | +6.2 to +8.8 |
+| Wealth tax (R03), funding the Essentials Guarantee | +7.4 to +13.1 |
 | CGT base reform (R04) | 0 until costed |
-| Wealth tax gross receipts | +6.2 to +8.8 |
-| Matching cuts to income tax and NI (C48) | −6.2 to −8.8 |
+| Wealth tax gross receipts (C61) | +7.4 to +13.1 |
+| Matching cuts to income tax and NI (C48) | −7.4 to −13.1 |
 | **Net new non-care revenue** (care is funded by its own contribution, which adds to the burden) | **0** |
 
 New revenue can only be spent once. Decided 11 December 2026: the wealth tax funds the **Essentials

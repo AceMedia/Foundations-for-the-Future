@@ -64,7 +64,7 @@ buildings, fewer cladding scandals.
 An **Essentials Guarantee**: for people on working-age benefits the state handles rent, council tax,
 energy, water, food, household basics, phone and broadband, buying them in bulk, and people keep
 **£200 a month of flexible money** to enjoy life (today a single adult has about £86 left once the
-essentials are paid), with a narrow 1% wealth tax on fortunes above £10m shifting tax from work to the very wealthiest (it is matched by equal cuts to income tax and NI, so the guarantee is funded from existing tax and spending, and rolled out as room allows). PIP stays cash. Disabled people get a Disability Employment Guarantee into work. Finland and others show
+essentials are paid), with a narrow sliding wealth tax on fortunes above £10m (1% rising to 2% above £250m) shifting tax from work to the very wealthiest (it is matched by equal cuts to income tax and NI, so the guarantee is funded from existing tax and spending, and rolled out as room allows). PIP stays cash. Disabled people get a Disability Employment Guarantee into work. Finland and others show
 prevention costs less than crisis.
 → *[Welfare and well-being reform](welfare/welfare-and-wellbeing-reform.md)* ·
 *[Bulk food procurement](welfare/bulk-food-procurement.md)* ·
@@ -168,7 +168,7 @@ not a free lunch.
 **Taxes, stated plainly.** The framework introduces a **1% care contribution** on employees, employers
 and the self-employed (about £19bn a year, ring-fenced to care). That is the one tax rise it asks for,
 taking the overall tax burden to about 39.1% of GDP (against the OBR forecast of 38.6% for 2031/32) by 2031, because care is the clearest case for it.
-The **1% wealth tax on fortunes over £10m** (about £6–9bn, for the Essentials Guarantee) is matched by
+The **sliding wealth tax on fortunes over £10m** (1% rising to 2%, about £7–13bn, for the Essentials Guarantee) is matched by
 equal cuts to income tax and National Insurance, so it shifts tax from work to the very wealthiest
 rather than adding to the total. The property tax replaces council tax and stamp duty, capital gains
 reform closes loopholes rather than raising rates, a road charge replaces fuel duty as it falls, and

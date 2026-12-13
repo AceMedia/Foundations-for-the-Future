@@ -39,7 +39,7 @@ checked independently.
 | S13 | Public procurement consolidation | S | Cash, if delivered | New | 0.1 | 0.3 | PROCURE | L | [governance-and-admin-savings](./governance-and-admin-savings.md) |
 | R01 | ~~Vice duty earmark~~ dropped (C50): vice duties stay in general funds | R | n/a | Govt receipts | 0 | 0 | VICE | M | [health-and-care-betterment-revenue](./health-and-care-betterment-revenue.md) |
 | S14 | Efficiency target, 1% a year path shown (target raised to 1.7%, 2% stretch, C55 to C57) across departments (C51), counted only once audited | S | Cash, if delivered | New | 4.0 | 6.0 | PROCURE, WELFARE-ADMIN | L | [governance-and-admin-savings](./governance-and-admin-savings.md) |
-| R03 | Annual wealth tax, 1% above £10m, **funding the Essentials Guarantee** (decided 11 Dec 2026) | R | Cash, uncertain (avoidance, valuation, flight) | New | 6.2 | 8.8 | WELFARE | L | [wealth-tax](./wealth-tax.md) |
+| R03 | Annual wealth tax, sliding 1% / 1.5% / 2% above £10m (C61), **funding the Essentials Guarantee** (decided 11 Dec 2026) | R | Cash, uncertain (avoidance, valuation, flight) | New | 7.4 | 13.1 | WELFARE | L | [wealth-tax](./wealth-tax.md) |
 | R04 | CGT base reform: real gains only, end uplift at death, cut reliefs | R | Not yet costed | New | 0 | 0 | – | L | [tax-revenue](./tax-revenue.md) |
 | R05 | Proportional property tax replacing council tax and residential SDLT | R | Neutral by design (0.71%) | New | 0 | 0 | – | M | [tax-revenue](./tax-revenue.md) |
 | R06 | 1% care contribution (employees, employers above a small-employer allowance, self-employed), ring-fenced to care | R | Cash, new tax (HMRC direct effect 2028/29, UK-wide, before wage and profit knock-ons) | New | 18.8 | 19.3 | CARE | M | [adult-social-care-costs](./adult-social-care-costs.md) |
@@ -132,8 +132,8 @@ prudent low end, and lines that overlap are counted once.
 | Housing: net cost of homes to end temporary accommodation (C05) | −1.89 | −1.89 |
 | Essentials Guarantee (C10, C10a) at **50% of eligible households** (C49), from the household model (£9.5–10.7bn full cost in 2026/27 prices, uprated 2.5% a year) | −6.08 | −5.40 |
 | Disability and carer amounts protected (C46) for households not yet on the guarantee (C52) | −0.34 | −0.17 |
-| Wealth tax (R03), prudent low end only | +6.2 | +6.2 |
-| Tax-neutral offset for the wealth tax only (C48): income tax and NI cut to match | −6.2 | −6.2 |
+| Wealth tax (R03, C61 sliding scale), prudent low end only | +7.4 | +7.4 |
+| Tax-neutral offset for the wealth tax only (C48): income tax and NI cut to match | −7.4 | −7.4 |
 | Crisis cover, courts, Disability Employment Guarantee (C14 to C16), protected (C35) | −1.6 | −0.9 |
 | Dental, hospital backlog, roads (C11 to C13), phased (C35), funded after the guarantee (C54) | −2.72 | −1.33 |
 | Earned settlement at five years (C21, C59), 80% phased in | −1.2 | −0.59 |
